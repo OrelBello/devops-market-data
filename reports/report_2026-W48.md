@@ -1,62 +1,63 @@
 # Israeli DevOps Job Market Report — 2026-W48
 
-_Generated November 27, 2026 • Maintained by [Orel Bello](https://www.linkedin.com/in/orel-bello/) (FlipTheScript • AWS Community Builder)_
+_Generated November 29, 2026 • Maintained by [Orel Bello](https://www.linkedin.com/in/orel-bello/) (FlipTheScript • AWS Community Builder)_
 
 
 ## Executive Summary
 
-We tracked **86 open DevOps / SRE / Platform / Cloud roles** in Israel this week
+We tracked **84 open DevOps / SRE / Platform / Cloud roles** in Israel this week
 across 2 sources. **1 of those (1.2%)
 are junior-friendly** — a key metric for FlipTheScript's 600+ mentees.
 
 ## Week-over-Week Trends
 
-📈 **Total jobs**: +0 (+0.0%) vs 2026-W47
+📉 **Total jobs**: -2 (-2.3%) vs 2026-W47
 📊 **Junior % change**: +1.2 pp
 
 **Rising skills:**
-- Security: 12 → 15 (+3)
+- Security: 12 → 14 (+2)
+- CI/CD: 10 → 11 (+1)
 
 **Falling skills:**
 - Python: 11 → 6 (-5)
 - Networking: 9 → 5 (-4)
-- Kubernetes: 10 → 8 (-2)
-- Linux: 9 → 7 (-2)
-- Docker: 5 → 3 (-2)
+- GCP: 8 → 4 (-4)
+- Observability: 7 → 5 (-2)
+- Docker: 5 → 4 (-1)
 
-**New companies in top 15:** מרטנס | Mertens – מקבוצת מלם תים, Elad Software Systems, Parallel Wireless, Riverside, IAI - Israel Aerospace Industries
+**New companies in top 15:** מרטנס | Mertens – מקבוצת מלם תים, Parallel Wireless, Riverside, IAI - Israel Aerospace Industries, Dialog
 
 ## Top 10 In-Demand Skills
 
-1. **Security** — 15 mentions
-2. **AWS** — 10 mentions
-3. **CI/CD** — 10 mentions
-4. **Kubernetes** — 8 mentions
-5. **GCP** — 8 mentions
-6. **Linux** — 7 mentions
+1. **Security** — 14 mentions
+2. **AWS** — 11 mentions
+3. **CI/CD** — 11 mentions
+4. **Kubernetes** — 9 mentions
+5. **Linux** — 8 mentions
+6. **Terraform** — 7 mentions
 7. **Azure** — 6 mentions
-8. **Terraform** — 6 mentions
-9. **Python** — 6 mentions
-10. **Networking** — 5 mentions
+8. **Python** — 6 mentions
+9. **Networking** — 5 mentions
+10. **Argo CD** — 5 mentions
 
 ## Top 10 Hiring Companies
 
-1. **Appsflyer** — 3 open roles
+1. **NVIDIA** — 4 open roles
 2. **מרטנס | Mertens – מקבוצת מלם תים** — 3 open roles
-3. **Elad Software Systems** — 3 open roles
-4. **Via** — 2 open roles
-5. **Payoneer** — 2 open roles
+3. **Via** — 2 open roles
+4. **Payoneer** — 2 open roles
+5. **Appsflyer** — 2 open roles
 6. **Riskified** — 2 open roles
 7. **Parallel Wireless** — 2 open roles
-8. **Palo Alto Networks** — 2 open roles
-9. **Riverside** — 2 open roles
-10. **IAI - Israel Aerospace Industries** — 2 open roles
+8. **Riverside** — 2 open roles
+9. **IAI - Israel Aerospace Industries** — 2 open roles
+10. **Dialog** — 2 open roles
 
 ## Seniority Distribution
 
 - **Junior**: 1.2% ``
-- **Mid**: 55.8% `██████████████████████`
-- **Senior**: 43.0% `█████████████████`
+- **Mid**: 54.8% `█████████████████████`
+- **Senior**: 44.0% `█████████████████`
 
 ## Salary Insights (USD, where parseable)
 
@@ -69,16 +70,17 @@ are junior-friendly** — a key metric for FlipTheScript's 600+ mentees.
 ## Location Breakdown
 
 - **Tel Aviv** — 44
-- **Israel (other)** — 26
+- **Israel (other)** — 24
 - **Haifa** — 6
-- **Herzliya** — 3
 - **Petah Tikva** — 3
-- **Jerusalem** — 3
-- **Raanana** — 1
+- **Herzliya** — 2
+- **Raanana** — 2
+- **Jerusalem** — 2
+- **Netanya** — 1
 
 ## Sources
 
-- linkedin: 71
+- linkedin: 69
 - greenhouse: 15
 
 ## Methodology
