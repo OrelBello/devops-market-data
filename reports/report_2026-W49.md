@@ -1,6 +1,6 @@
 # Israeli DevOps Job Market Report — 2026-W49
 
-_Generated December 02, 2026 • Maintained by [Orel Bello](https://www.linkedin.com/in/orel-bello/) (FlipTheScript • AWS Community Builder)_
+_Generated December 03, 2026 • Maintained by [Orel Bello](https://www.linkedin.com/in/orel-bello/) (FlipTheScript • AWS Community Builder)_
 
 
 ## Executive Summary
@@ -14,14 +14,17 @@ are junior-friendly** — a key metric for FlipTheScript's 600+ mentees.
 📉 **Total jobs**: -1 (-1.2%) vs 2026-W48
 📊 **Junior % change**: -1.2 pp
 
+**Rising skills:**
+- Argo CD: 5 → 6 (+1)
+
 **Falling skills:**
 - Security: 14 → 12 (-2)
-- Azure: 6 → 5 (-1)
-- CI/CD: 11 → 10 (-1)
-- Python: 6 → 5 (-1)
+- Observability: 5 → 4 (-1)
 - AWS: 11 → 10 (-1)
+- Azure: 6 → 5 (-1)
+- Python: 6 → 5 (-1)
 
-**New companies in top 15:** Palo Alto Networks, Logica-IT, ScaleOps, Gotfriends, TeraSky
+**New companies in top 15:** Palo Alto Networks, ScaleOps, Logica-IT, Canonical, Gotfriends
 
 ## Top 10 In-Demand Skills
 
@@ -31,29 +34,29 @@ are junior-friendly** — a key metric for FlipTheScript's 600+ mentees.
 4. **Kubernetes** — 9 mentions
 5. **Linux** — 8 mentions
 6. **Terraform** — 7 mentions
-7. **Azure** — 5 mentions
-8. **Networking** — 5 mentions
-9. **Argo CD** — 5 mentions
+7. **Argo CD** — 6 mentions
+8. **Azure** — 5 mentions
+9. **Networking** — 5 mentions
 10. **Python** — 5 mentions
 
 ## Top 10 Hiring Companies
 
-1. **Elbit Systems Israel** — 4 open roles
-2. **NVIDIA** — 4 open roles
-3. **Palo Alto Networks** — 3 open roles
-4. **Via** — 2 open roles
-5. **Payoneer** — 2 open roles
-6. **Appsflyer** — 2 open roles
-7. **Riskified** — 2 open roles
-8. **Logica-IT** — 2 open roles
-9. **Riverside** — 2 open roles
-10. **ScaleOps** — 2 open roles
+1. **Palo Alto Networks** — 5 open roles
+2. **NVIDIA** — 5 open roles
+3. **Elbit Systems Israel** — 4 open roles
+4. **ScaleOps** — 4 open roles
+5. **Via** — 2 open roles
+6. **Payoneer** — 2 open roles
+7. **Appsflyer** — 2 open roles
+8. **Riskified** — 2 open roles
+9. **Logica-IT** — 2 open roles
+10. **Riverside** — 2 open roles
 
 ## Seniority Distribution
 
 - **Junior**: 0.0% ``
-- **Mid**: 53.0% `█████████████████████`
-- **Senior**: 47.0% `██████████████████`
+- **Mid**: 50.6% `████████████████████`
+- **Senior**: 49.4% `███████████████████`
 
 ## Salary Insights (USD, where parseable)
 
@@ -65,13 +68,13 @@ are junior-friendly** — a key metric for FlipTheScript's 600+ mentees.
 
 ## Location Breakdown
 
-- **Tel Aviv** — 49
+- **Tel Aviv** — 53
 - **Israel (other)** — 17
-- **Haifa** — 5
 - **Petah Tikva** — 5
-- **Netanya** — 3
+- **Haifa** — 4
 - **Herzliya** — 2
-- **Jerusalem** — 2
+- **Netanya** — 1
+- **Jerusalem** — 1
 
 ## Sources
 
