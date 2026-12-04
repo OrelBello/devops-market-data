@@ -1,62 +1,64 @@
 # Israeli DevOps Job Market Report — 2026-W49
 
-_Generated December 03, 2026 • Maintained by [Orel Bello](https://www.linkedin.com/in/orel-bello/) (FlipTheScript • AWS Community Builder)_
+_Generated December 04, 2026 • Maintained by [Orel Bello](https://www.linkedin.com/in/orel-bello/) (FlipTheScript • AWS Community Builder)_
 
 
 ## Executive Summary
 
-We tracked **83 open DevOps / SRE / Platform / Cloud roles** in Israel this week
+We tracked **75 open DevOps / SRE / Platform / Cloud roles** in Israel this week
 across 2 sources. **0 of those (0.0%)
 are junior-friendly** — a key metric for FlipTheScript's 600+ mentees.
 
 ## Week-over-Week Trends
 
-📉 **Total jobs**: -1 (-1.2%) vs 2026-W48
+📉 **Total jobs**: -9 (-10.7%) vs 2026-W48
 📊 **Junior % change**: -1.2 pp
 
 **Rising skills:**
 - Argo CD: 5 → 6 (+1)
+- Kubernetes: 9 → 10 (+1)
+- Linux: 8 → 9 (+1)
 
 **Falling skills:**
-- Security: 14 → 12 (-2)
-- Observability: 5 → 4 (-1)
 - AWS: 11 → 10 (-1)
-- Azure: 6 → 5 (-1)
+- Security: 14 → 13 (-1)
+- CI/CD: 11 → 10 (-1)
 - Python: 6 → 5 (-1)
+- Azure: 6 → 5 (-1)
 
-**New companies in top 15:** Palo Alto Networks, ScaleOps, Logica-IT, Canonical, Gotfriends
+**New companies in top 15:** Palo Alto Networks, ScaleOps, Canonical, Gotfriends, TeraSky
 
 ## Top 10 In-Demand Skills
 
-1. **Security** — 12 mentions
-2. **AWS** — 10 mentions
-3. **CI/CD** — 10 mentions
-4. **Kubernetes** — 9 mentions
-5. **Linux** — 8 mentions
+1. **Security** — 13 mentions
+2. **Kubernetes** — 10 mentions
+3. **AWS** — 10 mentions
+4. **CI/CD** — 10 mentions
+5. **Linux** — 9 mentions
 6. **Terraform** — 7 mentions
 7. **Argo CD** — 6 mentions
 8. **Azure** — 5 mentions
 9. **Networking** — 5 mentions
-10. **Python** — 5 mentions
+10. **Observability** — 5 mentions
 
 ## Top 10 Hiring Companies
 
 1. **Palo Alto Networks** — 5 open roles
-2. **NVIDIA** — 5 open roles
-3. **Elbit Systems Israel** — 4 open roles
-4. **ScaleOps** — 4 open roles
+2. **Elbit Systems Israel** — 4 open roles
+3. **NVIDIA** — 4 open roles
+4. **ScaleOps** — 3 open roles
 5. **Via** — 2 open roles
 6. **Payoneer** — 2 open roles
 7. **Appsflyer** — 2 open roles
 8. **Riskified** — 2 open roles
-9. **Logica-IT** — 2 open roles
-10. **Riverside** — 2 open roles
+9. **Canonical** — 2 open roles
+10. **BioCatch** — 2 open roles
 
 ## Seniority Distribution
 
 - **Junior**: 0.0% ``
-- **Mid**: 50.6% `████████████████████`
-- **Senior**: 49.4% `███████████████████`
+- **Mid**: 44.0% `█████████████████`
+- **Senior**: 56.0% `██████████████████████`
 
 ## Salary Insights (USD, where parseable)
 
@@ -68,18 +70,18 @@ are junior-friendly** — a key metric for FlipTheScript's 600+ mentees.
 
 ## Location Breakdown
 
-- **Tel Aviv** — 53
-- **Israel (other)** — 17
-- **Petah Tikva** — 5
-- **Haifa** — 4
+- **Tel Aviv** — 51
+- **Israel (other)** — 14
+- **Haifa** — 3
+- **Petah Tikva** — 3
 - **Herzliya** — 2
 - **Netanya** — 1
 - **Jerusalem** — 1
 
 ## Sources
 
-- linkedin: 69
-- greenhouse: 14
+- linkedin: 60
+- greenhouse: 15
 
 ## Methodology
 
