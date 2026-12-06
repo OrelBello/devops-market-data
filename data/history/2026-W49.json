@@ -1,20 +1,20 @@
 {
-  "total_jobs": 75,
+  "total_jobs": 84,
   "by_source": {
     "greenhouse": 15,
-    "linkedin": 60
+    "linkedin": 69
   },
   "top_skills": [
     [
       "Security",
-      13
-    ],
-    [
-      "Kubernetes",
-      10
+      15
     ],
     [
       "AWS",
+      11
+    ],
+    [
+      "Kubernetes",
       10
     ],
     [
@@ -22,11 +22,11 @@
       10
     ],
     [
-      "Linux",
-      9
+      "Terraform",
+      7
     ],
     [
-      "Terraform",
+      "Linux",
       7
     ],
     [
@@ -35,6 +35,10 @@
     ],
     [
       "Azure",
+      5
+    ],
+    [
+      "GCP",
       5
     ],
     [
@@ -54,10 +58,6 @@
       4
     ],
     [
-      "GCP",
-      4
-    ],
-    [
       "Helm",
       4
     ],
@@ -72,16 +72,16 @@
       5
     ],
     [
-      "Elbit Systems Israel",
-      4
-    ],
-    [
       "NVIDIA",
       4
     ],
     [
+      "Elbit Systems Israel",
+      4
+    ],
+    [
       "ScaleOps",
-      3
+      4
     ],
     [
       "Via",
@@ -104,18 +104,6 @@
       2
     ],
     [
-      "BioCatch",
-      2
-    ],
-    [
-      "Gotfriends",
-      2
-    ],
-    [
-      "TeraSky",
-      2
-    ],
-    [
       "Nice",
       1
     ],
@@ -126,27 +114,39 @@
     [
       "Taboola",
       1
+    ],
+    [
+      "Yotpo",
+      1
+    ],
+    [
+      "Transmitsecurity",
+      1
+    ],
+    [
+      "Orcasecurity",
+      1
     ]
   ],
   "seniority_distribution": {
-    "Senior": 42,
-    "Mid": 33
+    "Senior": 48,
+    "Mid": 36
   },
   "seniority_pct": {
-    "Senior": 56.0,
-    "Mid": 44.0
+    "Senior": 57.1,
+    "Mid": 42.9
   },
   "junior_pct": 0.0,
   "junior_count": 0,
   "junior_friendly_companies": [],
   "location_distribution": {
-    "Tel Aviv": 51,
-    "Israel (other)": 14,
-    "Haifa": 3,
-    "Petah Tikva": 3,
+    "Tel Aviv": 57,
+    "Israel (other)": 17,
+    "Haifa": 4,
     "Herzliya": 2,
+    "Jerusalem": 2,
     "Netanya": 1,
-    "Jerusalem": 1
+    "Petah Tikva": 1
   },
   "salaries_parsed_count": 0,
   "salary_disclosure_rate": 0.0,
@@ -231,12 +231,6 @@
       "skill_breadth": 3,
       "hiring_strength": 1.6
     },
-    "Mentee Robotics": {
-      "open_roles": 1,
-      "seniority_levels": 1,
-      "skill_breadth": 0,
-      "hiring_strength": 1.2
-    },
     "Motorola Solutions": {
       "open_roles": 1,
       "seniority_levels": 1,
@@ -249,19 +243,13 @@
       "skill_breadth": 0,
       "hiring_strength": 1.2
     },
+    "Harmonic": {
+      "open_roles": 1,
+      "seniority_levels": 1,
+      "skill_breadth": 0,
+      "hiring_strength": 1.2
+    },
     "Deloitte": {
-      "open_roles": 1,
-      "seniority_levels": 1,
-      "skill_breadth": 0,
-      "hiring_strength": 1.2
-    },
-    "Zero Networks": {
-      "open_roles": 1,
-      "seniority_levels": 1,
-      "skill_breadth": 0,
-      "hiring_strength": 1.2
-    },
-    "Semperis": {
       "open_roles": 1,
       "seniority_levels": 1,
       "skill_breadth": 0,
@@ -273,17 +261,11 @@
       "skill_breadth": 0,
       "hiring_strength": 7.0
     },
-    "Elbit Systems Israel": {
-      "open_roles": 4,
+    "Semperis": {
+      "open_roles": 1,
       "seniority_levels": 1,
-      "skill_breadth": 2,
-      "hiring_strength": 5.8
-    },
-    "Canonical": {
-      "open_roles": 2,
-      "seniority_levels": 1,
-      "skill_breadth": 1,
-      "hiring_strength": 2.6
+      "skill_breadth": 0,
+      "hiring_strength": 1.2
     },
     "NVIDIA": {
       "open_roles": 4,
@@ -291,13 +273,163 @@
       "skill_breadth": 0,
       "hiring_strength": 5.6
     },
-    "AppCard, Inc.": {
+    "Snappy": {
+      "open_roles": 1,
+      "seniority_levels": 1,
+      "skill_breadth": 0,
+      "hiring_strength": 1.2
+    },
+    "Dream": {
+      "open_roles": 1,
+      "seniority_levels": 1,
+      "skill_breadth": 0,
+      "hiring_strength": 1.2
+    },
+    "Webiks": {
+      "open_roles": 1,
+      "seniority_levels": 1,
+      "skill_breadth": 0,
+      "hiring_strength": 1.2
+    },
+    "Elbit Systems Israel": {
+      "open_roles": 4,
+      "seniority_levels": 1,
+      "skill_breadth": 2,
+      "hiring_strength": 5.8
+    },
+    "Experis Israel": {
+      "open_roles": 1,
+      "seniority_levels": 1,
+      "skill_breadth": 0,
+      "hiring_strength": 1.2
+    },
+    "TechSee": {
+      "open_roles": 1,
+      "seniority_levels": 1,
+      "skill_breadth": 0,
+      "hiring_strength": 1.2
+    },
+    "Pacaya HR Experts": {
+      "open_roles": 1,
+      "seniority_levels": 1,
+      "skill_breadth": 0,
+      "hiring_strength": 1.2
+    },
+    "Helfy": {
+      "open_roles": 1,
+      "seniority_levels": 1,
+      "skill_breadth": 0,
+      "hiring_strength": 1.2
+    },
+    "Datarails": {
+      "open_roles": 1,
+      "seniority_levels": 1,
+      "skill_breadth": 0,
+      "hiring_strength": 1.2
+    },
+    "Sela": {
+      "open_roles": 1,
+      "seniority_levels": 1,
+      "skill_breadth": 0,
+      "hiring_strength": 1.2
+    },
+    "ScaleOps": {
+      "open_roles": 4,
+      "seniority_levels": 2,
+      "skill_breadth": 0,
+      "hiring_strength": 5.6
+    },
+    "Canonical": {
+      "open_roles": 2,
+      "seniority_levels": 1,
+      "skill_breadth": 1,
+      "hiring_strength": 2.6
+    },
+    "Transmit Security": {
+      "open_roles": 1,
+      "seniority_levels": 1,
+      "skill_breadth": 0,
+      "hiring_strength": 1.2
+    },
+    "Surecomp": {
+      "open_roles": 1,
+      "seniority_levels": 1,
+      "skill_breadth": 0,
+      "hiring_strength": 1.2
+    },
+    "Paragon": {
+      "open_roles": 1,
+      "seniority_levels": 1,
+      "skill_breadth": 0,
+      "hiring_strength": 1.2
+    },
+    "מרטנס | Mertens – מקבוצת מלם תים": {
+      "open_roles": 1,
+      "seniority_levels": 1,
+      "skill_breadth": 0,
+      "hiring_strength": 1.2
+    },
+    "Gotfriends": {
+      "open_roles": 1,
+      "seniority_levels": 1,
+      "skill_breadth": 0,
+      "hiring_strength": 1.2
+    },
+    "TeraSky": {
+      "open_roles": 1,
+      "seniority_levels": 1,
+      "skill_breadth": 0,
+      "hiring_strength": 1.2
+    },
+    "Applied Materials - Israel": {
+      "open_roles": 1,
+      "seniority_levels": 1,
+      "skill_breadth": 0,
+      "hiring_strength": 1.2
+    },
+    "DriveNets": {
       "open_roles": 1,
       "seniority_levels": 1,
       "skill_breadth": 0,
       "hiring_strength": 1.2
     },
     "QualityAI": {
+      "open_roles": 1,
+      "seniority_levels": 1,
+      "skill_breadth": 0,
+      "hiring_strength": 1.2
+    },
+    "Infinidat": {
+      "open_roles": 1,
+      "seniority_levels": 1,
+      "skill_breadth": 1,
+      "hiring_strength": 1.3
+    },
+    "Medtronic": {
+      "open_roles": 1,
+      "seniority_levels": 1,
+      "skill_breadth": 0,
+      "hiring_strength": 1.2
+    },
+    "Zadara": {
+      "open_roles": 1,
+      "seniority_levels": 1,
+      "skill_breadth": 0,
+      "hiring_strength": 1.2
+    },
+    "Connecteam": {
+      "open_roles": 1,
+      "seniority_levels": 1,
+      "skill_breadth": 1,
+      "hiring_strength": 1.3
+    },
+    "Kaltura": {
+      "open_roles": 1,
+      "seniority_levels": 1,
+      "skill_breadth": 0,
+      "hiring_strength": 1.2
+    },
+    "AppCard, Inc.": {
       "open_roles": 1,
       "seniority_levels": 1,
       "skill_breadth": 0,
@@ -315,91 +447,13 @@
       "skill_breadth": 0,
       "hiring_strength": 1.2
     },
+    "Viz.ai": {
+      "open_roles": 1,
+      "seniority_levels": 1,
+      "skill_breadth": 0,
+      "hiring_strength": 1.2
+    },
     "ServiceNow": {
-      "open_roles": 1,
-      "seniority_levels": 1,
-      "skill_breadth": 0,
-      "hiring_strength": 1.2
-    },
-    "BioCatch": {
-      "open_roles": 2,
-      "seniority_levels": 2,
-      "skill_breadth": 0,
-      "hiring_strength": 2.8
-    },
-    "Transmit Security": {
-      "open_roles": 1,
-      "seniority_levels": 1,
-      "skill_breadth": 0,
-      "hiring_strength": 1.2
-    },
-    "Bluevine": {
-      "open_roles": 1,
-      "seniority_levels": 1,
-      "skill_breadth": 0,
-      "hiring_strength": 1.2
-    },
-    "ScaleOps": {
-      "open_roles": 3,
-      "seniority_levels": 2,
-      "skill_breadth": 0,
-      "hiring_strength": 4.2
-    },
-    "DriveNets": {
-      "open_roles": 1,
-      "seniority_levels": 1,
-      "skill_breadth": 0,
-      "hiring_strength": 1.2
-    },
-    "TechSee": {
-      "open_roles": 1,
-      "seniority_levels": 1,
-      "skill_breadth": 0,
-      "hiring_strength": 1.2
-    },
-    "Paragon": {
-      "open_roles": 1,
-      "seniority_levels": 1,
-      "skill_breadth": 0,
-      "hiring_strength": 1.2
-    },
-    "Surecomp": {
-      "open_roles": 1,
-      "seniority_levels": 1,
-      "skill_breadth": 0,
-      "hiring_strength": 1.2
-    },
-    "Gotfriends": {
-      "open_roles": 2,
-      "seniority_levels": 1,
-      "skill_breadth": 0,
-      "hiring_strength": 2.4
-    },
-    "Kaltura": {
-      "open_roles": 1,
-      "seniority_levels": 1,
-      "skill_breadth": 0,
-      "hiring_strength": 1.2
-    },
-    "Novee Security": {
-      "open_roles": 1,
-      "seniority_levels": 1,
-      "skill_breadth": 0,
-      "hiring_strength": 1.2
-    },
-    "Guesty": {
-      "open_roles": 1,
-      "seniority_levels": 1,
-      "skill_breadth": 0,
-      "hiring_strength": 1.2
-    },
-    "Claroty for Healthcare": {
-      "open_roles": 1,
-      "seniority_levels": 1,
-      "skill_breadth": 0,
-      "hiring_strength": 1.2
-    },
-    "Earnix": {
       "open_roles": 1,
       "seniority_levels": 1,
       "skill_breadth": 0,
@@ -411,7 +465,25 @@
       "skill_breadth": 0,
       "hiring_strength": 1.2
     },
+    "Claroty for Healthcare": {
+      "open_roles": 1,
+      "seniority_levels": 1,
+      "skill_breadth": 0,
+      "hiring_strength": 1.2
+    },
+    "Guesty": {
+      "open_roles": 1,
+      "seniority_levels": 1,
+      "skill_breadth": 0,
+      "hiring_strength": 1.2
+    },
     "Extreme": {
+      "open_roles": 1,
+      "seniority_levels": 1,
+      "skill_breadth": 0,
+      "hiring_strength": 1.2
+    },
+    "Personetics": {
       "open_roles": 1,
       "seniority_levels": 1,
       "skill_breadth": 0,
@@ -423,43 +495,13 @@
       "skill_breadth": 0,
       "hiring_strength": 1.2
     },
-    "מרטנס | Mertens – מקבוצת מלם תים": {
-      "open_roles": 1,
-      "seniority_levels": 1,
-      "skill_breadth": 0,
-      "hiring_strength": 1.2
-    },
-    "Sela": {
-      "open_roles": 1,
-      "seniority_levels": 1,
-      "skill_breadth": 0,
-      "hiring_strength": 1.2
-    },
-    "Helfy": {
-      "open_roles": 1,
-      "seniority_levels": 1,
-      "skill_breadth": 0,
-      "hiring_strength": 1.2
-    },
     "AudioCodes": {
       "open_roles": 1,
       "seniority_levels": 1,
       "skill_breadth": 0,
       "hiring_strength": 1.2
     },
-    "TeraSky": {
-      "open_roles": 2,
-      "seniority_levels": 1,
-      "skill_breadth": 0,
-      "hiring_strength": 2.4
-    },
-    "Shavit Software": {
-      "open_roles": 1,
-      "seniority_levels": 1,
-      "skill_breadth": 1,
-      "hiring_strength": 1.3
-    },
-    "Dayo-Tech": {
+    "Discreation": {
       "open_roles": 1,
       "seniority_levels": 1,
       "skill_breadth": 0,
@@ -471,25 +513,49 @@
       "skill_breadth": 0,
       "hiring_strength": 1.2
     },
-    "Reline IT Solutions": {
+    "Zenity": {
       "open_roles": 1,
       "seniority_levels": 1,
       "skill_breadth": 0,
       "hiring_strength": 1.2
     },
-    "JobsSeek": {
+    "Zenity Engineering": {
       "open_roles": 1,
       "seniority_levels": 1,
-      "skill_breadth": 1,
-      "hiring_strength": 1.3
+      "skill_breadth": 0,
+      "hiring_strength": 1.2
     },
-    "Experis": {
+    "SQLink Group": {
       "open_roles": 1,
       "seniority_levels": 1,
-      "skill_breadth": 1,
-      "hiring_strength": 1.3
+      "skill_breadth": 0,
+      "hiring_strength": 1.2
+    },
+    "Octally Integration": {
+      "open_roles": 1,
+      "seniority_levels": 1,
+      "skill_breadth": 2,
+      "hiring_strength": 1.4
     },
     "Mobileye": {
+      "open_roles": 1,
+      "seniority_levels": 1,
+      "skill_breadth": 1,
+      "hiring_strength": 1.3
+    },
+    "Novee Security": {
+      "open_roles": 1,
+      "seniority_levels": 1,
+      "skill_breadth": 0,
+      "hiring_strength": 1.2
+    },
+    "Bluevine": {
+      "open_roles": 1,
+      "seniority_levels": 1,
+      "skill_breadth": 0,
+      "hiring_strength": 1.2
+    },
+    "Spines": {
       "open_roles": 1,
       "seniority_levels": 1,
       "skill_breadth": 1,
@@ -529,8 +595,8 @@
     ],
     [
       "ScaleOps",
-      4.2,
-      3
+      5.6,
+      4
     ],
     [
       "Payoneer",
@@ -543,23 +609,8 @@
       1
     ],
     [
-      "BioCatch",
-      2.8,
-      2
-    ],
-    [
       "Canonical",
       2.6,
-      2
-    ],
-    [
-      "Gotfriends",
-      2.4,
-      2
-    ],
-    [
-      "TeraSky",
-      2.4,
       2
     ],
     [
@@ -571,47 +622,62 @@
       "Orcasecurity",
       2.2,
       1
+    ],
+    [
+      "Taboola",
+      1.9,
+      1
+    ],
+    [
+      "Jfrog",
+      1.8,
+      1
+    ],
+    [
+      "Elastic",
+      1.6,
+      1
     ]
   ],
   "week": "2026-W49",
   "diagnostics": {
     "greenhouse": {
       "jobs": 15,
-      "elapsed_s": 11.8,
+      "elapsed_s": 9.8,
       "ok": true
     },
     "linkedin": {
-      "jobs": 63,
-      "elapsed_s": 71.8,
+      "jobs": 71,
+      "elapsed_s": 69.2,
       "ok": true
     },
     "indeed_il": {
       "jobs": 0,
-      "elapsed_s": 8.2,
+      "elapsed_s": 8.5,
       "ok": true
     },
     "lever": {
       "jobs": 0,
-      "elapsed_s": 1.4,
+      "elapsed_s": 2.3,
       "ok": true
     },
     "alljobs": {
       "jobs": 0,
-      "elapsed_s": 37.8,
+      "elapsed_s": 231.5,
       "ok": true
     },
     "drushim": {
       "jobs": 0,
-      "elapsed_s": 16.4,
+      "elapsed_s": 13.4,
       "ok": true
     },
     "jobmaster": {
       "jobs": 0,
-      "elapsed_s": 33.3,
+      "elapsed_s": 28.4,
       "ok": true
     }
   },
-  "raw_count": 78,
-  "deduped_count": 75,
-  "saved_at": "2026-12-04T14:42:52"
+  "raw_count": 86,
+  "deduped_count": 84,
+  "saved_at": "2026-12-06T15:37:24"
 }
