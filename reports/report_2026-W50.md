@@ -1,32 +1,33 @@
 # Israeli DevOps Job Market Report — 2026-W50
 
-_Generated December 08, 2026 • Maintained by [Orel Bello](https://www.linkedin.com/in/orel-bello/) (FlipTheScript • AWS Community Builder)_
+_Generated December 09, 2026 • Maintained by [Orel Bello](https://www.linkedin.com/in/orel-bello/) (FlipTheScript • AWS Community Builder)_
 
 
 ## Executive Summary
 
 We tracked **86 open DevOps / SRE / Platform / Cloud roles** in Israel this week
-across 2 sources. **2 of those (2.3%)
+across 2 sources. **1 of those (1.2%)
 are junior-friendly** — a key metric for FlipTheScript's 600+ mentees.
 
 ## Week-over-Week Trends
 
 📈 **Total jobs**: +2 (+2.4%) vs 2026-W49
-📊 **Junior % change**: +2.3 pp
+📊 **Junior % change**: +1.2 pp
 
 **Rising skills:**
 - GCP: 5 → 7 (+2)
-- Python: 5 → 7 (+2)
-- Networking: 5 → 6 (+1)
 - Docker: 4 → 5 (+1)
+- Azure: 5 → 6 (+1)
+- Python: 5 → 6 (+1)
 - Observability: 5 → 6 (+1)
 
 **Falling skills:**
 - Security: 15 → 12 (-3)
-- Kubernetes: 10 → 9 (-1)
 - Linux: 7 → 6 (-1)
+- Argo CD: 6 → 5 (-1)
+- Kubernetes: 10 → 9 (-1)
 
-**New companies in top 15:** Dream, Stealth AI Startup, TeraSky, Similarweb
+**New companies in top 15:** Dream, monday.com, מרטנס | Mertens – מקבוצת מלם תים, Stealth AI Startup, Similarweb
 
 ## Top 10 In-Demand Skills
 
@@ -36,29 +37,29 @@ are junior-friendly** — a key metric for FlipTheScript's 600+ mentees.
 4. **Kubernetes** — 9 mentions
 5. **GCP** — 7 mentions
 6. **Terraform** — 7 mentions
-7. **Python** — 7 mentions
-8. **Azure** — 6 mentions
-9. **Linux** — 6 mentions
-10. **Networking** — 6 mentions
+7. **Azure** — 6 mentions
+8. **Linux** — 6 mentions
+9. **Networking** — 6 mentions
+10. **Observability** — 6 mentions
 
 ## Top 10 Hiring Companies
 
 1. **Elbit Systems Israel** — 4 open roles
-2. **Palo Alto Networks** — 3 open roles
-3. **Via** — 2 open roles
-4. **Payoneer** — 2 open roles
-5. **Appsflyer** — 2 open roles
-6. **Riskified** — 2 open roles
-7. **NVIDIA** — 2 open roles
-8. **Dream** — 2 open roles
-9. **Canonical** — 2 open roles
-10. **Stealth AI Startup** — 2 open roles
+2. **NVIDIA** — 3 open roles
+3. **Dream** — 3 open roles
+4. **monday.com** — 3 open roles
+5. **Via** — 2 open roles
+6. **Payoneer** — 2 open roles
+7. **Appsflyer** — 2 open roles
+8. **Riskified** — 2 open roles
+9. **Palo Alto Networks** — 2 open roles
+10. **מרטנס | Mertens – מקבוצת מלם תים** — 2 open roles
 
 ## Seniority Distribution
 
-- **Junior**: 2.3% ``
-- **Mid**: 48.8% `███████████████████`
-- **Senior**: 48.8% `███████████████████`
+- **Junior**: 1.2% ``
+- **Mid**: 51.2% `████████████████████`
+- **Senior**: 47.7% `███████████████████`
 
 ## Salary Insights (USD, where parseable)
 
@@ -71,11 +72,11 @@ are junior-friendly** — a key metric for FlipTheScript's 600+ mentees.
 ## Location Breakdown
 
 - **Tel Aviv** — 57
-- **Israel (other)** — 15
+- **Israel (other)** — 16
 - **Haifa** — 6
-- **Petah Tikva** — 5
+- **Petah Tikva** — 3
 - **Herzliya** — 2
-- **Jerusalem** — 1
+- **Jerusalem** — 2
 
 ## Sources
 

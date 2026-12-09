@@ -1,46 +1,45 @@
 # 🪜 Israeli DevOps — Junior Pipeline Report — 2026-W50
 
-_Generated December 08, 2026 • Maintained by [Orel Bello](https://www.linkedin.com/in/orel-bello/) (FlipTheScript • AWS Community Builder)_
+_Generated December 09, 2026 • Maintained by [Orel Bello](https://www.linkedin.com/in/orel-bello/) (FlipTheScript • AWS Community Builder)_
 
 
 > **Who this is for:** anyone in IT / Help Desk / Support / SysAdmin / Bootcamp grad / career-switcher who wants to break into DevOps. Every role on this list **requires DevOps stack tech** (Linux, Python, AWS, Docker, K8s, CI/CD…) — meaning you'll be paid to learn the right tools.
 
 ## This week, by the numbers
 
-We tracked **40 junior-pipeline roles** in Israel that mention real DevOps stack:
+We tracked **42 junior-pipeline roles** in Israel that mention real DevOps stack:
 
 - **Help Desk / IT Support** — 18
-- **SysAdmin / NOC** — 14
+- **SysAdmin / NOC** — 17
 - **Junior SRE / Cloud / Platform** — 3
 - **Junior DevOps** — 2
 - **Trainee / Bootcamp Grad** — 2
-- **Junior SysAdmin / Linux** — 1
 
-(1 additional LinkedIn-only postings need manual JD review for stack — see "All Jobs" tab in the dashboard.)
+(2 additional LinkedIn-only postings need manual JD review for stack — see "All Jobs" tab in the dashboard.)
 
 ## 🔥 What stack do these roles need?
 
 These are the technologies a DevOps-aspiring junior should focus on learning, ranked by demand:
 
 1. **Troubleshooting** — required in 28 roles
-2. **Linux** — required in 21 roles
+2. **Linux** — required in 22 roles
 3. **Cloud (any)** — required in 19 roles
-4. **Networking** — required in 18 roles
-5. **Python** — required in 17 roles
-6. **Bash/Shell** — required in 16 roles
-7. **Monitoring** — required in 16 roles
+4. **Networking** — required in 19 roles
+5. **Python** — required in 15 roles
+6. **Bash/Shell** — required in 15 roles
+7. **Monitoring** — required in 15 roles
 8. **Automation** — required in 15 roles
 9. **Active Directory** — required in 11 roles
-10. **Virtualization** — required in 10 roles
+10. **Virtualization** — required in 11 roles
 
 ## 🏢 Companies hiring for the pipeline
 
-1. **Commit** — 2 role(s)
-2. **Oracle** — 2 role(s)
-3. **Via** — 1 role(s)
-4. **Jfrog** — 1 role(s)
-5. **Gongio** — 1 role(s)
-6. **Appsflyer** — 1 role(s)
+1. **מרטנס | Mertens – מקבוצת מלם תים** — 2 role(s)
+2. **Mobileye** — 2 role(s)
+3. **Oracle** — 2 role(s)
+4. **Via** — 1 role(s)
+5. **Jfrog** — 1 role(s)
+6. **Gongio** — 1 role(s)
 7. **Forter** — 1 role(s)
 8. **Optimove** — 1 role(s)
 9. **Snappy** — 1 role(s)
@@ -63,13 +62,6 @@ These are the technologies a DevOps-aspiring junior should focus on learning, ra
 **Stack you'll work with:** Python, Bash/Shell, AWS, GCP, Cloud (any), Kubernetes
 
 🔗 [View role](https://il.linkedin.com/jobs/view/junior-devops-engineer-at-snappy-4487504183)
-
-### IT & Junior DevOps Engineer — 8fig
-📍 Tel Aviv-Yafo, Tel Aviv District, Israel • 🎯 Learning Score: 100/100 • 🪜 Junior DevOps
-
-**Stack you'll work with:** Linux, Python, Bash/Shell, AWS, Cloud (any), CI/CD
-
-🔗 [View role](https://il.linkedin.com/jobs/view/it-junior-devops-engineer-at-8fig-4499245683)
 
 ### Junior System & Infrastructure Engineer — Final
 📍 Ramat HaSharon, Tel Aviv District, Israel • 🎯 Learning Score: 88/100 • 🪜 Junior SRE / Cloud / Platform
@@ -98,6 +90,13 @@ These are the technologies a DevOps-aspiring junior should focus on learning, ra
 **Stack you'll work with:** Linux, Python, Bash/Shell, Docker, CI/CD, Git
 
 🔗 [View role](https://il.linkedin.com/jobs/view/junior-technical-operations-engineer-at-igates-information-gates-ltd-4452212223)
+
+### Cloud Infrastructure Operations Engineer (38397) — מרטנס | Mertens – מקבוצת מלם תים
+📍 Center District, Israel • 🎯 Learning Score: 76/100 • 🪜 SysAdmin / NOC
+
+**Stack you'll work with:** Bash/Shell, AWS, GCP, Cloud (any), Docker, Terraform/IaC
+
+🔗 [View role](https://il.linkedin.com/jobs/view/cloud-infrastructure-operations-engineer-38397-at-%D7%9E%D7%A8%D7%98%D7%A0%D7%A1-mertens-%E2%80%93-%D7%9E%D7%A7%D7%91%D7%95%D7%A6%D7%AA-%D7%9E%D7%9C%D7%9D-%D7%AA%D7%99%D7%9D-4500276438)
 
 ### Junior Developer and Data Analyst – SAP HANA Cloud Control Plane – Cost Optimization & TCO — SAP
 📍 Raanana, Center District, Israel • 🎯 Learning Score: 72/100 • 🪜 Junior SRE / Cloud / Platform
