@@ -1,84 +1,87 @@
 {
-  "generated_at": "2026-12-10T22:26:06",
+  "generated_at": "2026-12-11T23:16:58",
   "week": "2026-W50",
   "stats_for_sheets": {
-    "total_jobs": 32,
+    "total_jobs": 55,
     "by_source": {
       "greenhouse": 6,
-      "linkedin": 25,
-      "remoteok": 1
+      "linkedin": 47,
+      "remoteok": 2
     },
     "bucket_distribution": {
-      "SysAdmin / NOC": 15,
-      "Help Desk / IT Support": 8,
+      "Help Desk / IT Support": 33,
+      "SysAdmin / NOC": 14,
       "Trainee / Bootcamp Grad": 3,
       "Junior SRE / Cloud / Platform": 3,
-      "Junior DevOps": 2,
-      "Junior SysAdmin / Linux": 1
+      "Junior DevOps": 2
     },
     "top_stack": [
       [
         "Troubleshooting",
-        18
-      ],
-      [
-        "Linux",
-        17
-      ],
-      [
-        "Cloud (any)",
-        15
-      ],
-      [
-        "Monitoring",
-        14
+        36
       ],
       [
         "Networking",
-        14
+        26
       ],
       [
-        "Python",
-        13
+        "Cloud (any)",
+        23
       ],
       [
-        "Bash/Shell",
-        12
+        "Linux",
+        20
       ],
       [
         "Automation",
-        11
+        19
       ],
       [
-        "Virtualization",
-        9
-      ],
-      [
-        "Azure",
-        6
-      ],
-      [
-        "GCP",
-        6
-      ],
-      [
-        "Docker",
-        5
-      ],
-      [
-        "Kubernetes",
-        5
+        "Bash/Shell",
+        17
       ],
       [
         "Active Directory",
-        5
+        17
+      ],
+      [
+        "Python",
+        16
+      ],
+      [
+        "Monitoring",
+        16
+      ],
+      [
+        "Azure",
+        10
+      ],
+      [
+        "Virtualization",
+        10
       ],
       [
         "AWS",
-        4
+        8
+      ],
+      [
+        "GCP",
+        7
+      ],
+      [
+        "Git",
+        6
+      ],
+      [
+        "Terraform/IaC",
+        6
       ]
     ],
     "top_companies": [
+      [
+        "abra",
+        3
+      ],
       [
         "Via",
         2
@@ -88,7 +91,23 @@
         2
       ],
       [
+        "Commit",
+        2
+      ],
+      [
+        "Mobileye",
+        2
+      ],
+      [
         "Oracle",
+        2
+      ],
+      [
+        "Log-On Software",
+        2
+      ],
+      [
+        "CommBox",
         2
       ],
       [
@@ -118,40 +137,20 @@
       [
         "8fig",
         1
-      ],
-      [
-        "iGATES - INFORMATION GATES Ltd",
-        1
-      ],
-      [
-        "abra",
-        1
-      ],
-      [
-        "SAP",
-        1
-      ],
-      [
-        "Upwind Security",
-        1
-      ],
-      [
-        "Gini-Apps",
-        1
       ]
     ],
     "location_distribution": {
-      "Tel Aviv": 15,
-      "Israel (other)": 10,
-      "Petah Tikva": 3,
-      "Jerusalem": 2,
+      "Tel Aviv": 27,
+      "Israel (other)": 17,
+      "Petah Tikva": 6,
+      "Jerusalem": 3,
       "Raanana": 1,
       "Haifa": 1
     },
-    "needs_review_count": 2,
-    "new_count_24h": 2,
-    "new_count_7d": 10,
-    "total_tracked_jobs": 239
+    "needs_review_count": 4,
+    "new_count_24h": 6,
+    "new_count_7d": 20,
+    "total_tracked_jobs": 245
   },
   "diagnostics": {
     "greenhouse": {
@@ -160,19 +159,19 @@
       "ok": true
     },
     "linkedin": {
-      "jobs": 26,
-      "elapsed_s": 140.8,
+      "jobs": 49,
+      "elapsed_s": 193.2,
       "ok": true
     },
     "remoteok": {
-      "jobs": 1,
-      "elapsed_s": 0.6,
+      "jobs": 2,
+      "elapsed_s": 0.5,
       "ok": true
     }
   },
   "report_md_path": "/home/runner/work/devops-market-data/devops-market-data/reports/jr_report_2026-W50.md",
   "linkedin_md_path": "/home/runner/work/devops-market-data/devops-market-data/reports/jr_linkedin_2026-W50.md",
-  "snapshot_path": "/home/runner/work/devops-market-data/devops-market-data/data/snapshots/jr_jobs_20261210_222606.json",
+  "snapshot_path": "/home/runner/work/devops-market-data/devops-market-data/data/snapshots/jr_jobs_20261211_231658.json",
   "jobs_for_sheet": [
     {
       "title": "Developer Support Engineer - Netanya",
@@ -186,7 +185,7 @@
       "url": "https://join.jfrog.com/job/?job=8264438&gh_jid=8264438",
       "first_seen_at": "2026-10-13",
       "is_new_today": false,
-      "days_open": 58
+      "days_open": 59
     },
     {
       "title": "Junior DevOps Engineer",
@@ -200,21 +199,49 @@
       "url": "https://il.linkedin.com/jobs/view/junior-devops-engineer-at-snappy-4487504183",
       "first_seen_at": "2026-11-05",
       "is_new_today": false,
-      "days_open": 35
+      "days_open": 36
     },
     {
-      "title": "Cloud Monitoring Engineer (Student Position)",
-      "company": "Upwind Security",
-      "location": "Ramat Gan, Tel Aviv District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "AWS, Azure, GCP, Cloud (any), Docker, Kubernetes, Monitoring, Automation, Troubleshooting",
-      "score": 83,
+      "title": "IT & Junior DevOps Engineer",
+      "company": "8fig",
+      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+      "bucket": "Junior DevOps",
+      "stack": "Linux, Python, Bash/Shell, AWS, Cloud (any), CI/CD, Git, Monitoring",
+      "score": 100,
       "needs_review": false,
       "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/cloud-monitoring-engineer-student-position-at-upwind-security-4476759903",
-      "first_seen_at": "2026-10-08",
+      "url": "https://il.linkedin.com/jobs/view/it-junior-devops-engineer-at-8fig-4499245683",
+      "first_seen_at": "2026-12-07",
       "is_new_today": false,
-      "days_open": 63
+      "days_open": 4
+    },
+    {
+      "title": "Junior System & Infrastructure Engineer",
+      "company": "Final",
+      "location": "Ramat HaSharon, Tel Aviv District, Israel",
+      "bucket": "Junior SRE / Cloud / Platform",
+      "stack": "Linux, Python, Bash/Shell, Cloud (any), Terraform/IaC, Networking, Monitoring, Automation, Troubleshooting",
+      "score": 88,
+      "needs_review": false,
+      "source": "linkedin",
+      "url": "https://il.linkedin.com/jobs/view/junior-system-infrastructure-engineer-at-final-4499239197",
+      "first_seen_at": "2026-12-07",
+      "is_new_today": false,
+      "days_open": 4
+    },
+    {
+      "title": "System Administrator",
+      "company": "Kaltura",
+      "location": "Bnei Brak, Tel Aviv District, Israel",
+      "bucket": "SysAdmin / NOC",
+      "stack": "Linux, Bash/Shell, AWS, Azure, Cloud (any), Terraform/IaC, Networking, Monitoring, Active Directory, Automation, Troubleshooting",
+      "score": 84,
+      "needs_review": false,
+      "source": "linkedin",
+      "url": "https://il.linkedin.com/jobs/view/system-administrator-at-kaltura-4485219378",
+      "first_seen_at": "2026-11-01",
+      "is_new_today": false,
+      "days_open": 40
     },
     {
       "title": "Junior Technical Operations Engineer",
@@ -228,7 +255,7 @@
       "url": "https://il.linkedin.com/jobs/view/junior-technical-operations-engineer-at-igates-information-gates-ltd-4452212223",
       "first_seen_at": "2026-11-17",
       "is_new_today": false,
-      "days_open": 23
+      "days_open": 24
     },
     {
       "title": "Cloud Infrastructure Operations Engineer (38397)",
@@ -242,7 +269,7 @@
       "url": "https://il.linkedin.com/jobs/view/cloud-infrastructure-operations-engineer-38397-at-%D7%9E%D7%A8%D7%98%D7%A0%D7%A1-mertens-%E2%80%93-%D7%9E%D7%A7%D7%91%D7%95%D7%A6%D7%AA-%D7%9E%D7%9C%D7%9D-%D7%AA%D7%99%D7%9D-4500276438",
       "first_seen_at": "2026-12-09",
       "is_new_today": false,
-      "days_open": 1
+      "days_open": 2
     },
     {
       "title": "Junior Developer and Data Analyst – SAP HANA Cloud Control Plane – Cost Optimization & TCO",
@@ -256,7 +283,7 @@
       "url": "https://il.linkedin.com/jobs/view/junior-developer-and-data-analyst-%E2%80%93-sap-hana-cloud-control-plane-%E2%80%93-cost-optimization-tco-at-sap-4493449127",
       "first_seen_at": "2026-11-25",
       "is_new_today": false,
-      "days_open": 15
+      "days_open": 16
     },
     {
       "title": "System Administrator – AI Infrastructure",
@@ -270,7 +297,7 @@
       "url": "https://il.linkedin.com/jobs/view/system-administrator-%E2%80%93-ai-infrastructure-at-bet-shemesh-engines-ltd-4494003204",
       "first_seen_at": "2026-12-03",
       "is_new_today": false,
-      "days_open": 7
+      "days_open": 8
     },
     {
       "title": "Junior Integration Support Engineer",
@@ -284,7 +311,7 @@
       "url": "https://il.linkedin.com/jobs/view/junior-integration-support-engineer-at-abra-4499877358",
       "first_seen_at": "2026-12-08",
       "is_new_today": false,
-      "days_open": 2
+      "days_open": 3
     },
     {
       "title": "Linux System Administrator",
@@ -298,7 +325,7 @@
       "url": "https://il.linkedin.com/jobs/view/linux-system-administrator-at-mobileye-4496939220",
       "first_seen_at": "2026-12-03",
       "is_new_today": false,
-      "days_open": 7
+      "days_open": 8
     },
     {
       "title": "NOC Analyst",
@@ -312,7 +339,7 @@
       "url": "https://il.linkedin.com/jobs/view/noc-analyst-at-commit-4489979954",
       "first_seen_at": "2026-11-12",
       "is_new_today": false,
-      "days_open": 28
+      "days_open": 29
     },
     {
       "title": "Junior CAD Engineer, University Graduate, Google Cloud",
@@ -326,7 +353,21 @@
       "url": "https://il.linkedin.com/jobs/view/junior-cad-engineer-university-graduate-google-cloud-at-google-4483213993",
       "first_seen_at": "2026-10-27",
       "is_new_today": false,
-      "days_open": 44
+      "days_open": 45
+    },
+    {
+      "title": "IT Support Specialist",
+      "company": "Cato Networks",
+      "location": "Tel Aviv District, Israel",
+      "bucket": "Help Desk / IT Support",
+      "stack": "Python, Bash/Shell, AWS, Azure, Cloud (any), Networking, Automation, Troubleshooting",
+      "score": 54,
+      "needs_review": false,
+      "source": "linkedin",
+      "url": "https://il.linkedin.com/jobs/view/it-support-specialist-at-cato-networks-4476714058",
+      "first_seen_at": "2026-11-01",
+      "is_new_today": false,
+      "days_open": 40
     },
     {
       "title": "System Administrator",
@@ -340,7 +381,7 @@
       "url": "https://il.linkedin.com/jobs/view/system-administrator-at-iscar-israel-4489434658",
       "first_seen_at": "2026-11-10",
       "is_new_today": false,
-      "days_open": 30
+      "days_open": 31
     },
     {
       "title": "Data Operations Student - Nights & Weekend shifts",
@@ -354,35 +395,35 @@
       "url": "https://il.linkedin.com/jobs/view/data-operations-student-nights-weekend-shifts-at-voyantis-4494577183",
       "first_seen_at": "2026-12-02",
       "is_new_today": false,
-      "days_open": 8
+      "days_open": 9
     },
     {
-      "title": "Junior Physicist / System Engineer",
-      "company": "HEQA Security",
-      "location": "Modiin-Maccabim-Reut, Center District, Israel",
-      "bucket": "Junior SysAdmin / Linux",
-      "stack": "Python, Bash/Shell, Cloud (any), Networking, Automation",
-      "score": 41,
-      "needs_review": false,
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/junior-physicist-system-engineer-at-heqa-security-4498778407",
-      "first_seen_at": "2026-12-10",
-      "is_new_today": true,
-      "days_open": 0
-    },
-    {
-      "title": "Linux System Administrator -5710",
-      "company": "entrypoint",
-      "location": "Rosh HaAyin, Center District, Israel",
-      "bucket": "SysAdmin / NOC",
-      "stack": "Linux, Bash/Shell, Networking, Monitoring, Virtualization, Troubleshooting",
+      "title": "Help Desk Specialist",
+      "company": "Energix - Renewable Energies",
+      "location": "Ramat Gan, Tel Aviv District, Israel",
+      "bucket": "Help Desk / IT Support",
+      "stack": "AWS, Azure, GCP, Cloud (any), Networking, Troubleshooting",
       "score": 40,
       "needs_review": false,
       "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/linux-system-administrator-5710-at-entrypoint-4488681179",
-      "first_seen_at": "2026-11-11",
+      "url": "https://il.linkedin.com/jobs/view/help-desk-specialist-at-energix-renewable-energies-4491138147",
+      "first_seen_at": "2026-11-27",
       "is_new_today": false,
-      "days_open": 29
+      "days_open": 14
+    },
+    {
+      "title": "IT Support Engineer",
+      "company": "G2 Risk Solutions",
+      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+      "bucket": "Help Desk / IT Support",
+      "stack": "AWS, GCP, Cloud (any), Git, Automation, Troubleshooting",
+      "score": 40,
+      "needs_review": false,
+      "source": "linkedin",
+      "url": "https://il.linkedin.com/jobs/view/it-support-engineer-at-g2-risk-solutions-4493084913",
+      "first_seen_at": "2026-11-30",
+      "is_new_today": false,
+      "days_open": 11
     },
     {
       "title": "NOC Operator",
@@ -396,7 +437,7 @@
       "url": "https://il.linkedin.com/jobs/view/noc-operator-at-raft-technologies-4433796227",
       "first_seen_at": "2026-10-12",
       "is_new_today": false,
-      "days_open": 59
+      "days_open": 60
     },
     {
       "title": "System Administrator for Computing Qual (testing)",
@@ -410,7 +451,35 @@
       "url": "https://il.linkedin.com/jobs/view/system-administrator-for-computing-qual-testing-at-applied-materials-israel-4484383440",
       "first_seen_at": "2026-11-03",
       "is_new_today": false,
-      "days_open": 37
+      "days_open": 38
+    },
+    {
+      "title": "IT Service Desk Specialist",
+      "company": "Papaya Global",
+      "location": "Herzliya, Tel Aviv District, Israel",
+      "bucket": "Help Desk / IT Support",
+      "stack": "Bash/Shell, Azure, Cloud (any), Networking, Automation, Troubleshooting",
+      "score": 34,
+      "needs_review": false,
+      "source": "linkedin",
+      "url": "https://il.linkedin.com/jobs/view/it-service-desk-specialist-at-papaya-global-4491394953",
+      "first_seen_at": "2026-11-27",
+      "is_new_today": false,
+      "days_open": 14
+    },
+    {
+      "title": "Technical Support Engineer Contract",
+      "company": "CertifyOS",
+      "location": "Bengaluru",
+      "bucket": "Help Desk / IT Support",
+      "stack": "Python, Bash/Shell, Networking, Monitoring, Automation, Troubleshooting",
+      "score": 34,
+      "needs_review": false,
+      "source": "remoteok",
+      "url": "https://remoteOK.com/remote-jobs/remote-technical-support-engineer-contract-certifyos-1138829",
+      "first_seen_at": "2026-12-11",
+      "is_new_today": true,
+      "days_open": 0
     },
     {
       "title": "Network Operations Center Engineer",
@@ -424,7 +493,7 @@
       "url": "https://il.linkedin.com/jobs/view/network-operations-center-engineer-at-extreme-4489761267",
       "first_seen_at": "2026-11-16",
       "is_new_today": false,
-      "days_open": 24
+      "days_open": 25
     },
     {
       "title": "NOC Operator (37577)",
@@ -438,7 +507,7 @@
       "url": "https://il.linkedin.com/jobs/view/noc-operator-37577-at-%D7%9E%D7%A8%D7%98%D7%A0%D7%A1-mertens-%E2%80%93-%D7%9E%D7%A7%D7%91%D7%95%D7%A6%D7%AA-%D7%9E%D7%9C%D7%9D-%D7%AA%D7%99%D7%9D-4500290287",
       "first_seen_at": "2026-12-09",
       "is_new_today": false,
-      "days_open": 1
+      "days_open": 2
     },
     {
       "title": "NOC Operator",
@@ -452,7 +521,21 @@
       "url": "https://il.linkedin.com/jobs/view/noc-operator-at-gini-apps-4440026223",
       "first_seen_at": "2026-11-19",
       "is_new_today": false,
-      "days_open": 21
+      "days_open": 22
+    },
+    {
+      "title": "IT Support & Help Desk Specialist-5721",
+      "company": "entrypoint",
+      "location": "Petah Tikva, Center District, Israel",
+      "bucket": "Help Desk / IT Support",
+      "stack": "Linux, Cloud (any), Networking, Virtualization, Active Directory, Troubleshooting",
+      "score": 27,
+      "needs_review": false,
+      "source": "linkedin",
+      "url": "https://il.linkedin.com/jobs/view/it-support-help-desk-specialist-5721-at-entrypoint-4497605269",
+      "first_seen_at": "2026-12-04",
+      "is_new_today": false,
+      "days_open": 7
     },
     {
       "title": "Systems Engineer 2",
@@ -466,7 +549,7 @@
       "url": "https://il.linkedin.com/jobs/view/systems-engineer-2-at-oracle-4486688987",
       "first_seen_at": "2026-11-09",
       "is_new_today": false,
-      "days_open": 31
+      "days_open": 32
     },
     {
       "title": "Systems Engineer 2, Technical Operations",
@@ -480,7 +563,21 @@
       "url": "https://il.linkedin.com/jobs/view/systems-engineer-2-technical-operations-at-oracle-4484383397",
       "first_seen_at": "2026-11-03",
       "is_new_today": false,
-      "days_open": 37
+      "days_open": 38
+    },
+    {
+      "title": "IT Support Specialist",
+      "company": "Mobileye",
+      "location": "Ramat Gan, Tel Aviv District, Israel",
+      "bucket": "Help Desk / IT Support",
+      "stack": "Linux, Networking, Virtualization, Active Directory, Troubleshooting",
+      "score": 23,
+      "needs_review": false,
+      "source": "linkedin",
+      "url": "https://il.linkedin.com/jobs/view/it-support-specialist-at-mobileye-4493198659",
+      "first_seen_at": "2026-11-27",
+      "is_new_today": false,
+      "days_open": 14
     },
     {
       "title": "Operational Support Engineer - Student Position",
@@ -494,35 +591,63 @@
       "url": "https://job-boards.eu.greenhouse.io/optimove/jobs/5060093101",
       "first_seen_at": "2026-12-08",
       "is_new_today": false,
-      "days_open": 2
+      "days_open": 3
     },
     {
-      "title": "Data Center IT Technician - Beit Shemesh",
-      "company": "Nebius",
-      "location": "Israel",
+      "title": "Help Desk Support Specialist",
+      "company": "Enlight Renewable Energy Ltd (ENLT)",
+      "location": "Rosh HaAyin, Center District, Israel",
       "bucket": "Help Desk / IT Support",
-      "stack": "Linux, Cloud (any), Networking, Troubleshooting",
+      "stack": "Azure, Cloud (any), Active Directory, Troubleshooting",
       "score": 20,
       "needs_review": false,
       "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/data-center-it-technician-beit-shemesh-at-nebius-4437673265",
-      "first_seen_at": "2026-11-15",
+      "url": "https://il.linkedin.com/jobs/view/help-desk-support-specialist-at-enlight-renewable-energy-ltd-enlt-4484455598",
+      "first_seen_at": "2026-11-01",
       "is_new_today": false,
-      "days_open": 25
+      "days_open": 40
     },
     {
-      "title": "NOC Israel",
-      "company": "WaveBL",
-      "location": "Israel",
-      "bucket": "SysAdmin / NOC",
-      "stack": "Linux",
-      "score": 12,
+      "title": "IT Support IL EMEA",
+      "company": "Cyera",
+      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+      "bucket": "Help Desk / IT Support",
+      "stack": "Bash/Shell, Networking, Automation, Troubleshooting",
+      "score": 20,
       "needs_review": false,
       "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/noc%0A%09%09%09%09%09%09%09%09%09%0A%09%09%09%09%09%09%09%09%0A%09%09%09%09%09%09%09%09%09%09israel-at-wavebl-4443917908",
-      "first_seen_at": "2026-11-13",
+      "url": "https://il.linkedin.com/jobs/view/it-support-il-emea-at-cyera-4490340240",
+      "first_seen_at": "2026-12-07",
       "is_new_today": false,
-      "days_open": 27
+      "days_open": 4
+    },
+    {
+      "title": "Technical Support - Tier 1",
+      "company": "Pentera",
+      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+      "bucket": "Help Desk / IT Support",
+      "stack": "Linux, Automation, Troubleshooting",
+      "score": 17,
+      "needs_review": false,
+      "source": "linkedin",
+      "url": "https://il.linkedin.com/jobs/view/technical-support-tier-1-at-pentera-4489632400",
+      "first_seen_at": "2026-11-27",
+      "is_new_today": false,
+      "days_open": 14
+    },
+    {
+      "title": "Help Desk",
+      "company": "Commit",
+      "location": "Beer Yaakov, Center District, Israel",
+      "bucket": "Help Desk / IT Support",
+      "stack": "Cloud (any), Networking, Active Directory, Troubleshooting",
+      "score": 13,
+      "needs_review": false,
+      "source": "linkedin",
+      "url": "https://il.linkedin.com/jobs/view/help-desk-at-commit-4479513415",
+      "first_seen_at": "2026-11-01",
+      "is_new_today": false,
+      "days_open": 40
     },
     {
       "title": "Technical Support Data Analyst",
@@ -536,7 +661,49 @@
       "url": "https://job-boards.greenhouse.io/forter/jobs/8959013002",
       "first_seen_at": "2026-12-07",
       "is_new_today": false,
-      "days_open": 3
+      "days_open": 4
+    },
+    {
+      "title": "Help Desk",
+      "company": "CONTROP Precision Technologies Ltd.",
+      "location": "Kfar Saba, Center District, Israel",
+      "bucket": "Help Desk / IT Support",
+      "stack": "Networking, Active Directory, Troubleshooting",
+      "score": 10,
+      "needs_review": false,
+      "source": "linkedin",
+      "url": "https://il.linkedin.com/jobs/view/help-desk-at-controp-precision-technologies-ltd-4481321259",
+      "first_seen_at": "2026-11-01",
+      "is_new_today": false,
+      "days_open": 40
+    },
+    {
+      "title": "Technical Support Specialist - 245768",
+      "company": "Experis Israel",
+      "location": "Petah Tikva, Center District, Israel",
+      "bucket": "Help Desk / IT Support",
+      "stack": "Networking, Active Directory, Troubleshooting",
+      "score": 10,
+      "needs_review": false,
+      "source": "linkedin",
+      "url": "https://il.linkedin.com/jobs/view/technical-support-specialist-245768-at-experis-israel-4492624201",
+      "first_seen_at": "2026-11-27",
+      "is_new_today": false,
+      "days_open": 14
+    },
+    {
+      "title": "Help Desk Desktop Support",
+      "company": "JobsSeek",
+      "location": "Kfar Saba, Center District, Israel",
+      "bucket": "Help Desk / IT Support",
+      "stack": "Networking, Active Directory, Troubleshooting",
+      "score": 10,
+      "needs_review": false,
+      "source": "linkedin",
+      "url": "https://il.linkedin.com/jobs/view/help-desk-desktop-support-at-jobsseek-4498965243",
+      "first_seen_at": "2026-12-06",
+      "is_new_today": false,
+      "days_open": 5
     },
     {
       "title": "Technical Support Engineer Tier 3",
@@ -550,7 +717,77 @@
       "url": "https://job-boards.greenhouse.io/gongio/jobs/4728428006",
       "first_seen_at": "2026-11-12",
       "is_new_today": false,
-      "days_open": 28
+      "days_open": 29
+    },
+    {
+      "title": "Help desk",
+      "company": "We Ankor",
+      "location": "Petah Tikva, Center District, Israel",
+      "bucket": "Help Desk / IT Support",
+      "stack": "Cloud (any), Active Directory",
+      "score": 6,
+      "needs_review": false,
+      "source": "linkedin",
+      "url": "https://il.linkedin.com/jobs/view/help-desk-at-we-ankor-4488781219",
+      "first_seen_at": "2026-11-27",
+      "is_new_today": false,
+      "days_open": 14
+    },
+    {
+      "title": "IT Support Technician | Security Clearance Required",
+      "company": "Log-On Software",
+      "location": "Center District, Israel",
+      "bucket": "Help Desk / IT Support",
+      "stack": "Active Directory, Troubleshooting",
+      "score": 6,
+      "needs_review": false,
+      "source": "linkedin",
+      "url": "https://il.linkedin.com/jobs/view/it-support-technician-security-clearance-required-at-log-on-software-4498725229",
+      "first_seen_at": "2026-12-11",
+      "is_new_today": true,
+      "days_open": 0
+    },
+    {
+      "title": "Help Desk",
+      "company": "SQLink Group",
+      "location": "Tel Aviv District, Israel",
+      "bucket": "Help Desk / IT Support",
+      "stack": "Networking, Active Directory",
+      "score": 6,
+      "needs_review": false,
+      "source": "linkedin",
+      "url": "https://il.linkedin.com/jobs/view/help-desk-at-sqlink-group-4498382482",
+      "first_seen_at": "2026-12-11",
+      "is_new_today": true,
+      "days_open": 0
+    },
+    {
+      "title": "Technical Support Specialist",
+      "company": "CommBox",
+      "location": "Herzliya, Tel Aviv District, Israel",
+      "bucket": "Help Desk / IT Support",
+      "stack": "Automation, Troubleshooting",
+      "score": 6,
+      "needs_review": false,
+      "source": "linkedin",
+      "url": "https://il.linkedin.com/jobs/view/technical-support-specialist-at-commbox-4496335964",
+      "first_seen_at": "2026-12-07",
+      "is_new_today": false,
+      "days_open": 4
+    },
+    {
+      "title": "Technical Support",
+      "company": "CommBox",
+      "location": "Glil Yam, Center District, Israel",
+      "bucket": "Help Desk / IT Support",
+      "stack": "Automation, Troubleshooting",
+      "score": 6,
+      "needs_review": false,
+      "source": "linkedin",
+      "url": "https://il.linkedin.com/jobs/view/technical-support-at-commbox-4496334871",
+      "first_seen_at": "2026-12-07",
+      "is_new_today": false,
+      "days_open": 4
     },
     {
       "title": "Student Position - Legal Operations Internship",
@@ -563,8 +800,8 @@
       "source": "greenhouse",
       "url": "https://job-boards.greenhouse.io/via/jobs/8980546002",
       "first_seen_at": "2026-12-10",
-      "is_new_today": true,
-      "days_open": 0
+      "is_new_today": false,
+      "days_open": 1
     },
     {
       "title": "Technical Support Specialist",
@@ -578,7 +815,63 @@
       "url": "https://job-boards.greenhouse.io/via/jobs/8966807002",
       "first_seen_at": "2026-12-03",
       "is_new_today": false,
-      "days_open": 7
+      "days_open": 8
+    },
+    {
+      "title": "Help Desk Technician | Entry Level",
+      "company": "Log-On Software",
+      "location": "Center District, Israel",
+      "bucket": "Help Desk / IT Support",
+      "stack": "Troubleshooting",
+      "score": 3,
+      "needs_review": false,
+      "source": "linkedin",
+      "url": "https://il.linkedin.com/jobs/view/help-desk-technician-entry-level-at-log-on-software-4498737942",
+      "first_seen_at": "2026-12-11",
+      "is_new_today": true,
+      "days_open": 0
+    },
+    {
+      "title": "IT Support Specialist",
+      "company": "Tama Group",
+      "location": "Mishmar HaEmek, North District, Israel",
+      "bucket": "Help Desk / IT Support",
+      "stack": "Active Directory",
+      "score": 3,
+      "needs_review": false,
+      "source": "linkedin",
+      "url": "https://il.linkedin.com/jobs/view/it-support-specialist-at-tama-group-4471389345",
+      "first_seen_at": "2026-11-01",
+      "is_new_today": false,
+      "days_open": 40
+    },
+    {
+      "title": "Information Technology Support Engineer",
+      "company": "Mirage IT",
+      "location": "Tel Aviv District, Israel",
+      "bucket": "Help Desk / IT Support",
+      "stack": "Networking",
+      "score": 3,
+      "needs_review": false,
+      "source": "linkedin",
+      "url": "https://il.linkedin.com/jobs/view/information-technology-support-engineer-at-mirage-it-4498330115",
+      "first_seen_at": "2026-12-11",
+      "is_new_today": true,
+      "days_open": 0
+    },
+    {
+      "title": "IT Support & Deployment Specialist",
+      "company": "abra",
+      "location": "Center District, Israel",
+      "bucket": "Help Desk / IT Support",
+      "stack": "Troubleshooting",
+      "score": 3,
+      "needs_review": false,
+      "source": "linkedin",
+      "url": "https://il.linkedin.com/jobs/view/it-support-deployment-specialist-at-abra-4486352973",
+      "first_seen_at": "2026-12-07",
+      "is_new_today": false,
+      "days_open": 4
     },
     {
       "title": "Technical Support Expert 2",
@@ -592,60 +885,148 @@
       "url": "https://remoteOK.com/remote-jobs/remote-technical-support-expert-2-twilio-1138732",
       "first_seen_at": "2026-12-09",
       "is_new_today": false,
-      "days_open": 1
+      "days_open": 2
+    },
+    {
+      "title": "Cloud Monitoring Engineer (Student Position)",
+      "company": "Upwind Security",
+      "location": "Ramat Gan, Tel Aviv District, Israel",
+      "bucket": "Trainee / Bootcamp Grad",
+      "stack": "",
+      "score": 0,
+      "needs_review": true,
+      "source": "linkedin",
+      "url": "https://il.linkedin.com/jobs/view/cloud-monitoring-engineer-student-position-at-upwind-security-4476759903",
+      "first_seen_at": "2026-10-08",
+      "is_new_today": false,
+      "days_open": 64
+    },
+    {
+      "title": "IT Helpdesk Technician",
+      "company": "NextSilicon",
+      "location": "Givatayim, Tel Aviv District, Israel",
+      "bucket": "Help Desk / IT Support",
+      "stack": "",
+      "score": 0,
+      "needs_review": true,
+      "source": "linkedin",
+      "url": "https://il.linkedin.com/jobs/view/it-helpdesk-technician-at-nextsilicon-4480105660",
+      "first_seen_at": "2026-11-01",
+      "is_new_today": false,
+      "days_open": 40
+    },
+    {
+      "title": "IT Enterprise Systems Support Engineer",
+      "company": "Cross River",
+      "location": "West Jerusalem, Jerusalem District, Israel",
+      "bucket": "Help Desk / IT Support",
+      "stack": "",
+      "score": 0,
+      "needs_review": true,
+      "source": "linkedin",
+      "url": "https://il.linkedin.com/jobs/view/it-enterprise-systems-support-engineer-at-cross-river-4464614783",
+      "first_seen_at": "2026-12-11",
+      "is_new_today": true,
+      "days_open": 0
+    },
+    {
+      "title": "Help Desk",
+      "company": "abra",
+      "location": "Center District, Israel",
+      "bucket": "Help Desk / IT Support",
+      "stack": "",
+      "score": 0,
+      "needs_review": true,
+      "source": "linkedin",
+      "url": "https://il.linkedin.com/jobs/view/help-desk-at-abra-4425017778",
+      "first_seen_at": "2026-12-04",
+      "is_new_today": false,
+      "days_open": 7
+    }
+  ],
+  "new_in_last_24h": [
+    {
+      "title": "Technical Support Engineer Contract",
+      "company": "CertifyOS",
+      "location": "Bengaluru",
+      "bucket": "Help Desk / IT Support",
+      "stack": "Python, Bash/Shell, Networking, Monitoring, Automation, Troubleshooting",
+      "score": 34,
+      "url": "https://remoteOK.com/remote-jobs/remote-technical-support-engineer-contract-certifyos-1138829",
+      "first_seen_at": "2026-12-11"
+    },
+    {
+      "title": "IT Support Technician | Security Clearance Required",
+      "company": "Log-On Software",
+      "location": "Center District, Israel",
+      "bucket": "Help Desk / IT Support",
+      "stack": "Active Directory, Troubleshooting",
+      "score": 6,
+      "url": "https://il.linkedin.com/jobs/view/it-support-technician-security-clearance-required-at-log-on-software-4498725229",
+      "first_seen_at": "2026-12-11"
+    },
+    {
+      "title": "Help Desk",
+      "company": "SQLink Group",
+      "location": "Tel Aviv District, Israel",
+      "bucket": "Help Desk / IT Support",
+      "stack": "Networking, Active Directory",
+      "score": 6,
+      "url": "https://il.linkedin.com/jobs/view/help-desk-at-sqlink-group-4498382482",
+      "first_seen_at": "2026-12-11"
+    },
+    {
+      "title": "Help Desk Technician | Entry Level",
+      "company": "Log-On Software",
+      "location": "Center District, Israel",
+      "bucket": "Help Desk / IT Support",
+      "stack": "Troubleshooting",
+      "score": 3,
+      "url": "https://il.linkedin.com/jobs/view/help-desk-technician-entry-level-at-log-on-software-4498737942",
+      "first_seen_at": "2026-12-11"
+    },
+    {
+      "title": "Information Technology Support Engineer",
+      "company": "Mirage IT",
+      "location": "Tel Aviv District, Israel",
+      "bucket": "Help Desk / IT Support",
+      "stack": "Networking",
+      "score": 3,
+      "url": "https://il.linkedin.com/jobs/view/information-technology-support-engineer-at-mirage-it-4498330115",
+      "first_seen_at": "2026-12-11"
+    },
+    {
+      "title": "IT Enterprise Systems Support Engineer",
+      "company": "Cross River",
+      "location": "West Jerusalem, Jerusalem District, Israel",
+      "bucket": "Help Desk / IT Support",
+      "stack": "",
+      "score": 0,
+      "url": "https://il.linkedin.com/jobs/view/it-enterprise-systems-support-engineer-at-cross-river-4464614783",
+      "first_seen_at": "2026-12-11"
+    }
+  ],
+  "new_in_last_7d": [
+    {
+      "title": "IT & Junior DevOps Engineer",
+      "company": "8fig",
+      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+      "bucket": "Junior DevOps",
+      "stack": "Linux, Python, Bash/Shell, AWS, Cloud (any), CI/CD, Git, Monitoring",
+      "score": 100,
+      "url": "https://il.linkedin.com/jobs/view/it-junior-devops-engineer-at-8fig-4499245683",
+      "first_seen_at": "2026-12-07"
     },
     {
       "title": "Junior System & Infrastructure Engineer",
       "company": "Final",
       "location": "Ramat HaSharon, Tel Aviv District, Israel",
       "bucket": "Junior SRE / Cloud / Platform",
-      "stack": "",
-      "score": 0,
-      "needs_review": true,
-      "source": "linkedin",
+      "stack": "Linux, Python, Bash/Shell, Cloud (any), Terraform/IaC, Networking, Monitoring, Automation, Troubleshooting",
+      "score": 88,
       "url": "https://il.linkedin.com/jobs/view/junior-system-infrastructure-engineer-at-final-4499239197",
-      "first_seen_at": "2026-12-07",
-      "is_new_today": false,
-      "days_open": 3
+      "first_seen_at": "2026-12-07"
     },
-    {
-      "title": "IT & Junior DevOps Engineer",
-      "company": "8fig",
-      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-      "bucket": "Junior DevOps",
-      "stack": "",
-      "score": 0,
-      "needs_review": true,
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/it-junior-devops-engineer-at-8fig-4499245683",
-      "first_seen_at": "2026-12-07",
-      "is_new_today": false,
-      "days_open": 3
-    }
-  ],
-  "new_in_last_24h": [
-    {
-      "title": "Junior Physicist / System Engineer",
-      "company": "HEQA Security",
-      "location": "Modiin-Maccabim-Reut, Center District, Israel",
-      "bucket": "Junior SysAdmin / Linux",
-      "stack": "Python, Bash/Shell, Cloud (any), Networking, Automation",
-      "score": 41,
-      "url": "https://il.linkedin.com/jobs/view/junior-physicist-system-engineer-at-heqa-security-4498778407",
-      "first_seen_at": "2026-12-10"
-    },
-    {
-      "title": "Student Position - Legal Operations Internship",
-      "company": "Via",
-      "location": "Tel Aviv",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "Cloud (any)",
-      "score": 4,
-      "url": "https://job-boards.greenhouse.io/via/jobs/8980546002",
-      "first_seen_at": "2026-12-10"
-    }
-  ],
-  "new_in_last_7d": [
     {
       "title": "Cloud Infrastructure Operations Engineer (38397)",
       "company": "מרטנס | Mertens – מקבוצת מלם תים",
@@ -667,14 +1048,14 @@
       "first_seen_at": "2026-12-08"
     },
     {
-      "title": "Junior Physicist / System Engineer",
-      "company": "HEQA Security",
-      "location": "Modiin-Maccabim-Reut, Center District, Israel",
-      "bucket": "Junior SysAdmin / Linux",
-      "stack": "Python, Bash/Shell, Cloud (any), Networking, Automation",
-      "score": 41,
-      "url": "https://il.linkedin.com/jobs/view/junior-physicist-system-engineer-at-heqa-security-4498778407",
-      "first_seen_at": "2026-12-10"
+      "title": "Technical Support Engineer Contract",
+      "company": "CertifyOS",
+      "location": "Bengaluru",
+      "bucket": "Help Desk / IT Support",
+      "stack": "Python, Bash/Shell, Networking, Monitoring, Automation, Troubleshooting",
+      "score": 34,
+      "url": "https://remoteOK.com/remote-jobs/remote-technical-support-engineer-contract-certifyos-1138829",
+      "first_seen_at": "2026-12-11"
     },
     {
       "title": "NOC Operator (37577)",
@@ -697,6 +1078,16 @@
       "first_seen_at": "2026-12-08"
     },
     {
+      "title": "IT Support IL EMEA",
+      "company": "Cyera",
+      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+      "bucket": "Help Desk / IT Support",
+      "stack": "Bash/Shell, Networking, Automation, Troubleshooting",
+      "score": 20,
+      "url": "https://il.linkedin.com/jobs/view/it-support-il-emea-at-cyera-4490340240",
+      "first_seen_at": "2026-12-07"
+    },
+    {
       "title": "Technical Support Data Analyst",
       "company": "Forter",
       "location": "Israel - Tel Aviv",
@@ -704,6 +1095,56 @@
       "stack": "Cloud (any), Automation, Troubleshooting",
       "score": 10,
       "url": "https://job-boards.greenhouse.io/forter/jobs/8959013002",
+      "first_seen_at": "2026-12-07"
+    },
+    {
+      "title": "Help Desk Desktop Support",
+      "company": "JobsSeek",
+      "location": "Kfar Saba, Center District, Israel",
+      "bucket": "Help Desk / IT Support",
+      "stack": "Networking, Active Directory, Troubleshooting",
+      "score": 10,
+      "url": "https://il.linkedin.com/jobs/view/help-desk-desktop-support-at-jobsseek-4498965243",
+      "first_seen_at": "2026-12-06"
+    },
+    {
+      "title": "IT Support Technician | Security Clearance Required",
+      "company": "Log-On Software",
+      "location": "Center District, Israel",
+      "bucket": "Help Desk / IT Support",
+      "stack": "Active Directory, Troubleshooting",
+      "score": 6,
+      "url": "https://il.linkedin.com/jobs/view/it-support-technician-security-clearance-required-at-log-on-software-4498725229",
+      "first_seen_at": "2026-12-11"
+    },
+    {
+      "title": "Help Desk",
+      "company": "SQLink Group",
+      "location": "Tel Aviv District, Israel",
+      "bucket": "Help Desk / IT Support",
+      "stack": "Networking, Active Directory",
+      "score": 6,
+      "url": "https://il.linkedin.com/jobs/view/help-desk-at-sqlink-group-4498382482",
+      "first_seen_at": "2026-12-11"
+    },
+    {
+      "title": "Technical Support Specialist",
+      "company": "CommBox",
+      "location": "Herzliya, Tel Aviv District, Israel",
+      "bucket": "Help Desk / IT Support",
+      "stack": "Automation, Troubleshooting",
+      "score": 6,
+      "url": "https://il.linkedin.com/jobs/view/technical-support-specialist-at-commbox-4496335964",
+      "first_seen_at": "2026-12-07"
+    },
+    {
+      "title": "Technical Support",
+      "company": "CommBox",
+      "location": "Glil Yam, Center District, Israel",
+      "bucket": "Help Desk / IT Support",
+      "stack": "Automation, Troubleshooting",
+      "score": 6,
+      "url": "https://il.linkedin.com/jobs/view/technical-support-at-commbox-4496334871",
       "first_seen_at": "2026-12-07"
     },
     {
@@ -717,6 +1158,36 @@
       "first_seen_at": "2026-12-10"
     },
     {
+      "title": "Help Desk Technician | Entry Level",
+      "company": "Log-On Software",
+      "location": "Center District, Israel",
+      "bucket": "Help Desk / IT Support",
+      "stack": "Troubleshooting",
+      "score": 3,
+      "url": "https://il.linkedin.com/jobs/view/help-desk-technician-entry-level-at-log-on-software-4498737942",
+      "first_seen_at": "2026-12-11"
+    },
+    {
+      "title": "Information Technology Support Engineer",
+      "company": "Mirage IT",
+      "location": "Tel Aviv District, Israel",
+      "bucket": "Help Desk / IT Support",
+      "stack": "Networking",
+      "score": 3,
+      "url": "https://il.linkedin.com/jobs/view/information-technology-support-engineer-at-mirage-it-4498330115",
+      "first_seen_at": "2026-12-11"
+    },
+    {
+      "title": "IT Support & Deployment Specialist",
+      "company": "abra",
+      "location": "Center District, Israel",
+      "bucket": "Help Desk / IT Support",
+      "stack": "Troubleshooting",
+      "score": 3,
+      "url": "https://il.linkedin.com/jobs/view/it-support-deployment-specialist-at-abra-4486352973",
+      "first_seen_at": "2026-12-07"
+    },
+    {
       "title": "Technical Support Expert 2",
       "company": "Twilio",
       "location": "Latin America",
@@ -727,24 +1198,14 @@
       "first_seen_at": "2026-12-09"
     },
     {
-      "title": "Junior System & Infrastructure Engineer",
-      "company": "Final",
-      "location": "Ramat HaSharon, Tel Aviv District, Israel",
-      "bucket": "Junior SRE / Cloud / Platform",
+      "title": "IT Enterprise Systems Support Engineer",
+      "company": "Cross River",
+      "location": "West Jerusalem, Jerusalem District, Israel",
+      "bucket": "Help Desk / IT Support",
       "stack": "",
       "score": 0,
-      "url": "https://il.linkedin.com/jobs/view/junior-system-infrastructure-engineer-at-final-4499239197",
-      "first_seen_at": "2026-12-07"
-    },
-    {
-      "title": "IT & Junior DevOps Engineer",
-      "company": "8fig",
-      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-      "bucket": "Junior DevOps",
-      "stack": "",
-      "score": 0,
-      "url": "https://il.linkedin.com/jobs/view/it-junior-devops-engineer-at-8fig-4499245683",
-      "first_seen_at": "2026-12-07"
+      "url": "https://il.linkedin.com/jobs/view/it-enterprise-systems-support-engineer-at-cross-river-4464614783",
+      "first_seen_at": "2026-12-11"
     }
   ]
 }
