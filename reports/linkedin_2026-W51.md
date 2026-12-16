@@ -2,15 +2,15 @@
 
 I track every open DevOps / SRE / Platform Engineering / Cloud role in Israel and publish the data publicly. Here's what this week looks like:
 
-📊 63 open roles across major Israeli tech companies + global boards
+📊 78 open roles across major Israeli tech companies + global boards
 👥 0 of those (0.0%) are junior-friendly
-📉 -18 jobs vs last week (-22.2%)
+📉 -3 jobs vs last week (-3.7%)
 
 🔥 Most-demanded skills:
 Security • AWS • CI/CD • Kubernetes • GCP
 
 🏢 Top hiring companies:
-Appsflyer, monday.com, Via, Riskified, NVIDIA
+Appsflyer, monday.com, Via, Riskified, Parallel Wireless
 
 Why I do this: I mentor 600+ DevOps engineers in @FlipTheScript and they kept asking "what should I learn?" and "who's hiring juniors?" Instead of guessing, I built an automated platform that answers those questions every Sunday — with real data.
 

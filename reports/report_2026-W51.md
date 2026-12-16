@@ -1,17 +1,17 @@
 # Israeli DevOps Job Market Report — 2026-W51
 
-_Generated December 15, 2026 • Maintained by [Orel Bello](https://www.linkedin.com/in/orel-bello/) (FlipTheScript • AWS Community Builder)_
+_Generated December 16, 2026 • Maintained by [Orel Bello](https://www.linkedin.com/in/orel-bello/) (FlipTheScript • AWS Community Builder)_
 
 
 ## Executive Summary
 
-We tracked **63 open DevOps / SRE / Platform / Cloud roles** in Israel this week
+We tracked **78 open DevOps / SRE / Platform / Cloud roles** in Israel this week
 across 2 sources. **0 of those (0.0%)
 are junior-friendly** — a key metric for FlipTheScript's 600+ mentees.
 
 ## Week-over-Week Trends
 
-📉 **Total jobs**: -18 (-22.2%) vs 2026-W50
+📉 **Total jobs**: -3 (-3.7%) vs 2026-W50
 📊 **Junior % change**: -2.5 pp
 
 **Rising skills:**
@@ -19,12 +19,12 @@ are junior-friendly** — a key metric for FlipTheScript's 600+ mentees.
 
 **Falling skills:**
 - Helm: 4 → 3 (-1)
-- Python: 7 → 6 (-1)
-- Security: 14 → 13 (-1)
 - AWS: 12 → 11 (-1)
+- Security: 14 → 13 (-1)
 - Kubernetes: 9 → 8 (-1)
+- Python: 7 → 6 (-1)
 
-**New companies in top 15:** Payoneer, Jfrog, Similarweb, Yotpo
+**New companies in top 15:** Parallel Wireless, Sela, Compie Technologies, Payoneer, Jfrog
 
 ## Top 10 In-Demand Skills
 
@@ -42,21 +42,21 @@ are junior-friendly** — a key metric for FlipTheScript's 600+ mentees.
 ## Top 10 Hiring Companies
 
 1. **Appsflyer** — 4 open roles
-2. **monday.com** — 3 open roles
+2. **monday.com** — 4 open roles
 3. **Via** — 2 open roles
 4. **Riskified** — 2 open roles
-5. **NVIDIA** — 2 open roles
-6. **Cisco** — 2 open roles
-7. **Akamai Technologies** — 2 open roles
-8. **Dream** — 2 open roles
-9. **BioCatch** — 2 open roles
+5. **Parallel Wireless** — 2 open roles
+6. **Cato Networks** — 2 open roles
+7. **Dream** — 2 open roles
+8. **NVIDIA** — 2 open roles
+9. **Sela** — 2 open roles
 10. **comblack** — 2 open roles
 
 ## Seniority Distribution
 
 - **Junior**: 0.0% ``
-- **Mid**: 55.6% `██████████████████████`
-- **Senior**: 44.4% `█████████████████`
+- **Mid**: 46.2% `██████████████████`
+- **Senior**: 53.8% `█████████████████████`
 
 ## Salary Insights (USD, where parseable)
 
@@ -68,16 +68,16 @@ are junior-friendly** — a key metric for FlipTheScript's 600+ mentees.
 
 ## Location Breakdown
 
-- **Tel Aviv** — 40
-- **Israel (other)** — 13
+- **Tel Aviv** — 48
+- **Israel (other)** — 20
 - **Herzliya** — 4
 - **Jerusalem** — 3
 - **Haifa** — 2
-- **Petah Tikva** — 1
+- **Netanya** — 1
 
 ## Sources
 
-- linkedin: 48
+- linkedin: 63
 - greenhouse: 15
 
 ## Methodology
