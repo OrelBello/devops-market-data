@@ -1,8 +1,8 @@
 {
-  "total_jobs": 78,
+  "total_jobs": 77,
   "by_source": {
     "greenhouse": 15,
-    "linkedin": 63
+    "linkedin": 62
   },
   "top_skills": [
     [
@@ -11,7 +11,7 @@
     ],
     [
       "AWS",
-      11
+      12
     ],
     [
       "CI/CD",
@@ -22,8 +22,12 @@
       8
     ],
     [
+      "Azure",
+      7
+    ],
+    [
       "GCP",
-      8
+      7
     ],
     [
       "Terraform",
@@ -58,10 +62,6 @@
       4
     ],
     [
-      "Azure",
-      4
-    ],
-    [
       "Helm",
       3
     ]
@@ -69,10 +69,6 @@
   "top_companies": [
     [
       "Appsflyer",
-      4
-    ],
-    [
-      "monday.com",
       4
     ],
     [
@@ -96,15 +92,15 @@
       2
     ],
     [
-      "NVIDIA",
+      "monday.com",
       2
     ],
     [
-      "Sela",
+      "BioCatch",
       2
     ],
     [
-      "comblack",
+      "Paragon",
       2
     ],
     [
@@ -112,7 +108,11 @@
       2
     ],
     [
-      "BioCatch",
+      "Riverside",
+      2
+    ],
+    [
+      "comblack",
       2
     ],
     [
@@ -129,23 +129,28 @@
     ]
   ],
   "seniority_distribution": {
-    "Senior": 42,
-    "Mid": 36
+    "Senior": 38,
+    "Mid": 38,
+    "Junior": 1
   },
   "seniority_pct": {
-    "Senior": 53.8,
-    "Mid": 46.2
+    "Senior": 49.4,
+    "Mid": 49.4,
+    "Junior": 1.3
   },
-  "junior_pct": 0.0,
-  "junior_count": 0,
-  "junior_friendly_companies": [],
+  "junior_pct": 1.3,
+  "junior_count": 1,
+  "junior_friendly_companies": [
+    "Trigo"
+  ],
   "location_distribution": {
-    "Tel Aviv": 48,
-    "Israel (other)": 20,
+    "Tel Aviv": 47,
+    "Israel (other)": 21,
     "Herzliya": 4,
-    "Jerusalem": 3,
-    "Haifa": 2,
-    "Netanya": 1
+    "Jerusalem": 2,
+    "Haifa": 1,
+    "Netanya": 1,
+    "Raanana": 1
   },
   "salaries_parsed_count": 0,
   "salary_disclosure_rate": 0.0,
@@ -236,12 +241,6 @@
       "skill_breadth": 0,
       "hiring_strength": 1.2
     },
-    "Ashley Digital": {
-      "open_roles": 1,
-      "seniority_levels": 1,
-      "skill_breadth": 0,
-      "hiring_strength": 1.2
-    },
     "Motorola Solutions": {
       "open_roles": 1,
       "seniority_levels": 1,
@@ -261,12 +260,12 @@
       "hiring_strength": 2.4
     },
     "monday.com": {
-      "open_roles": 4,
+      "open_roles": 2,
       "seniority_levels": 1,
       "skill_breadth": 0,
-      "hiring_strength": 4.8
+      "hiring_strength": 2.4
     },
-    "Deloitte": {
+    "MalamTeam": {
       "open_roles": 1,
       "seniority_levels": 1,
       "skill_breadth": 0,
@@ -302,6 +301,12 @@
       "skill_breadth": 0,
       "hiring_strength": 1.2
     },
+    "BioCatch": {
+      "open_roles": 2,
+      "seniority_levels": 2,
+      "skill_breadth": 0,
+      "hiring_strength": 2.8
+    },
     "abra": {
       "open_roles": 1,
       "seniority_levels": 1,
@@ -320,109 +325,19 @@
       "skill_breadth": 0,
       "hiring_strength": 1.2
     },
-    "Log-On Software": {
+    "DRW": {
       "open_roles": 1,
       "seniority_levels": 1,
-      "skill_breadth": 1,
-      "hiring_strength": 1.3
+      "skill_breadth": 0,
+      "hiring_strength": 1.2
+    },
+    "Paragon": {
+      "open_roles": 2,
+      "seniority_levels": 1,
+      "skill_breadth": 0,
+      "hiring_strength": 2.4
     },
     "NVIDIA": {
-      "open_roles": 2,
-      "seniority_levels": 1,
-      "skill_breadth": 0,
-      "hiring_strength": 2.4
-    },
-    "Zenity": {
-      "open_roles": 1,
-      "seniority_levels": 1,
-      "skill_breadth": 0,
-      "hiring_strength": 1.2
-    },
-    "Sela": {
-      "open_roles": 2,
-      "seniority_levels": 2,
-      "skill_breadth": 0,
-      "hiring_strength": 2.8
-    },
-    "comblack": {
-      "open_roles": 2,
-      "seniority_levels": 1,
-      "skill_breadth": 0,
-      "hiring_strength": 2.4
-    },
-    "Allpha Innovation": {
-      "open_roles": 1,
-      "seniority_levels": 1,
-      "skill_breadth": 0,
-      "hiring_strength": 1.2
-    },
-    "Compie Technologies": {
-      "open_roles": 2,
-      "seniority_levels": 1,
-      "skill_breadth": 1,
-      "hiring_strength": 2.6
-    },
-    "Fig Security": {
-      "open_roles": 1,
-      "seniority_levels": 1,
-      "skill_breadth": 0,
-      "hiring_strength": 1.2
-    },
-    "Bay": {
-      "open_roles": 1,
-      "seniority_levels": 1,
-      "skill_breadth": 0,
-      "hiring_strength": 1.2
-    },
-    "KayHut": {
-      "open_roles": 1,
-      "seniority_levels": 1,
-      "skill_breadth": 0,
-      "hiring_strength": 1.2
-    },
-    "Tufin": {
-      "open_roles": 1,
-      "seniority_levels": 1,
-      "skill_breadth": 0,
-      "hiring_strength": 1.2
-    },
-    "Ness Technologies | נס טכנולוגיות": {
-      "open_roles": 1,
-      "seniority_levels": 1,
-      "skill_breadth": 0,
-      "hiring_strength": 1.2
-    },
-    "Cisco": {
-      "open_roles": 1,
-      "seniority_levels": 1,
-      "skill_breadth": 0,
-      "hiring_strength": 1.2
-    },
-    "Pacaya HR Experts": {
-      "open_roles": 1,
-      "seniority_levels": 1,
-      "skill_breadth": 0,
-      "hiring_strength": 1.2
-    },
-    "Gotfriends": {
-      "open_roles": 1,
-      "seniority_levels": 1,
-      "skill_breadth": 0,
-      "hiring_strength": 1.2
-    },
-    "Extreme": {
-      "open_roles": 1,
-      "seniority_levels": 1,
-      "skill_breadth": 0,
-      "hiring_strength": 1.2
-    },
-    "Logica-IT": {
-      "open_roles": 1,
-      "seniority_levels": 1,
-      "skill_breadth": 0,
-      "hiring_strength": 1.2
-    },
-    "DRW": {
       "open_roles": 1,
       "seniority_levels": 1,
       "skill_breadth": 0,
@@ -440,19 +355,79 @@
       "skill_breadth": 0,
       "hiring_strength": 1.2
     },
-    "SQLink Group": {
-      "open_roles": 1,
-      "seniority_levels": 1,
-      "skill_breadth": 0,
-      "hiring_strength": 1.2
-    },
     "Radware": {
       "open_roles": 1,
       "seniority_levels": 1,
       "skill_breadth": 0,
       "hiring_strength": 1.2
     },
-    "Trigo": {
+    "Cisco": {
+      "open_roles": 1,
+      "seniority_levels": 1,
+      "skill_breadth": 0,
+      "hiring_strength": 1.2
+    },
+    "Stealth Startup": {
+      "open_roles": 1,
+      "seniority_levels": 1,
+      "skill_breadth": 0,
+      "hiring_strength": 1.2
+    },
+    "Tufin": {
+      "open_roles": 1,
+      "seniority_levels": 1,
+      "skill_breadth": 0,
+      "hiring_strength": 1.2
+    },
+    "Zesty": {
+      "open_roles": 1,
+      "seniority_levels": 1,
+      "skill_breadth": 0,
+      "hiring_strength": 1.2
+    },
+    "Pacaya HR Experts": {
+      "open_roles": 1,
+      "seniority_levels": 1,
+      "skill_breadth": 0,
+      "hiring_strength": 1.2
+    },
+    "Compie Technologies": {
+      "open_roles": 2,
+      "seniority_levels": 1,
+      "skill_breadth": 1,
+      "hiring_strength": 2.6
+    },
+    "Riverside": {
+      "open_roles": 2,
+      "seniority_levels": 1,
+      "skill_breadth": 0,
+      "hiring_strength": 2.4
+    },
+    "KayHut": {
+      "open_roles": 1,
+      "seniority_levels": 1,
+      "skill_breadth": 0,
+      "hiring_strength": 1.2
+    },
+    "INGIMA": {
+      "open_roles": 1,
+      "seniority_levels": 1,
+      "skill_breadth": 1,
+      "hiring_strength": 1.3
+    },
+    "Netafim": {
+      "open_roles": 1,
+      "seniority_levels": 1,
+      "skill_breadth": 1,
+      "hiring_strength": 1.3
+    },
+    "Netafim Israel": {
+      "open_roles": 1,
+      "seniority_levels": 1,
+      "skill_breadth": 1,
+      "hiring_strength": 1.3
+    },
+    "Zenity": {
       "open_roles": 1,
       "seniority_levels": 1,
       "skill_breadth": 0,
@@ -464,35 +439,11 @@
       "skill_breadth": 0,
       "hiring_strength": 1.2
     },
-    "Akamai Technologies": {
+    "Experis Israel": {
       "open_roles": 1,
       "seniority_levels": 1,
-      "skill_breadth": 0,
-      "hiring_strength": 1.2
-    },
-    "Kaltura": {
-      "open_roles": 1,
-      "seniority_levels": 1,
-      "skill_breadth": 0,
-      "hiring_strength": 1.2
-    },
-    "BioCatch": {
-      "open_roles": 2,
-      "seniority_levels": 2,
-      "skill_breadth": 0,
-      "hiring_strength": 2.8
-    },
-    "Zesty": {
-      "open_roles": 1,
-      "seniority_levels": 1,
-      "skill_breadth": 0,
-      "hiring_strength": 1.2
-    },
-    "Flextron Circuit Assembly": {
-      "open_roles": 1,
-      "seniority_levels": 1,
-      "skill_breadth": 0,
-      "hiring_strength": 1.2
+      "skill_breadth": 1,
+      "hiring_strength": 1.3
     },
     "AudioCodes": {
       "open_roles": 1,
@@ -500,7 +451,25 @@
       "skill_breadth": 0,
       "hiring_strength": 1.2
     },
+    "comblack": {
+      "open_roles": 2,
+      "seniority_levels": 1,
+      "skill_breadth": 0,
+      "hiring_strength": 2.4
+    },
+    "DriveNets": {
+      "open_roles": 1,
+      "seniority_levels": 1,
+      "skill_breadth": 0,
+      "hiring_strength": 1.2
+    },
     "מרטנס | Mertens – מקבוצת מלם תים": {
+      "open_roles": 1,
+      "seniority_levels": 1,
+      "skill_breadth": 0,
+      "hiring_strength": 1.2
+    },
+    "Extreme": {
       "open_roles": 1,
       "seniority_levels": 1,
       "skill_breadth": 0,
@@ -518,6 +487,18 @@
       "skill_breadth": 0,
       "hiring_strength": 1.2
     },
+    "Bynet Data Communications": {
+      "open_roles": 1,
+      "seniority_levels": 1,
+      "skill_breadth": 0,
+      "hiring_strength": 1.2
+    },
+    "COMDA": {
+      "open_roles": 1,
+      "seniority_levels": 1,
+      "skill_breadth": 0,
+      "hiring_strength": 1.2
+    },
     "IBI Investment House": {
       "open_roles": 1,
       "seniority_levels": 1,
@@ -530,11 +511,41 @@
       "skill_breadth": 0,
       "hiring_strength": 1.2
     },
+    "SentinelOne": {
+      "open_roles": 1,
+      "seniority_levels": 1,
+      "skill_breadth": 0,
+      "hiring_strength": 1.2
+    },
     "Quantum Machines": {
       "open_roles": 1,
       "seniority_levels": 1,
       "skill_breadth": 0,
       "hiring_strength": 1.2
+    },
+    "Innoviz Technologies": {
+      "open_roles": 1,
+      "seniority_levels": 1,
+      "skill_breadth": 0,
+      "hiring_strength": 1.2
+    },
+    "Trigo": {
+      "open_roles": 1,
+      "seniority_levels": 1,
+      "skill_breadth": 0,
+      "hiring_strength": 1.2
+    },
+    "Kaltura": {
+      "open_roles": 1,
+      "seniority_levels": 1,
+      "skill_breadth": 0,
+      "hiring_strength": 1.2
+    },
+    "Nuvei": {
+      "open_roles": 1,
+      "seniority_levels": 1,
+      "skill_breadth": 1,
+      "hiring_strength": 1.3
     }
   },
   "top_hiring_strength": [
@@ -554,11 +565,6 @@
       2
     ],
     [
-      "monday.com",
-      4.8,
-      4
-    ],
-    [
       "Cato Networks",
       3.1,
       2
@@ -567,11 +573,6 @@
       "Transmitsecurity",
       3.0,
       1
-    ],
-    [
-      "Sela",
-      2.8,
-      2
     ],
     [
       "BioCatch",
@@ -594,7 +595,17 @@
       2
     ],
     [
-      "NVIDIA",
+      "monday.com",
+      2.4,
+      2
+    ],
+    [
+      "Paragon",
+      2.4,
+      2
+    ],
+    [
+      "Riverside",
       2.4,
       2
     ],
@@ -618,41 +629,41 @@
   "diagnostics": {
     "greenhouse": {
       "jobs": 15,
-      "elapsed_s": 10.7,
+      "elapsed_s": 12.7,
       "ok": true
     },
     "linkedin": {
-      "jobs": 65,
-      "elapsed_s": 67.1,
+      "jobs": 66,
+      "elapsed_s": 92.9,
       "ok": true
     },
     "indeed_il": {
       "jobs": 0,
-      "elapsed_s": 8.5,
+      "elapsed_s": 9.0,
       "ok": true
     },
     "lever": {
       "jobs": 0,
-      "elapsed_s": 1.3,
+      "elapsed_s": 7.7,
       "ok": true
     },
     "alljobs": {
       "jobs": 0,
-      "elapsed_s": 35.9,
+      "elapsed_s": 32.7,
       "ok": true
     },
     "drushim": {
       "jobs": 0,
-      "elapsed_s": 16.7,
+      "elapsed_s": 14.7,
       "ok": true
     },
     "jobmaster": {
       "jobs": 0,
-      "elapsed_s": 24.8,
+      "elapsed_s": 23.4,
       "ok": true
     }
   },
-  "raw_count": 80,
-  "deduped_count": 78,
-  "saved_at": "2026-12-16T02:13:36"
+  "raw_count": 81,
+  "deduped_count": 77,
+  "saved_at": "2026-12-16T17:03:55"
 }
