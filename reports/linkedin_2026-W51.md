@@ -2,12 +2,12 @@
 
 I track every open DevOps / SRE / Platform Engineering / Cloud role in Israel and publish the data publicly. Here's what this week looks like:
 
-📊 77 open roles across major Israeli tech companies + global boards
-👥 1 of those (1.3%) are junior-friendly
-📉 -4 jobs vs last week (-4.9%)
+📊 80 open roles across major Israeli tech companies + global boards
+👥 0 of those (0.0%) are junior-friendly
+📉 -1 jobs vs last week (-1.2%)
 
 🔥 Most-demanded skills:
-Security • AWS • CI/CD • Kubernetes • Azure
+Security • AWS • CI/CD • Kubernetes • Observability
 
 🏢 Top hiring companies:
 Appsflyer, Via, Riskified, Parallel Wireless, Cato Networks
