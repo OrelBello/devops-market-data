@@ -1,49 +1,49 @@
 # 🪜 Israeli DevOps — Junior Pipeline Report — 2026-W51
 
-_Generated December 17, 2026 • Maintained by [Orel Bello](https://www.linkedin.com/in/orel-bello/) (FlipTheScript • AWS Community Builder)_
+_Generated December 18, 2026 • Maintained by [Orel Bello](https://www.linkedin.com/in/orel-bello/) (FlipTheScript • AWS Community Builder)_
 
 
 > **Who this is for:** anyone in IT / Help Desk / Support / SysAdmin / Bootcamp grad / career-switcher who wants to break into DevOps. Every role on this list **requires DevOps stack tech** (Linux, Python, AWS, Docker, K8s, CI/CD…) — meaning you'll be paid to learn the right tools.
 
 ## This week, by the numbers
 
-We tracked **60 junior-pipeline roles** in Israel that mention real DevOps stack:
+We tracked **35 junior-pipeline roles** in Israel that mention real DevOps stack:
 
-- **Help Desk / IT Support** — 43
+- **Help Desk / IT Support** — 16
 - **SysAdmin / NOC** — 12
-- **Trainee / Bootcamp Grad** — 2
-- **Junior SRE / Cloud / Platform** — 2
+- **Trainee / Bootcamp Grad** — 3
+- **Junior SRE / Cloud / Platform** — 3
 - **Junior DevOps** — 1
 
-(4 additional LinkedIn-only postings need manual JD review for stack — see "All Jobs" tab in the dashboard.)
+(0 additional LinkedIn-only postings need manual JD review for stack — see "All Jobs" tab in the dashboard.)
 
 ## 🔥 What stack do these roles need?
 
 These are the technologies a DevOps-aspiring junior should focus on learning, ranked by demand:
 
-1. **Troubleshooting** — required in 47 roles
-2. **Networking** — required in 27 roles
-3. **Cloud (any)** — required in 26 roles
-4. **Linux** — required in 20 roles
-5. **Automation** — required in 20 roles
-6. **Bash/Shell** — required in 19 roles
-7. **Active Directory** — required in 19 roles
-8. **Python** — required in 15 roles
-9. **AWS** — required in 13 roles
-10. **Monitoring** — required in 13 roles
+1. **Troubleshooting** — required in 23 roles
+2. **Linux** — required in 19 roles
+3. **Networking** — required in 17 roles
+4. **Cloud (any)** — required in 16 roles
+5. **Python** — required in 13 roles
+6. **Bash/Shell** — required in 13 roles
+7. **Monitoring** — required in 12 roles
+8. **Automation** — required in 12 roles
+9. **Azure** — required in 10 roles
+10. **Active Directory** — required in 10 roles
 
 ## 🏢 Companies hiring for the pipeline
 
 1. **Via** — 2 role(s)
-2. **abra** — 2 role(s)
-3. **מרטנס | Mertens – מקבוצת מלם תים** — 2 role(s)
-4. **Cato Networks** — 2 role(s)
-5. **Mobileye** — 2 role(s)
-6. **CommBox** — 2 role(s)
-7. **Aidoc** — 2 role(s)
-8. **Jfrog** — 1 role(s)
-9. **Gongio** — 1 role(s)
-10. **Optimove** — 1 role(s)
+2. **Oracle** — 2 role(s)
+3. **Mobileye** — 2 role(s)
+4. **Jfrog** — 1 role(s)
+5. **Gongio** — 1 role(s)
+6. **Optimove** — 1 role(s)
+7. **Final** — 1 role(s)
+8. **8fig** — 1 role(s)
+9. **iGATES - INFORMATION GATES Ltd** — 1 role(s)
+10. **abra** — 1 role(s)
 
 ## ⭐ Top 15 highest-scoring roles this week
 
@@ -70,6 +70,13 @@ These are the technologies a DevOps-aspiring junior should focus on learning, ra
 
 🔗 [View role](https://il.linkedin.com/jobs/view/junior-system-infrastructure-engineer-at-final-4499239197)
 
+### Cloud Monitoring Engineer (Student Position) — Upwind Security
+📍 Ramat Gan, Tel Aviv District, Israel • 🎯 Learning Score: 83/100 • 🪜 Trainee / Bootcamp Grad
+
+**Stack you'll work with:** AWS, Azure, GCP, Cloud (any), Docker, Kubernetes
+
+🔗 [View role](https://il.linkedin.com/jobs/view/cloud-monitoring-engineer-student-position-at-upwind-security-4476759903)
+
 ### Junior Technical Operations Engineer — iGATES - INFORMATION GATES Ltd
 📍 Tel Aviv-Yafo, Tel Aviv District, Israel • 🎯 Learning Score: 80/100 • 🪜 SysAdmin / NOC
 
@@ -77,12 +84,12 @@ These are the technologies a DevOps-aspiring junior should focus on learning, ra
 
 🔗 [View role](https://il.linkedin.com/jobs/view/junior-technical-operations-engineer-at-igates-information-gates-ltd-4452212223)
 
-### Cloud Infrastructure Operations Engineer (38397) — מרטנס | Mertens – מקבוצת מלם תים
-📍 Center District, Israel • 🎯 Learning Score: 76/100 • 🪜 SysAdmin / NOC
+### Junior Developer and Data Analyst – SAP HANA Cloud Control Plane – Cost Optimization & TCO — SAP
+📍 Raanana, Center District, Israel • 🎯 Learning Score: 72/100 • 🪜 Junior SRE / Cloud / Platform
 
-**Stack you'll work with:** Bash/Shell, AWS, GCP, Cloud (any), Docker, Terraform/IaC
+**Stack you'll work with:** Python, Azure, GCP, Cloud (any), Kubernetes, Monitoring
 
-🔗 [View role](https://il.linkedin.com/jobs/view/cloud-infrastructure-operations-engineer-38397-at-%D7%9E%D7%A8%D7%98%D7%A0%D7%A1-mertens-%E2%80%93-%D7%9E%D7%A7%D7%91%D7%95%D7%A6%D7%AA-%D7%9E%D7%9C%D7%9D-%D7%AA%D7%99%D7%9D-4501959612)
+🔗 [View role](https://il.linkedin.com/jobs/view/junior-developer-and-data-analyst-%E2%80%93-sap-hana-cloud-control-plane-%E2%80%93-cost-optimization-tco-at-sap-4493449127)
 
 ### System Administrator – AI Infrastructure — Bet Shemesh Engines Ltd.
 📍 Beit Shemesh, Jerusalem District, Israel • 🎯 Learning Score: 72/100 • 🪜 SysAdmin / NOC
@@ -90,13 +97,6 @@ These are the technologies a DevOps-aspiring junior should focus on learning, ra
 **Stack you'll work with:** Linux, Python, Bash/Shell, Azure, Docker, Virtualization
 
 🔗 [View role](https://il.linkedin.com/jobs/view/system-administrator-%E2%80%93-ai-infrastructure-at-bet-shemesh-engines-ltd-4494003204)
-
-### IT Support Specialist — Aidoc
-📍 Tel Aviv-Yafo, Tel Aviv District, Israel • 🎯 Learning Score: 71/100 • 🪜 Help Desk / IT Support
-
-**Stack you'll work with:** Linux, AWS, Azure, GCP, Cloud (any), Terraform/IaC
-
-🔗 [View role](https://il.linkedin.com/jobs/view/it-support-specialist-at-aidoc-4503477793)
 
 ### Junior Integration Support Engineer — abra
 📍 Herzliya, Tel Aviv District, Israel • 🎯 Learning Score: 68/100 • 🪜 Help Desk / IT Support
@@ -119,12 +119,12 @@ These are the technologies a DevOps-aspiring junior should focus on learning, ra
 
 🔗 [View role](https://il.linkedin.com/jobs/view/junior-cad-engineer-university-graduate-google-cloud-at-google-4483213993)
 
-### Technical Support Engineer — Finonex
-📍 Herzliya, Tel Aviv District, Israel • 🎯 Learning Score: 57/100 • 🪜 Help Desk / IT Support
+### System Administrator — Innoviz Technologies
+📍 Rosh HaAyin, Center District, Israel • 🎯 Learning Score: 56/100 • 🪜 SysAdmin / NOC
 
-**Stack you'll work with:** Python, Bash/Shell, AWS, Azure, Cloud (any), Monitoring
+**Stack you'll work with:** Linux, AWS, Azure, Cloud (any), Networking, Monitoring
 
-🔗 [View role](https://il.linkedin.com/jobs/view/technical-support-engineer-at-finonex-4478438317)
+🔗 [View role](https://il.linkedin.com/jobs/view/system-administrator-at-innoviz-technologies-4503066985)
 
 ### IT Support Specialist — Cato Networks
 📍 Tel Aviv District, Israel • 🎯 Learning Score: 54/100 • 🪜 Help Desk / IT Support
@@ -133,12 +133,12 @@ These are the technologies a DevOps-aspiring junior should focus on learning, ra
 
 🔗 [View role](https://il.linkedin.com/jobs/view/it-support-specialist-at-cato-networks-4476714058)
 
-### System Administrator — comblack
+### System Administrator / IT Infrastructure — NGsoft
 📍 Center District, Israel • 🎯 Learning Score: 52/100 • 🪜 SysAdmin / NOC
 
-**Stack you'll work with:** AWS, Azure, Cloud (any), Networking, Virtualization, Active Directory
+**Stack you'll work with:** Linux, Bash/Shell, Networking, Monitoring, Virtualization, Active Directory
 
-🔗 [View role](https://il.linkedin.com/jobs/view/system-administrator-at-comblack-4503488227)
+🔗 [View role](https://il.linkedin.com/jobs/view/system-administrator-it-infrastructure-at-ngsoft-4500731184)
 
 ### IT Specialist — Optimove
 📍 London • 🎯 Learning Score: 47/100 • 🪜 Help Desk / IT Support
