@@ -1,32 +1,30 @@
 # Israeli DevOps Job Market Report — 2026-W51
 
-_Generated December 18, 2026 • Maintained by [Orel Bello](https://www.linkedin.com/in/orel-bello/) (FlipTheScript • AWS Community Builder)_
+_Generated December 20, 2026 • Maintained by [Orel Bello](https://www.linkedin.com/in/orel-bello/) (FlipTheScript • AWS Community Builder)_
 
 
 ## Executive Summary
 
-We tracked **55 open DevOps / SRE / Platform / Cloud roles** in Israel this week
+We tracked **82 open DevOps / SRE / Platform / Cloud roles** in Israel this week
 across 2 sources. **0 of those (0.0%)
 are junior-friendly** — a key metric for FlipTheScript's 600+ mentees.
 
 ## Week-over-Week Trends
 
-📉 **Total jobs**: -26 (-32.1%) vs 2026-W50
+📈 **Total jobs**: +1 (+1.2%) vs 2026-W50
 📊 **Junior % change**: -2.5 pp
 
 **Rising skills:**
-- Azure: 4 → 6 (+2)
-- Networking: 6 → 7 (+1)
+- Azure: 4 → 7 (+3)
+- Observability: 7 → 9 (+2)
 - AWS: 12 → 13 (+1)
-- Security: 14 → 15 (+1)
-- Observability: 7 → 8 (+1)
+- CloudFormation: 3 → 4 (+1)
+- Networking: 6 → 7 (+1)
 
 **Falling skills:**
-- GCP: 8 → 7 (-1)
-- Python: 7 → 6 (-1)
 - Helm: 4 → 3 (-1)
 
-**New companies in top 15:** Parallel Wireless, Riverside, Zenity, Sela, Lenovo
+**New companies in top 15:** Parallel Wireless, Riverside, Zenity, Sela, Compie Technologies
 
 ## Top 10 In-Demand Skills
 
@@ -34,31 +32,31 @@ are junior-friendly** — a key metric for FlipTheScript's 600+ mentees.
 2. **AWS** — 13 mentions
 3. **CI/CD** — 11 mentions
 4. **Kubernetes** — 9 mentions
-5. **Observability** — 8 mentions
-6. **Networking** — 7 mentions
-7. **GCP** — 7 mentions
-8. **Terraform** — 7 mentions
-9. **Azure** — 6 mentions
-10. **Linux** — 6 mentions
+5. **Observability** — 9 mentions
+6. **GCP** — 8 mentions
+7. **Networking** — 7 mentions
+8. **Azure** — 7 mentions
+9. **Terraform** — 7 mentions
+10. **Linux** — 7 mentions
 
 ## Top 10 Hiring Companies
 
 1. **Appsflyer** — 4 open roles
 2. **Via** — 3 open roles
-3. **Riskified** — 2 open roles
-4. **Parallel Wireless** — 2 open roles
-5. **Cato Networks** — 2 open roles
+3. **monday.com** — 3 open roles
+4. **Riskified** — 2 open roles
+5. **Parallel Wireless** — 2 open roles
 6. **Riverside** — 2 open roles
 7. **Zenity** — 2 open roles
 8. **Sela** — 2 open roles
-9. **Lenovo** — 2 open roles
-10. **Compie Technologies** — 2 open roles
+9. **Compie Technologies** — 2 open roles
+10. **Paragon** — 2 open roles
 
 ## Seniority Distribution
 
 - **Junior**: 0.0% ``
-- **Mid**: 45.5% `██████████████████`
-- **Senior**: 54.5% `█████████████████████`
+- **Mid**: 48.8% `███████████████████`
+- **Senior**: 51.2% `████████████████████`
 
 ## Salary Insights (USD, where parseable)
 
@@ -70,16 +68,19 @@ are junior-friendly** — a key metric for FlipTheScript's 600+ mentees.
 
 ## Location Breakdown
 
-- **Tel Aviv** — 34
-- **Israel (other)** — 15
+- **Tel Aviv** — 41
+- **Israel (other)** — 30
 - **Herzliya** — 4
-- **Netanya** — 1
+- **Netanya** — 2
+- **Jerusalem** — 2
+- **Petah Tikva** — 1
+- **Haifa** — 1
 - **Raanana** — 1
 
 ## Sources
 
-- linkedin: 39
-- greenhouse: 16
+- linkedin: 65
+- greenhouse: 17
 
 ## Methodology
 
