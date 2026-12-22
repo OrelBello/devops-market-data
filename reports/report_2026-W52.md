@@ -1,34 +1,33 @@
 # Israeli DevOps Job Market Report — 2026-W52
 
-_Generated December 21, 2026 • Maintained by [Orel Bello](https://www.linkedin.com/in/orel-bello/) (FlipTheScript • AWS Community Builder)_
+_Generated December 22, 2026 • Maintained by [Orel Bello](https://www.linkedin.com/in/orel-bello/) (FlipTheScript • AWS Community Builder)_
 
 
 ## Executive Summary
 
-We tracked **87 open DevOps / SRE / Platform / Cloud roles** in Israel this week
+We tracked **89 open DevOps / SRE / Platform / Cloud roles** in Israel this week
 across 2 sources. **0 of those (0.0%)
 are junior-friendly** — a key metric for FlipTheScript's 600+ mentees.
 
 ## Week-over-Week Trends
 
-📈 **Total jobs**: +5 (+6.1%) vs 2026-W51
+📈 **Total jobs**: +7 (+8.5%) vs 2026-W51
 📊 **Junior % change**: +0.0 pp
 
-**Rising skills:**
-- Security: 15 → 16 (+1)
-
 **Falling skills:**
-- Azure: 7 → 5 (-2)
+- Kubernetes: 9 → 8 (-1)
+- Azure: 7 → 6 (-1)
+- Observability: 9 → 8 (-1)
 
-**New companies in top 15:** NoTraffic, BioCatch, Payoneer
+**New companies in top 15:** Wix, NoTraffic, Palo Alto Networks, BioCatch
 
 ## Top 10 In-Demand Skills
 
-1. **Security** — 16 mentions
+1. **Security** — 15 mentions
 2. **AWS** — 13 mentions
 3. **CI/CD** — 11 mentions
-4. **Kubernetes** — 9 mentions
-5. **Observability** — 9 mentions
+4. **Kubernetes** — 8 mentions
+5. **Observability** — 8 mentions
 6. **GCP** — 8 mentions
 7. **Networking** — 7 mentions
 8. **Terraform** — 7 mentions
@@ -38,21 +37,21 @@ are junior-friendly** — a key metric for FlipTheScript's 600+ mentees.
 ## Top 10 Hiring Companies
 
 1. **Appsflyer** — 4 open roles
-2. **Via** — 3 open roles
-3. **monday.com** — 3 open roles
-4. **NVIDIA** — 3 open roles
-5. **Riskified** — 2 open roles
+2. **NVIDIA** — 4 open roles
+3. **Via** — 3 open roles
+4. **Riskified** — 2 open roles
+5. **Wix** — 2 open roles
 6. **NoTraffic** — 2 open roles
-7. **BioCatch** — 2 open roles
-8. **Riverside** — 2 open roles
-9. **Zenity** — 2 open roles
-10. **Sela** — 2 open roles
+7. **Palo Alto Networks** — 2 open roles
+8. **BioCatch** — 2 open roles
+9. **Riverside** — 2 open roles
+10. **Zenity** — 2 open roles
 
 ## Seniority Distribution
 
 - **Junior**: 0.0% ``
-- **Mid**: 44.8% `█████████████████`
-- **Senior**: 55.2% `██████████████████████`
+- **Mid**: 46.1% `██████████████████`
+- **Senior**: 53.9% `█████████████████████`
 
 ## Salary Insights (USD, where parseable)
 
@@ -64,18 +63,18 @@ are junior-friendly** — a key metric for FlipTheScript's 600+ mentees.
 
 ## Location Breakdown
 
-- **Tel Aviv** — 50
-- **Israel (other)** — 26
+- **Tel Aviv** — 56
+- **Israel (other)** — 22
 - **Herzliya** — 4
-- **Petah Tikva** — 2
-- **Netanya** — 2
+- **Petah Tikva** — 3
 - **Jerusalem** — 2
+- **Netanya** — 1
 - **Raanana** — 1
 
 ## Sources
 
-- linkedin: 70
-- greenhouse: 17
+- linkedin: 73
+- greenhouse: 16
 
 ## Methodology
 

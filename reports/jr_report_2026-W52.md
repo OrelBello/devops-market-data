@@ -1,49 +1,49 @@
 # 🪜 Israeli DevOps — Junior Pipeline Report — 2026-W52
 
-_Generated December 21, 2026 • Maintained by [Orel Bello](https://www.linkedin.com/in/orel-bello/) (FlipTheScript • AWS Community Builder)_
+_Generated December 22, 2026 • Maintained by [Orel Bello](https://www.linkedin.com/in/orel-bello/) (FlipTheScript • AWS Community Builder)_
 
 
 > **Who this is for:** anyone in IT / Help Desk / Support / SysAdmin / Bootcamp grad / career-switcher who wants to break into DevOps. Every role on this list **requires DevOps stack tech** (Linux, Python, AWS, Docker, K8s, CI/CD…) — meaning you'll be paid to learn the right tools.
 
 ## This week, by the numbers
 
-We tracked **47 junior-pipeline roles** in Israel that mention real DevOps stack:
+We tracked **38 junior-pipeline roles** in Israel that mention real DevOps stack:
 
-- **Help Desk / IT Support** — 27
-- **SysAdmin / NOC** — 12
+- **Help Desk / IT Support** — 16
+- **SysAdmin / NOC** — 14
 - **Junior SRE / Cloud / Platform** — 4
 - **Trainee / Bootcamp Grad** — 3
 - **Junior DevOps** — 1
 
-(4 additional LinkedIn-only postings need manual JD review for stack — see "All Jobs" tab in the dashboard.)
+(0 additional LinkedIn-only postings need manual JD review for stack — see "All Jobs" tab in the dashboard.)
 
 ## 🔥 What stack do these roles need?
 
 These are the technologies a DevOps-aspiring junior should focus on learning, ranked by demand:
 
-1. **Troubleshooting** — required in 30 roles
-2. **Linux** — required in 21 roles
-3. **Networking** — required in 20 roles
-4. **Cloud (any)** — required in 19 roles
-5. **Active Directory** — required in 16 roles
-6. **Bash/Shell** — required in 13 roles
-7. **Azure** — required in 13 roles
-8. **Monitoring** — required in 13 roles
-9. **Automation** — required in 13 roles
-10. **Python** — required in 12 roles
+1. **Troubleshooting** — required in 25 roles
+2. **Linux** — required in 20 roles
+3. **Networking** — required in 18 roles
+4. **Cloud (any)** — required in 17 roles
+5. **Monitoring** — required in 15 roles
+6. **Bash/Shell** — required in 14 roles
+7. **Active Directory** — required in 13 roles
+8. **Automation** — required in 13 roles
+9. **Python** — required in 12 roles
+10. **Azure** — required in 12 roles
 
 ## 🏢 Companies hiring for the pipeline
 
 1. **Via** — 2 role(s)
-2. **abra** — 2 role(s)
-3. **Oracle** — 2 role(s)
-4. **Mobileye** — 2 role(s)
-5. **Jfrog** — 1 role(s)
-6. **Gongio** — 1 role(s)
-7. **Optimove** — 1 role(s)
-8. **Final** — 1 role(s)
-9. **8fig** — 1 role(s)
-10. **iGATES - INFORMATION GATES Ltd** — 1 role(s)
+2. **Mobileye** — 2 role(s)
+3. **Jfrog** — 1 role(s)
+4. **Gongio** — 1 role(s)
+5. **Optimove** — 1 role(s)
+6. **Final** — 1 role(s)
+7. **8fig** — 1 role(s)
+8. **iGATES - INFORMATION GATES Ltd** — 1 role(s)
+9. **abra** — 1 role(s)
+10. **ScaleOps** — 1 role(s)
 
 ## ⭐ Top 15 highest-scoring roles this week
 
@@ -90,6 +90,13 @@ These are the technologies a DevOps-aspiring junior should focus on learning, ra
 **Stack you'll work with:** Linux, Python, Bash/Shell, Docker, CI/CD, Git
 
 🔗 [View role](https://il.linkedin.com/jobs/view/junior-technical-operations-engineer-at-igates-information-gates-ltd-4452212223)
+
+### NOC — Shavit Software
+📍 Tel Aviv District, Israel • 🎯 Learning Score: 80/100 • 🪜 SysAdmin / NOC
+
+**Stack you'll work with:** Linux, AWS, Azure, GCP, Cloud (any), Kubernetes
+
+🔗 [View role](https://il.linkedin.com/jobs/view/noc-at-shavit-software-4505188078)
 
 ### Junior Developer and Data Analyst – SAP HANA Cloud Control Plane – Cost Optimization & TCO — SAP
 📍 Raanana, Center District, Israel • 🎯 Learning Score: 72/100 • 🪜 Junior SRE / Cloud / Platform
@@ -146,13 +153,6 @@ These are the technologies a DevOps-aspiring junior should focus on learning, ra
 **Stack you'll work with:** Bash/Shell, AWS, Azure, GCP, Networking, Troubleshooting
 
 🔗 [View role](https://job-boards.eu.greenhouse.io/optimove/jobs/5073283101)
-
-### Data Operations Student - Nights & Weekend shifts — Voyantis
-📍 Tel Aviv-Yafo, Tel Aviv District, Israel • 🎯 Learning Score: 44/100 • 🪜 Trainee / Bootcamp Grad
-
-**Stack you'll work with:** Python, Bash/Shell, Git, Monitoring
-
-🔗 [View role](https://il.linkedin.com/jobs/view/data-operations-student-nights-weekend-shifts-at-voyantis-4494577183)
 
 
 ## How the score works
