@@ -1,44 +1,46 @@
 # Israeli DevOps Job Market Report — 2026-W52
 
-_Generated December 22, 2026 • Maintained by [Orel Bello](https://www.linkedin.com/in/orel-bello/) (FlipTheScript • AWS Community Builder)_
+_Generated December 23, 2026 • Maintained by [Orel Bello](https://www.linkedin.com/in/orel-bello/) (FlipTheScript • AWS Community Builder)_
 
 
 ## Executive Summary
 
-We tracked **89 open DevOps / SRE / Platform / Cloud roles** in Israel this week
+We tracked **84 open DevOps / SRE / Platform / Cloud roles** in Israel this week
 across 2 sources. **0 of those (0.0%)
 are junior-friendly** — a key metric for FlipTheScript's 600+ mentees.
 
 ## Week-over-Week Trends
 
-📈 **Total jobs**: +7 (+8.5%) vs 2026-W51
+📈 **Total jobs**: +2 (+2.4%) vs 2026-W51
 📊 **Junior % change**: +0.0 pp
 
 **Falling skills:**
-- Kubernetes: 9 → 8 (-1)
-- Azure: 7 → 6 (-1)
-- Observability: 9 → 8 (-1)
+- Azure: 7 → 4 (-3)
+- Kubernetes: 9 → 7 (-2)
+- Observability: 9 → 7 (-2)
+- Networking: 7 → 6 (-1)
+- Terraform: 7 → 6 (-1)
 
-**New companies in top 15:** Wix, NoTraffic, Palo Alto Networks, BioCatch
+**New companies in top 15:** Wix, NoTraffic, Palo Alto Networks, BioCatch, ScaleOps
 
 ## Top 10 In-Demand Skills
 
 1. **Security** — 15 mentions
-2. **AWS** — 13 mentions
-3. **CI/CD** — 11 mentions
-4. **Kubernetes** — 8 mentions
-5. **Observability** — 8 mentions
-6. **GCP** — 8 mentions
-7. **Networking** — 7 mentions
-8. **Terraform** — 7 mentions
-9. **Linux** — 7 mentions
-10. **Python** — 7 mentions
+2. **AWS** — 12 mentions
+3. **CI/CD** — 10 mentions
+4. **GCP** — 8 mentions
+5. **Kubernetes** — 7 mentions
+6. **Observability** — 7 mentions
+7. **Linux** — 7 mentions
+8. **Networking** — 6 mentions
+9. **Terraform** — 6 mentions
+10. **Python** — 6 mentions
 
 ## Top 10 Hiring Companies
 
-1. **Appsflyer** — 4 open roles
-2. **NVIDIA** — 4 open roles
-3. **Via** — 3 open roles
+1. **NVIDIA** — 4 open roles
+2. **Via** — 3 open roles
+3. **Appsflyer** — 3 open roles
 4. **Riskified** — 2 open roles
 5. **Wix** — 2 open roles
 6. **NoTraffic** — 2 open roles
@@ -50,8 +52,8 @@ are junior-friendly** — a key metric for FlipTheScript's 600+ mentees.
 ## Seniority Distribution
 
 - **Junior**: 0.0% ``
-- **Mid**: 46.1% `██████████████████`
-- **Senior**: 53.9% `█████████████████████`
+- **Mid**: 50.0% `████████████████████`
+- **Senior**: 50.0% `████████████████████`
 
 ## Salary Insights (USD, where parseable)
 
@@ -63,18 +65,16 @@ are junior-friendly** — a key metric for FlipTheScript's 600+ mentees.
 
 ## Location Breakdown
 
-- **Tel Aviv** — 56
-- **Israel (other)** — 22
-- **Herzliya** — 4
-- **Petah Tikva** — 3
+- **Tel Aviv** — 57
+- **Israel (other)** — 20
+- **Herzliya** — 3
+- **Petah Tikva** — 2
 - **Jerusalem** — 2
-- **Netanya** — 1
-- **Raanana** — 1
 
 ## Sources
 
-- linkedin: 73
-- greenhouse: 16
+- linkedin: 69
+- greenhouse: 15
 
 ## Methodology
 
