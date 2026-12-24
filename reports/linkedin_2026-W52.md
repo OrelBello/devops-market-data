@@ -10,7 +10,7 @@ I track every open DevOps / SRE / Platform Engineering / Cloud role in Israel an
 Security • AWS • CI/CD • GCP • Kubernetes
 
 🏢 Top hiring companies:
-NVIDIA, Via, Appsflyer, Riskified, Wix
+Palo Alto Networks, ScaleOps, Via, Appsflyer, NVIDIA
 
 Why I do this: I mentor 600+ DevOps engineers in @FlipTheScript and they kept asking "what should I learn?" and "who's hiring juniors?" Instead of guessing, I built an automated platform that answers those questions every Sunday — with real data.
 

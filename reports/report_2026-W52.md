@@ -1,6 +1,6 @@
 # Israeli DevOps Job Market Report — 2026-W52
 
-_Generated December 23, 2026 • Maintained by [Orel Bello](https://www.linkedin.com/in/orel-bello/) (FlipTheScript • AWS Community Builder)_
+_Generated December 24, 2026 • Maintained by [Orel Bello](https://www.linkedin.com/in/orel-bello/) (FlipTheScript • AWS Community Builder)_
 
 
 ## Executive Summary
@@ -18,10 +18,10 @@ are junior-friendly** — a key metric for FlipTheScript's 600+ mentees.
 - Azure: 7 → 4 (-3)
 - Kubernetes: 9 → 7 (-2)
 - Observability: 9 → 7 (-2)
-- Networking: 7 → 6 (-1)
-- Terraform: 7 → 6 (-1)
+- CI/CD: 11 → 10 (-1)
+- AWS: 13 → 12 (-1)
 
-**New companies in top 15:** Wix, NoTraffic, Palo Alto Networks, BioCatch, ScaleOps
+**New companies in top 15:** Palo Alto Networks, ScaleOps, Wix, NoTraffic, Payoneer
 
 ## Top 10 In-Demand Skills
 
@@ -38,16 +38,16 @@ are junior-friendly** — a key metric for FlipTheScript's 600+ mentees.
 
 ## Top 10 Hiring Companies
 
-1. **NVIDIA** — 4 open roles
-2. **Via** — 3 open roles
-3. **Appsflyer** — 3 open roles
-4. **Riskified** — 2 open roles
-5. **Wix** — 2 open roles
-6. **NoTraffic** — 2 open roles
-7. **Palo Alto Networks** — 2 open roles
-8. **BioCatch** — 2 open roles
-9. **Riverside** — 2 open roles
-10. **Zenity** — 2 open roles
+1. **Palo Alto Networks** — 4 open roles
+2. **ScaleOps** — 4 open roles
+3. **Via** — 3 open roles
+4. **Appsflyer** — 3 open roles
+5. **NVIDIA** — 3 open roles
+6. **Riskified** — 2 open roles
+7. **Wix** — 2 open roles
+8. **NoTraffic** — 2 open roles
+9. **monday.com** — 2 open roles
+10. **Nice** — 1 open role
 
 ## Seniority Distribution
 
@@ -65,11 +65,11 @@ are junior-friendly** — a key metric for FlipTheScript's 600+ mentees.
 
 ## Location Breakdown
 
-- **Tel Aviv** — 57
-- **Israel (other)** — 20
+- **Tel Aviv** — 59
+- **Israel (other)** — 19
 - **Herzliya** — 3
 - **Petah Tikva** — 2
-- **Jerusalem** — 2
+- **Jerusalem** — 1
 
 ## Sources
 
