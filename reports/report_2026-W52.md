@@ -1,40 +1,44 @@
 # Israeli DevOps Job Market Report — 2026-W52
 
-_Generated December 24, 2026 • Maintained by [Orel Bello](https://www.linkedin.com/in/orel-bello/) (FlipTheScript • AWS Community Builder)_
+_Generated December 25, 2026 • Maintained by [Orel Bello](https://www.linkedin.com/in/orel-bello/) (FlipTheScript • AWS Community Builder)_
 
 
 ## Executive Summary
 
-We tracked **84 open DevOps / SRE / Platform / Cloud roles** in Israel this week
+We tracked **83 open DevOps / SRE / Platform / Cloud roles** in Israel this week
 across 2 sources. **0 of those (0.0%)
 are junior-friendly** — a key metric for FlipTheScript's 600+ mentees.
 
 ## Week-over-Week Trends
 
-📈 **Total jobs**: +2 (+2.4%) vs 2026-W51
+📈 **Total jobs**: +1 (+1.2%) vs 2026-W51
 📊 **Junior % change**: +0.0 pp
 
-**Falling skills:**
-- Azure: 7 → 4 (-3)
-- Kubernetes: 9 → 7 (-2)
-- Observability: 9 → 7 (-2)
-- CI/CD: 11 → 10 (-1)
-- AWS: 13 → 12 (-1)
+**Rising skills:**
+- Linux: 7 → 8 (+1)
+- GCP: 8 → 9 (+1)
+- Docker: 5 → 6 (+1)
+- Argo CD: 5 → 6 (+1)
 
-**New companies in top 15:** Palo Alto Networks, ScaleOps, Wix, NoTraffic, Payoneer
+**Falling skills:**
+- Azure: 7 → 5 (-2)
+- Kubernetes: 9 → 8 (-1)
+- Observability: 9 → 8 (-1)
+
+**New companies in top 15:** Palo Alto Networks, ScaleOps, Payoneer, Wix, Canonical
 
 ## Top 10 In-Demand Skills
 
 1. **Security** — 15 mentions
-2. **AWS** — 12 mentions
-3. **CI/CD** — 10 mentions
-4. **GCP** — 8 mentions
-5. **Kubernetes** — 7 mentions
-6. **Observability** — 7 mentions
-7. **Linux** — 7 mentions
-8. **Networking** — 6 mentions
-9. **Terraform** — 6 mentions
-10. **Python** — 6 mentions
+2. **AWS** — 13 mentions
+3. **CI/CD** — 11 mentions
+4. **GCP** — 9 mentions
+5. **Kubernetes** — 8 mentions
+6. **Observability** — 8 mentions
+7. **Linux** — 8 mentions
+8. **Networking** — 7 mentions
+9. **Terraform** — 7 mentions
+10. **Python** — 7 mentions
 
 ## Top 10 Hiring Companies
 
@@ -43,17 +47,17 @@ are junior-friendly** — a key metric for FlipTheScript's 600+ mentees.
 3. **Via** — 3 open roles
 4. **Appsflyer** — 3 open roles
 5. **NVIDIA** — 3 open roles
-6. **Riskified** — 2 open roles
-7. **Wix** — 2 open roles
-8. **NoTraffic** — 2 open roles
-9. **monday.com** — 2 open roles
-10. **Nice** — 1 open role
+6. **Payoneer** — 2 open roles
+7. **Riskified** — 2 open roles
+8. **Wix** — 2 open roles
+9. **Canonical** — 2 open roles
+10. **monday.com** — 2 open roles
 
 ## Seniority Distribution
 
 - **Junior**: 0.0% ``
-- **Mid**: 50.0% `████████████████████`
-- **Senior**: 50.0% `████████████████████`
+- **Mid**: 48.2% `███████████████████`
+- **Senior**: 51.8% `████████████████████`
 
 ## Salary Insights (USD, where parseable)
 
@@ -65,16 +69,16 @@ are junior-friendly** — a key metric for FlipTheScript's 600+ mentees.
 
 ## Location Breakdown
 
-- **Tel Aviv** — 59
-- **Israel (other)** — 19
+- **Tel Aviv** — 60
+- **Israel (other)** — 17
 - **Herzliya** — 3
 - **Petah Tikva** — 2
 - **Jerusalem** — 1
 
 ## Sources
 
-- linkedin: 69
-- greenhouse: 15
+- linkedin: 67
+- greenhouse: 16
 
 ## Methodology
 

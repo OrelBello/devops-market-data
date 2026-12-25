@@ -2,9 +2,9 @@
 
 I track every open DevOps / SRE / Platform Engineering / Cloud role in Israel and publish the data publicly. Here's what this week looks like:
 
-📊 84 open roles across major Israeli tech companies + global boards
+📊 83 open roles across major Israeli tech companies + global boards
 👥 0 of those (0.0%) are junior-friendly
-📈 +2 jobs vs last week (+2.4%)
+📈 +1 jobs vs last week (+1.2%)
 
 🔥 Most-demanded skills:
 Security • AWS • CI/CD • GCP • Kubernetes
