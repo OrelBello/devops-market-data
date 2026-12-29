@@ -1,47 +1,51 @@
 {
-  "generated_at": "2026-12-28T16:17:02",
+  "generated_at": "2026-12-29T14:52:51",
   "week": "2026-W53",
   "stats_for_sheets": {
-    "total_jobs": 80,
+    "total_jobs": 83,
     "by_source": {
-      "greenhouse": 16,
-      "linkedin": 64
+      "greenhouse": 18,
+      "linkedin": 65
     },
     "top_skills": [
       [
         "Security",
-        16
+        15
       ],
       [
         "AWS",
-        13
+        14
       ],
       [
         "CI/CD",
-        11
-      ],
-      [
-        "Linux",
-        11
-      ],
-      [
-        "Observability",
-        9
-      ],
-      [
-        "Terraform",
-        8
+        12
       ],
       [
         "Python",
-        8
+        11
+      ],
+      [
+        "Terraform",
+        10
+      ],
+      [
+        "Observability",
+        10
+      ],
+      [
+        "Linux",
+        9
       ],
       [
         "Kubernetes",
-        7
+        8
       ],
       [
         "GCP",
+        8
+      ],
+      [
+        "Networking",
         7
       ],
       [
@@ -49,33 +53,25 @@
         6
       ],
       [
-        "Networking",
-        6
-      ],
-      [
         "Argo CD",
-        5
+        6
       ],
       [
         "CloudFormation",
         4
       ],
       [
-        "Azure",
+        "Airflow",
         4
       ],
       [
-        "Airflow",
-        4
+        "Grafana",
+        3
       ]
     ],
     "top_companies": [
       [
-        "ScaleOps",
-        5
-      ],
-      [
-        "Palo Alto Networks",
+        "Elbit Systems Israel",
         4
       ],
       [
@@ -91,11 +87,27 @@
         3
       ],
       [
+        "Palo Alto Networks",
+        3
+      ],
+      [
+        "ScaleOps",
+        3
+      ],
+      [
         "Payoneer",
         2
       ],
       [
+        "Torq",
+        2
+      ],
+      [
         "Wix",
+        2
+      ],
+      [
+        "Sela",
         2
       ],
       [
@@ -104,10 +116,6 @@
       ],
       [
         "Bagira",
-        2
-      ],
-      [
-        "Dialog",
         2
       ],
       [
@@ -121,23 +129,15 @@
       [
         "Gongio",
         1
-      ],
-      [
-        "Similarweb",
-        1
-      ],
-      [
-        "Yotpo",
-        1
       ]
     ],
     "seniority_distribution": {
-      "Senior": 38,
-      "Mid": 42
+      "Senior": 39,
+      "Mid": 44
     },
     "seniority_pct": {
-      "Senior": 47.5,
-      "Mid": 52.5
+      "Senior": 47.0,
+      "Mid": 53.0
     },
     "junior_pct": 0.0,
     "junior_count": 0,
@@ -145,10 +145,11 @@
     "location_distribution": {
       "Tel Aviv": 53,
       "Israel (other)": 18,
+      "Haifa": 5,
       "Herzliya": 3,
-      "Haifa": 3,
       "Raanana": 2,
-      "Petah Tikva": 1
+      "Netanya": 1,
+      "Jerusalem": 1
     },
     "salary_summary": {
       "Junior": {
@@ -187,14 +188,29 @@
         2
       ],
       [
-        "ScaleOps",
-        7.7,
-        5
+        "Torq",
+        6.4,
+        2
+      ],
+      [
+        "Elbit Systems Israel",
+        4.8,
+        4
       ],
       [
         "Palo Alto Networks",
-        5.6,
-        4
+        4.2,
+        3
+      ],
+      [
+        "ScaleOps",
+        4.2,
+        3
+      ],
+      [
+        "Sela",
+        3.1,
+        2
       ],
       [
         "Wix",
@@ -203,11 +219,6 @@
       ],
       [
         "Canonical",
-        2.6,
-        2
-      ],
-      [
-        "Dialog",
         2.6,
         2
       ],
@@ -227,18 +238,8 @@
         1
       ],
       [
-        "Gongio",
-        1.9,
-        1
-      ],
-      [
         "Jfrog",
-        1.8,
-        1
-      ],
-      [
-        "Yotpo",
-        1.4,
+        1.9,
         1
       ]
     ],
@@ -264,8 +265,8 @@
       "Jfrog": {
         "open_roles": 1,
         "seniority_levels": 1,
-        "skill_breadth": 5,
-        "hiring_strength": 1.8
+        "skill_breadth": 6,
+        "hiring_strength": 1.9
       },
       "Gongio": {
         "open_roles": 1,
@@ -284,6 +285,12 @@
         "seniority_levels": 2,
         "skill_breadth": 17,
         "hiring_strength": 11.3
+      },
+      "Torq": {
+        "open_roles": 2,
+        "seniority_levels": 2,
+        "skill_breadth": 13,
+        "hiring_strength": 6.4
       },
       "Yotpo": {
         "open_roles": 1,
@@ -322,10 +329,10 @@
         "hiring_strength": 1.2
       },
       "Palo Alto Networks": {
-        "open_roles": 4,
+        "open_roles": 3,
         "seniority_levels": 2,
         "skill_breadth": 0,
-        "hiring_strength": 5.6
+        "hiring_strength": 4.2
       },
       "Semperis": {
         "open_roles": 1,
@@ -351,17 +358,29 @@
         "skill_breadth": 0,
         "hiring_strength": 1.2
       },
+      "Classiq": {
+        "open_roles": 1,
+        "seniority_levels": 1,
+        "skill_breadth": 0,
+        "hiring_strength": 1.2
+      },
+      "Elbit Systems Israel": {
+        "open_roles": 4,
+        "seniority_levels": 1,
+        "skill_breadth": 0,
+        "hiring_strength": 4.8
+      },
       "Tomorrow.io": {
         "open_roles": 1,
         "seniority_levels": 1,
         "skill_breadth": 0,
         "hiring_strength": 1.2
       },
-      "CodeValue": {
-        "open_roles": 1,
-        "seniority_levels": 1,
-        "skill_breadth": 0,
-        "hiring_strength": 1.2
+      "Sela": {
+        "open_roles": 2,
+        "seniority_levels": 2,
+        "skill_breadth": 1,
+        "hiring_strength": 3.1
       },
       "IAI - Israel Aerospace Industries": {
         "open_roles": 1,
@@ -375,13 +394,19 @@
         "skill_breadth": 0,
         "hiring_strength": 1.2
       },
+      "Dell Technologies": {
+        "open_roles": 1,
+        "seniority_levels": 1,
+        "skill_breadth": 0,
+        "hiring_strength": 1.2
+      },
       "Akeyless Security": {
         "open_roles": 1,
         "seniority_levels": 1,
         "skill_breadth": 0,
         "hiring_strength": 1.2
       },
-      "Classiq": {
+      "1Password": {
         "open_roles": 1,
         "seniority_levels": 1,
         "skill_breadth": 0,
@@ -394,10 +419,16 @@
         "hiring_strength": 2.6
       },
       "ScaleOps": {
-        "open_roles": 5,
+        "open_roles": 3,
         "seniority_levels": 2,
-        "skill_breadth": 1,
-        "hiring_strength": 7.7
+        "skill_breadth": 0,
+        "hiring_strength": 4.2
+      },
+      "Bits of Gold": {
+        "open_roles": 1,
+        "seniority_levels": 1,
+        "skill_breadth": 0,
+        "hiring_strength": 1.2
       },
       "Gotfriends": {
         "open_roles": 1,
@@ -459,13 +490,13 @@
         "skill_breadth": 0,
         "hiring_strength": 1.2
       },
-      "Claroty for Healthcare": {
+      "AppCard, Inc.": {
         "open_roles": 1,
         "seniority_levels": 1,
         "skill_breadth": 0,
         "hiring_strength": 1.2
       },
-      "Sentra": {
+      "Claroty for Healthcare": {
         "open_roles": 1,
         "seniority_levels": 1,
         "skill_breadth": 0,
@@ -477,35 +508,29 @@
         "skill_breadth": 0,
         "hiring_strength": 1.2
       },
-      "Placer.ai": {
-        "open_roles": 1,
-        "seniority_levels": 1,
-        "skill_breadth": 1,
-        "hiring_strength": 1.3
-      },
-      "Connecteam": {
-        "open_roles": 1,
-        "seniority_levels": 1,
-        "skill_breadth": 1,
-        "hiring_strength": 1.3
-      },
-      "AppCard, Inc.": {
-        "open_roles": 1,
-        "seniority_levels": 1,
-        "skill_breadth": 0,
-        "hiring_strength": 1.2
-      },
       "Calanit by one": {
         "open_roles": 1,
         "seniority_levels": 1,
         "skill_breadth": 0,
         "hiring_strength": 1.2
       },
-      "Dialog": {
-        "open_roles": 2,
+      "Bynet Data Communications": {
+        "open_roles": 1,
         "seniority_levels": 1,
-        "skill_breadth": 1,
-        "hiring_strength": 2.6
+        "skill_breadth": 0,
+        "hiring_strength": 1.2
+      },
+      "Dialog": {
+        "open_roles": 1,
+        "seniority_levels": 1,
+        "skill_breadth": 0,
+        "hiring_strength": 1.2
+      },
+      "MIND": {
+        "open_roles": 1,
+        "seniority_levels": 1,
+        "skill_breadth": 0,
+        "hiring_strength": 1.2
       },
       "Upwind Security": {
         "open_roles": 1,
@@ -519,25 +544,19 @@
         "skill_breadth": 0,
         "hiring_strength": 1.2
       },
-      "Radware": {
-        "open_roles": 1,
-        "seniority_levels": 1,
-        "skill_breadth": 0,
-        "hiring_strength": 1.2
-      },
       "Stealth AI Startup": {
         "open_roles": 1,
         "seniority_levels": 1,
         "skill_breadth": 0,
         "hiring_strength": 1.2
       },
-      "Zenity": {
+      "Sentra": {
         "open_roles": 1,
         "seniority_levels": 1,
         "skill_breadth": 0,
         "hiring_strength": 1.2
       },
-      "SafeBreach": {
+      "Prisma Photonics": {
         "open_roles": 1,
         "seniority_levels": 1,
         "skill_breadth": 0,
@@ -555,29 +574,23 @@
         "skill_breadth": 0,
         "hiring_strength": 1.2
       },
-      "INGIMA": {
-        "open_roles": 1,
-        "seniority_levels": 1,
-        "skill_breadth": 1,
-        "hiring_strength": 1.3
-      },
       "AudioCodes": {
         "open_roles": 1,
         "seniority_levels": 1,
         "skill_breadth": 0,
         "hiring_strength": 1.2
       },
-      "NVIDIA": {
+      "SafeBreach": {
         "open_roles": 1,
         "seniority_levels": 1,
         "skill_breadth": 0,
         "hiring_strength": 1.2
       },
-      "Sela": {
+      "Zenity": {
         "open_roles": 1,
         "seniority_levels": 1,
-        "skill_breadth": 1,
-        "hiring_strength": 1.3
+        "skill_breadth": 0,
+        "hiring_strength": 1.2
       },
       "comblack": {
         "open_roles": 1,
@@ -585,11 +598,11 @@
         "skill_breadth": 0,
         "hiring_strength": 1.2
       },
-      "Yael Korentec Technologies": {
+      "COMDA": {
         "open_roles": 1,
         "seniority_levels": 1,
-        "skill_breadth": 1,
-        "hiring_strength": 1.3
+        "skill_breadth": 0,
+        "hiring_strength": 1.2
       },
       "JobsSeek": {
         "open_roles": 1,
@@ -597,7 +610,7 @@
         "skill_breadth": 1,
         "hiring_strength": 1.3
       },
-      "Elbit Systems Israel": {
+      "Ogen MedTech HR": {
         "open_roles": 1,
         "seniority_levels": 1,
         "skill_breadth": 0,
@@ -616,108 +629,110 @@
         "hiring_strength": 1.3
       }
     },
-    "new_count_24h": 19,
-    "new_count_7d": 42,
-    "total_tracked_jobs": 843
+    "new_count_24h": 13,
+    "new_count_7d": 46,
+    "total_tracked_jobs": 849
   },
   "deltas": {
     "is_first_run": false,
     "previous_week": "2026-W52",
     "current_week": "2026-W53",
-    "total_jobs_delta": -1,
-    "total_jobs_pct": -1.2,
+    "total_jobs_delta": 2,
+    "total_jobs_pct": 2.5,
     "junior_pct_delta": 0.0,
     "rising_skills": [
       [
-        "Linux",
-        11,
-        8,
+        "Grafana",
+        3,
+        0,
         3
       ],
       [
-        "Security",
-        16,
-        14,
+        "Python",
+        11,
+        9,
         2
+      ],
+      [
+        "Kubernetes",
+        8,
+        7,
+        1
+      ],
+      [
+        "Security",
+        15,
+        14,
+        1
+      ],
+      [
+        "Linux",
+        9,
+        8,
+        1
       ]
     ],
     "falling_skills": [
       [
-        "Observability",
-        9,
-        10,
-        -1
+        "Azure",
+        0,
+        4,
+        -4
       ],
       [
-        "Terraform",
-        8,
-        9,
-        -1
-      ],
-      [
-        "AWS",
-        13,
-        14,
-        -1
-      ],
-      [
-        "CI/CD",
-        11,
-        12,
-        -1
-      ],
-      [
-        "Python",
-        8,
-        9,
+        "Airflow",
+        4,
+        5,
         -1
       ]
     ],
     "new_top_companies": [
-      "Bagira",
-      "Dialog"
+      "Elbit Systems Israel",
+      "Torq",
+      "Sela",
+      "Bagira"
     ]
   },
   "diagnostics": {
     "greenhouse": {
-      "jobs": 16,
+      "jobs": 20,
       "elapsed_s": 10.8,
       "ok": true
     },
     "linkedin": {
-      "jobs": 65,
-      "elapsed_s": 50.7,
+      "jobs": 68,
+      "elapsed_s": 48.6,
       "ok": true
     },
     "indeed_il": {
       "jobs": 0,
-      "elapsed_s": 8.8,
+      "elapsed_s": 8.2,
       "ok": true
     },
     "lever": {
       "jobs": 0,
-      "elapsed_s": 6.0,
+      "elapsed_s": 1.5,
       "ok": true
     },
     "alljobs": {
       "jobs": 0,
-      "elapsed_s": 31.9,
+      "elapsed_s": 33.8,
       "ok": true
     },
     "drushim": {
       "jobs": 0,
-      "elapsed_s": 15.5,
+      "elapsed_s": 13.8,
       "ok": true
     },
     "jobmaster": {
       "jobs": 0,
-      "elapsed_s": 22.7,
+      "elapsed_s": 23.7,
       "ok": true
     }
   },
   "report_md_path": "/home/runner/work/devops-market-data/devops-market-data/reports/report_2026-W53.md",
   "linkedin_md_path": "/home/runner/work/devops-market-data/devops-market-data/reports/linkedin_2026-W53.md",
-  "snapshot_path": "/home/runner/work/devops-market-data/devops-market-data/data/snapshots/jobs_20261228_161702.json",
+  "snapshot_path": "/home/runner/work/devops-market-data/devops-market-data/data/snapshots/jobs_20261229_145251.json",
   "jobs_for_sheet": [
     {
       "title": "Senior Devops Engineer , CX",
@@ -731,7 +746,7 @@
       "posted_at": "2026-11-23T06:19:01-05:00",
       "first_seen_at": "2026-11-23",
       "is_new_today": false,
-      "days_open": 35
+      "days_open": 36
     },
     {
       "title": "Senior DevOps Engineer",
@@ -745,7 +760,7 @@
       "posted_at": "2026-12-02T12:09:59-05:00",
       "first_seen_at": "2026-11-10",
       "is_new_today": false,
-      "days_open": 48
+      "days_open": 49
     },
     {
       "title": "Senior Platform Engineer",
@@ -759,7 +774,7 @@
       "posted_at": "2026-12-02T12:09:59-05:00",
       "first_seen_at": "2026-11-10",
       "is_new_today": false,
-      "days_open": 48
+      "days_open": 49
     },
     {
       "title": "Software Engineering Team Lead - Platform Team",
@@ -773,7 +788,7 @@
       "posted_at": "2026-12-27T07:28:07-05:00",
       "first_seen_at": "2026-12-17",
       "is_new_today": false,
-      "days_open": 11
+      "days_open": 12
     },
     {
       "title": "DevSecOps Engineer",
@@ -787,7 +802,7 @@
       "posted_at": "2026-12-24T09:08:50-05:00",
       "first_seen_at": "2026-12-25",
       "is_new_today": false,
-      "days_open": 3
+      "days_open": 4
     },
     {
       "title": "Director, AI Governance & Responsible AI",
@@ -801,7 +816,7 @@
       "posted_at": "2026-12-01T05:27:13-05:00",
       "first_seen_at": "2026-11-17",
       "is_new_today": false,
-      "days_open": 41
+      "days_open": 42
     },
     {
       "title": "Senior Automation Engineer",
@@ -809,13 +824,13 @@
       "location": "Tel Aviv/ Netanya, Israel",
       "location_bucket": "Tel Aviv",
       "seniority": "Senior",
-      "skills": "Kubernetes, Docker, CI/CD, Linux, Security",
+      "skills": "Kubernetes, Docker, CI/CD, Linux, Python, Security",
       "source": "greenhouse",
-      "url": "https://join.jfrog.com/job/?job=8392807&gh_jid=8392807",
-      "posted_at": "2026-12-10T04:46:24-05:00",
-      "first_seen_at": "2026-11-29",
-      "is_new_today": false,
-      "days_open": 29
+      "url": "https://join.jfrog.com/job/?job=8345825&gh_jid=8345825",
+      "posted_at": "2026-12-29T09:37:58-05:00",
+      "first_seen_at": "2026-12-29",
+      "is_new_today": true,
+      "days_open": 0
     },
     {
       "title": "Senior AI Backend Engineer",
@@ -829,7 +844,7 @@
       "posted_at": "2026-12-27T09:16:26-05:00",
       "first_seen_at": "2026-12-20",
       "is_new_today": false,
-      "days_open": 8
+      "days_open": 9
     },
     {
       "title": "DevOps Engineer",
@@ -843,7 +858,7 @@
       "posted_at": "2026-12-07T04:57:24-05:00",
       "first_seen_at": "2026-11-16",
       "is_new_today": false,
-      "days_open": 42
+      "days_open": 43
     },
     {
       "title": "Cloud Security Engineer",
@@ -857,7 +872,7 @@
       "posted_at": "2026-12-14T08:24:26-05:00",
       "first_seen_at": "2026-12-15",
       "is_new_today": false,
-      "days_open": 13
+      "days_open": 14
     },
     {
       "title": "Senior DevOps Platform Engineer",
@@ -871,7 +886,7 @@
       "posted_at": "2026-11-16T05:36:48-05:00",
       "first_seen_at": "2026-11-16",
       "is_new_today": false,
-      "days_open": 42
+      "days_open": 43
     },
     {
       "title": "Software Engineer (Agent Hub)",
@@ -885,7 +900,35 @@
       "posted_at": "2026-12-11T07:22:15-05:00",
       "first_seen_at": "2026-11-22",
       "is_new_today": false,
-      "days_open": 36
+      "days_open": 37
+    },
+    {
+      "title": "DevOps Team Lead",
+      "company": "Torq",
+      "location": "Tel Aviv",
+      "location_bucket": "Tel Aviv",
+      "seniority": "Senior",
+      "skills": "Kubernetes, Terraform, CI/CD, Python, Prometheus, Grafana, Security, Argo CD, Observability",
+      "source": "greenhouse",
+      "url": "https://job-boards.greenhouse.io/torq/jobs/6307811004",
+      "posted_at": "2026-12-29T08:14:59-05:00",
+      "first_seen_at": "2026-12-29",
+      "is_new_today": true,
+      "days_open": 0
+    },
+    {
+      "title": "IT System Engineer",
+      "company": "Torq",
+      "location": "Tel Aviv, Israel",
+      "location_bucket": "Tel Aviv",
+      "seniority": "Mid",
+      "skills": "AWS, GCP, Terraform, Python, Bash/Shell, Networking, Security",
+      "source": "greenhouse",
+      "url": "https://job-boards.greenhouse.io/torq/jobs/6268312004",
+      "posted_at": "2026-12-29T08:27:06-05:00",
+      "first_seen_at": "2026-12-29",
+      "is_new_today": true,
+      "days_open": 0
     },
     {
       "title": "Staff Engineer - Office of the CTO",
@@ -899,7 +942,7 @@
       "posted_at": "2026-09-22T07:07:09-04:00",
       "first_seen_at": "2026-12-18",
       "is_new_today": false,
-      "days_open": 10
+      "days_open": 11
     },
     {
       "title": "Machine Learning Engineer",
@@ -913,7 +956,7 @@
       "posted_at": "2026-12-21T07:24:27-05:00",
       "first_seen_at": "2026-11-29",
       "is_new_today": false,
-      "days_open": 29
+      "days_open": 30
     },
     {
       "title": "MLOps Engineer",
@@ -927,7 +970,7 @@
       "posted_at": "2026-12-27T04:25:20-05:00",
       "first_seen_at": "2026-12-27",
       "is_new_today": false,
-      "days_open": 1
+      "days_open": 2
     },
     {
       "title": "Senior Data Platform Engineer (Infra)",
@@ -941,7 +984,7 @@
       "posted_at": "2026-12-21T07:24:27-05:00",
       "first_seen_at": "2026-11-20",
       "is_new_today": false,
-      "days_open": 38
+      "days_open": 39
     },
     {
       "title": "Senior DevOps Engineer",
@@ -955,7 +998,7 @@
       "posted_at": "2026-12-27",
       "first_seen_at": "2026-12-22",
       "is_new_today": false,
-      "days_open": 6
+      "days_open": 7
     },
     {
       "title": "DevOps Engineer",
@@ -969,7 +1012,7 @@
       "posted_at": "2026-12-22",
       "first_seen_at": "2026-12-23",
       "is_new_today": false,
-      "days_open": 5
+      "days_open": 6
     },
     {
       "title": "DevOps Engineer",
@@ -982,8 +1025,8 @@
       "url": "https://il.linkedin.com/jobs/view/devops-engineer-at-sysaid-4505579736",
       "posted_at": "2026-12-28",
       "first_seen_at": "2026-12-28",
-      "is_new_today": true,
-      "days_open": 0
+      "is_new_today": false,
+      "days_open": 1
     },
     {
       "title": "Sr. DevOps Engineer",
@@ -997,7 +1040,7 @@
       "posted_at": "2026-12-27",
       "first_seen_at": "2026-12-06",
       "is_new_today": false,
-      "days_open": 22
+      "days_open": 23
     },
     {
       "title": "Senior Principal DevOps Engineer (Cortex)",
@@ -1011,7 +1054,7 @@
       "posted_at": "2026-12-26",
       "first_seen_at": "2026-11-19",
       "is_new_today": false,
-      "days_open": 39
+      "days_open": 40
     },
     {
       "title": "DevOps Engineer - xPlatforms",
@@ -1025,7 +1068,7 @@
       "posted_at": "2026-12-27",
       "first_seen_at": "2026-12-22",
       "is_new_today": false,
-      "days_open": 6
+      "days_open": 7
     },
     {
       "title": "Senior DevOps Engineer",
@@ -1039,7 +1082,7 @@
       "posted_at": "2026-12-24",
       "first_seen_at": "2026-12-03",
       "is_new_today": false,
-      "days_open": 25
+      "days_open": 26
     },
     {
       "title": "DevOps Engineer",
@@ -1053,7 +1096,7 @@
       "posted_at": "2026-12-22",
       "first_seen_at": "2026-12-23",
       "is_new_today": false,
-      "days_open": 5
+      "days_open": 6
     },
     {
       "title": "DevOps Engineer",
@@ -1067,7 +1110,7 @@
       "posted_at": "2026-12-28",
       "first_seen_at": "2026-12-24",
       "is_new_today": false,
-      "days_open": 4
+      "days_open": 5
     },
     {
       "title": "Senior DevOps Engineer- Detection",
@@ -1080,6 +1123,34 @@
       "url": "https://il.linkedin.com/jobs/view/senior-devops-engineer-detection-at-dream-4497563837",
       "posted_at": "2026-12-26",
       "first_seen_at": "2026-12-06",
+      "is_new_today": false,
+      "days_open": 23
+    },
+    {
+      "title": "Senior DevOps Engineer",
+      "company": "Classiq",
+      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+      "location_bucket": "Tel Aviv",
+      "seniority": "Senior",
+      "skills": "",
+      "source": "linkedin",
+      "url": "https://il.linkedin.com/jobs/view/senior-devops-engineer-at-classiq-4506842711",
+      "posted_at": "2026-12-28",
+      "first_seen_at": "2026-12-29",
+      "is_new_today": true,
+      "days_open": 0
+    },
+    {
+      "title": "Devops",
+      "company": "Elbit Systems Israel",
+      "location": "Rosh HaAyin, Center District, Israel",
+      "location_bucket": "Israel (other)",
+      "seniority": "Mid",
+      "skills": "",
+      "source": "linkedin",
+      "url": "https://il.linkedin.com/jobs/view/devops-at-elbit-systems-israel-4496485185",
+      "posted_at": "2026-12-29",
+      "first_seen_at": "2026-12-07",
       "is_new_today": false,
       "days_open": 22
     },
@@ -1094,22 +1165,22 @@
       "url": "https://il.linkedin.com/jobs/view/devops-engineer-ai-first-at-tomorrow-io-4506654232",
       "posted_at": "2026-12-27",
       "first_seen_at": "2026-12-28",
-      "is_new_today": true,
-      "days_open": 0
+      "is_new_today": false,
+      "days_open": 1
     },
     {
-      "title": "DevOps Engineer",
-      "company": "CodeValue",
-      "location": "Herzliya, Tel Aviv District, Israel",
-      "location_bucket": "Tel Aviv",
-      "seniority": "Mid",
+      "title": "Senior DevOps Engineer",
+      "company": "Sela",
+      "location": "Netanya, Center District, Israel",
+      "location_bucket": "Netanya",
+      "seniority": "Senior",
       "skills": "",
       "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/devops-engineer-at-codevalue-4505186688",
-      "posted_at": "2026-12-22",
-      "first_seen_at": "2026-12-22",
-      "is_new_today": false,
-      "days_open": 6
+      "url": "https://il.linkedin.com/jobs/view/senior-devops-engineer-at-sela-4505090642",
+      "posted_at": "2026-12-29",
+      "first_seen_at": "2026-12-29",
+      "is_new_today": true,
+      "days_open": 0
     },
     {
       "title": "DevOps Expert",
@@ -1123,7 +1194,7 @@
       "posted_at": "2026-12-27",
       "first_seen_at": "2026-12-27",
       "is_new_today": false,
-      "days_open": 1
+      "days_open": 2
     },
     {
       "title": "Senior DevOps Engineer",
@@ -1136,6 +1207,20 @@
       "url": "https://il.linkedin.com/jobs/view/senior-devops-engineer-at-personetics-4428829912",
       "posted_at": "2026-12-27",
       "first_seen_at": "2026-12-28",
+      "is_new_today": false,
+      "days_open": 1
+    },
+    {
+      "title": "Principal DevOps Engineer Data-Orchestration Engine Team",
+      "company": "Dell Technologies",
+      "location": "Herzliya, Tel Aviv District, Israel",
+      "location_bucket": "Tel Aviv",
+      "seniority": "Senior",
+      "skills": "",
+      "source": "linkedin",
+      "url": "https://il.linkedin.com/jobs/view/principal-devops-engineer-data-orchestration-engine-team-at-dell-technologies-4505867401",
+      "posted_at": "2026-12-29",
+      "first_seen_at": "2026-12-29",
       "is_new_today": true,
       "days_open": 0
     },
@@ -1151,19 +1236,19 @@
       "posted_at": "2026-12-24",
       "first_seen_at": "2026-12-24",
       "is_new_today": false,
-      "days_open": 4
+      "days_open": 5
     },
     {
-      "title": "Senior DevOps Engineer",
-      "company": "Classiq",
-      "location": "Tel Aviv District, Israel",
+      "title": "Staff DevOps Engineer, Apono",
+      "company": "1Password",
+      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
       "location_bucket": "Tel Aviv",
       "seniority": "Senior",
       "skills": "",
       "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/senior%C2%A0devops-engineer-at-classiq-4506818525",
+      "url": "https://il.linkedin.com/jobs/view/staff-devops-engineer-apono-at-1password-4506845001",
       "posted_at": "2026-12-28",
-      "first_seen_at": "2026-12-28",
+      "first_seen_at": "2026-12-29",
       "is_new_today": true,
       "days_open": 0
     },
@@ -1179,7 +1264,7 @@
       "posted_at": "2026-12-24",
       "first_seen_at": "2026-11-11",
       "is_new_today": false,
-      "days_open": 47
+      "days_open": 48
     },
     {
       "title": "DevOps Engineer",
@@ -1193,7 +1278,7 @@
       "posted_at": "2026-12-23",
       "first_seen_at": "2026-11-09",
       "is_new_today": false,
-      "days_open": 49
+      "days_open": 50
     },
     {
       "title": "Principal DevOps Engineer - AI Platforms",
@@ -1207,7 +1292,21 @@
       "posted_at": "2026-12-23",
       "first_seen_at": "2026-09-30",
       "is_new_today": false,
-      "days_open": 89
+      "days_open": 90
+    },
+    {
+      "title": "DevOps Engineer",
+      "company": "Bits of Gold",
+      "location": "Tel Aviv District, Israel",
+      "location_bucket": "Tel Aviv",
+      "seniority": "Mid",
+      "skills": "",
+      "source": "linkedin",
+      "url": "https://il.linkedin.com/jobs/view/devops-engineer-at-bits-of-gold-4507032751",
+      "posted_at": "2026-12-29",
+      "first_seen_at": "2026-12-29",
+      "is_new_today": true,
+      "days_open": 0
     },
     {
       "title": "DevOps Engineer",
@@ -1221,7 +1320,7 @@
       "posted_at": "2026-12-23",
       "first_seen_at": "2026-12-23",
       "is_new_today": false,
-      "days_open": 5
+      "days_open": 6
     },
     {
       "title": "DevOps Engineer",
@@ -1235,7 +1334,21 @@
       "posted_at": "2026-12-24",
       "first_seen_at": "2026-12-25",
       "is_new_today": false,
-      "days_open": 3
+      "days_open": 4
+    },
+    {
+      "title": "GenAI Group DevOps Engineer",
+      "company": "Elbit Systems Israel",
+      "location": "Haifa District, Israel",
+      "location_bucket": "Haifa",
+      "seniority": "Mid",
+      "skills": "",
+      "source": "linkedin",
+      "url": "https://il.linkedin.com/jobs/view/genai-group-devops-engineer-at-elbit-systems-israel-4496485178",
+      "posted_at": "2026-12-29",
+      "first_seen_at": "2026-12-07",
+      "is_new_today": false,
+      "days_open": 22
     },
     {
       "title": "DevOps Engineer - Build and Test Infrastructure",
@@ -1248,8 +1361,8 @@
       "url": "https://il.linkedin.com/jobs/view/devops-engineer-build-and-test-infrastructure-at-ceva-inc-4506699665",
       "posted_at": "2026-12-28",
       "first_seen_at": "2026-12-28",
-      "is_new_today": true,
-      "days_open": 0
+      "is_new_today": false,
+      "days_open": 1
     },
     {
       "title": "DevOps Lead (Tel Aviv)",
@@ -1262,8 +1375,8 @@
       "url": "https://il.linkedin.com/jobs/view/devops-lead-tel-aviv-at-bagira-4506680991",
       "posted_at": "2026-12-28",
       "first_seen_at": "2026-12-28",
-      "is_new_today": true,
-      "days_open": 0
+      "is_new_today": false,
+      "days_open": 1
     },
     {
       "title": "DevOps Lead (Modiin)",
@@ -1276,8 +1389,8 @@
       "url": "https://il.linkedin.com/jobs/view/devops-lead-modiin-at-bagira-4506683859",
       "posted_at": "2026-12-28",
       "first_seen_at": "2026-12-28",
-      "is_new_today": true,
-      "days_open": 0
+      "is_new_today": false,
+      "days_open": 1
     },
     {
       "title": "DevOps Engineer",
@@ -1291,7 +1404,7 @@
       "posted_at": "2026-12-23",
       "first_seen_at": "2026-12-24",
       "is_new_today": false,
-      "days_open": 4
+      "days_open": 5
     },
     {
       "title": "24274 - SRE Engineer / DevOps",
@@ -1305,7 +1418,7 @@
       "posted_at": "2026-12-23",
       "first_seen_at": "2026-12-04",
       "is_new_today": false,
-      "days_open": 24
+      "days_open": 25
     },
     {
       "title": "Senior Site Reliability Engineer",
@@ -1319,7 +1432,7 @@
       "posted_at": "2026-12-24",
       "first_seen_at": "2026-11-11",
       "is_new_today": false,
-      "days_open": 47
+      "days_open": 48
     },
     {
       "title": "Senior DevOps Engineer | AdTech",
@@ -1332,8 +1445,8 @@
       "url": "https://il.linkedin.com/jobs/view/senior-devops-engineer-adtech-at-yarden-abramovich-hr-consulting-4506698197",
       "posted_at": "2026-12-28",
       "first_seen_at": "2026-12-28",
-      "is_new_today": true,
-      "days_open": 0
+      "is_new_today": false,
+      "days_open": 1
     },
     {
       "title": "Head of DevOps",
@@ -1346,8 +1459,8 @@
       "url": "https://il.linkedin.com/jobs/view/head-of-devops-at-pecan-ai-4505562988",
       "posted_at": "2026-12-28",
       "first_seen_at": "2026-12-28",
-      "is_new_today": true,
-      "days_open": 0
+      "is_new_today": false,
+      "days_open": 1
     },
     {
       "title": "DevOps Engineer - Build and Test Infrastructure",
@@ -1360,8 +1473,8 @@
       "url": "https://il.linkedin.com/jobs/view/devops-engineer-build-and-test-infrastructure-at-hillcrest-labs-acquired-by-ceva-4505000243",
       "posted_at": "2026-12-28",
       "first_seen_at": "2026-12-28",
-      "is_new_today": true,
-      "days_open": 0
+      "is_new_today": false,
+      "days_open": 1
     },
     {
       "title": "DevOps Engineer (Data Platform)",
@@ -1375,91 +1488,7 @@
       "posted_at": "2026-12-28",
       "first_seen_at": "2026-11-29",
       "is_new_today": false,
-      "days_open": 29
-    },
-    {
-      "title": "DevOps Engineer",
-      "company": "Claroty for Healthcare",
-      "location": "Israel",
-      "location_bucket": "Israel (other)",
-      "seniority": "Mid",
-      "skills": "",
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/devops-engineer-at-claroty-for-healthcare-4503551189",
-      "posted_at": "2026-12-22",
-      "first_seen_at": "2026-12-23",
-      "is_new_today": false,
-      "days_open": 5
-    },
-    {
-      "title": "DevOps & Deployment",
-      "company": "Sentra",
-      "location": "Tel Aviv District, Israel",
-      "location_bucket": "Tel Aviv",
-      "seniority": "Mid",
-      "skills": "",
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/devops-deployment-at-sentra-4504746114",
-      "posted_at": "2026-12-27",
-      "first_seen_at": "2026-12-27",
-      "is_new_today": false,
-      "days_open": 1
-    },
-    {
-      "title": "DevSecOps Engineer",
-      "company": "ScaleOps",
-      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-      "location_bucket": "Tel Aviv",
-      "seniority": "Mid",
-      "skills": "Security",
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/devsecops-engineer-at-scaleops-4505525060",
-      "posted_at": "2026-12-27",
-      "first_seen_at": "2026-12-28",
-      "is_new_today": true,
-      "days_open": 0
-    },
-    {
-      "title": "Infra Engineer",
-      "company": "groundcover",
-      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-      "location_bucket": "Tel Aviv",
-      "seniority": "Mid",
-      "skills": "",
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/infra-engineer-at-groundcover-4506137943",
-      "posted_at": "2026-12-24",
-      "first_seen_at": "2026-12-24",
-      "is_new_today": false,
-      "days_open": 4
-    },
-    {
-      "title": "Senior DevSecOps Engineer",
-      "company": "Placer.ai",
-      "location": "Ramat Gan, Tel Aviv District, Israel",
-      "location_bucket": "Tel Aviv",
-      "seniority": "Senior",
-      "skills": "Security",
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/senior-devsecops-engineer-at-placer-ai-4499858522",
-      "posted_at": "2026-12-24",
-      "first_seen_at": "2026-12-13",
-      "is_new_today": false,
-      "days_open": 15
-    },
-    {
-      "title": "DevSecOps",
-      "company": "Connecteam",
-      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-      "location_bucket": "Tel Aviv",
-      "seniority": "Mid",
-      "skills": "Security",
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/devsecops-at-connecteam-4489957399",
-      "posted_at": "2026-12-23",
-      "first_seen_at": "2026-12-06",
-      "is_new_today": false,
-      "days_open": 22
+      "days_open": 30
     },
     {
       "title": "Experienced Site Reliability Engineer (Cortex)",
@@ -1473,7 +1502,7 @@
       "posted_at": "2026-12-23",
       "first_seen_at": "2026-11-11",
       "is_new_today": false,
-      "days_open": 47
+      "days_open": 48
     },
     {
       "title": "Production Infrastructure & SRE Team Lead",
@@ -1484,10 +1513,38 @@
       "skills": "",
       "source": "linkedin",
       "url": "https://il.linkedin.com/jobs/view/production-infrastructure-sre-team-lead-at-appcard-inc-4502545261",
-      "posted_at": "2026-12-28",
+      "posted_at": "2026-12-29",
       "first_seen_at": "2026-12-20",
       "is_new_today": false,
-      "days_open": 8
+      "days_open": 9
+    },
+    {
+      "title": "DevOps Engineer",
+      "company": "Claroty for Healthcare",
+      "location": "Israel",
+      "location_bucket": "Israel (other)",
+      "seniority": "Mid",
+      "skills": "",
+      "source": "linkedin",
+      "url": "https://il.linkedin.com/jobs/view/devops-engineer-at-claroty-for-healthcare-4503551189",
+      "posted_at": "2026-12-22",
+      "first_seen_at": "2026-12-23",
+      "is_new_today": false,
+      "days_open": 6
+    },
+    {
+      "title": "Infra Engineer",
+      "company": "groundcover",
+      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+      "location_bucket": "Tel Aviv",
+      "seniority": "Mid",
+      "skills": "",
+      "source": "linkedin",
+      "url": "https://il.linkedin.com/jobs/view/infra-engineer-at-groundcover-4506137943",
+      "posted_at": "2026-12-24",
+      "first_seen_at": "2026-12-24",
+      "is_new_today": false,
+      "days_open": 5
     },
     {
       "title": "Site Reliability Engineer",
@@ -1501,7 +1558,21 @@
       "posted_at": "2026-12-24",
       "first_seen_at": "2026-12-24",
       "is_new_today": false,
-      "days_open": 4
+      "days_open": 5
+    },
+    {
+      "title": "DevOps Engineer (10342)",
+      "company": "Bynet Data Communications",
+      "location": "North District, Israel",
+      "location_bucket": "Israel (other)",
+      "seniority": "Mid",
+      "skills": "",
+      "source": "linkedin",
+      "url": "https://il.linkedin.com/jobs/view/devops-engineer-10342-at-bynet-data-communications-4505091655",
+      "posted_at": "2026-12-29",
+      "first_seen_at": "2026-12-29",
+      "is_new_today": true,
+      "days_open": 0
     },
     {
       "title": "Infra Engineer",
@@ -1514,6 +1585,20 @@
       "url": "https://il.linkedin.com/jobs/view/infra-engineer-at-dialog-4504777981",
       "posted_at": "2026-12-28",
       "first_seen_at": "2026-12-28",
+      "is_new_today": false,
+      "days_open": 1
+    },
+    {
+      "title": "DevOps Engineer",
+      "company": "MIND",
+      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+      "location_bucket": "Tel Aviv",
+      "seniority": "Mid",
+      "skills": "",
+      "source": "linkedin",
+      "url": "https://il.linkedin.com/jobs/view/devops-engineer-at-mind-4505855926",
+      "posted_at": "2026-12-29",
+      "first_seen_at": "2026-12-29",
       "is_new_today": true,
       "days_open": 0
     },
@@ -1529,7 +1614,7 @@
       "posted_at": "2026-12-24",
       "first_seen_at": "2026-12-25",
       "is_new_today": false,
-      "days_open": 3
+      "days_open": 4
     },
     {
       "title": "Database Reliability Engineer Lead",
@@ -1543,35 +1628,7 @@
       "posted_at": "2026-12-23",
       "first_seen_at": "2026-12-04",
       "is_new_today": false,
-      "days_open": 24
-    },
-    {
-      "title": "Infra Engineer",
-      "company": "ScaleOps",
-      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-      "location_bucket": "Tel Aviv",
-      "seniority": "Mid",
-      "skills": "",
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/infra-engineer-at-scaleops-4488879060",
-      "posted_at": "2026-12-22",
-      "first_seen_at": "2026-11-09",
-      "is_new_today": false,
-      "days_open": 49
-    },
-    {
-      "title": "NOC Infrastructure Team Lead",
-      "company": "Radware",
-      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-      "location_bucket": "Tel Aviv",
-      "seniority": "Senior",
-      "skills": "",
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/noc-infrastructure-team-lead-at-radware-4503169773",
-      "posted_at": "2026-12-22",
-      "first_seen_at": "2026-12-24",
-      "is_new_today": false,
-      "days_open": 4
+      "days_open": 25
     },
     {
       "title": "Forward Deployed Platform Engineer",
@@ -1584,36 +1641,8 @@
       "url": "https://il.linkedin.com/jobs/view/forward-deployed-platform-engineer-at-stealth-ai-startup-4505564522",
       "posted_at": "2026-12-28",
       "first_seen_at": "2026-12-28",
-      "is_new_today": true,
-      "days_open": 0
-    },
-    {
-      "title": "Infra Engineer Team Lead - IL",
-      "company": "ScaleOps",
-      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-      "location_bucket": "Tel Aviv",
-      "seniority": "Senior",
-      "skills": "",
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/infra-engineer-team-lead-il-at-scaleops-4488661815",
-      "posted_at": "2026-12-24",
-      "first_seen_at": "2026-11-11",
       "is_new_today": false,
-      "days_open": 47
-    },
-    {
-      "title": "Senior Data Infrastructure Engineer",
-      "company": "Zenity",
-      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-      "location_bucket": "Tel Aviv",
-      "seniority": "Senior",
-      "skills": "",
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/senior-data-infrastructure-engineer-at-zenity-4497774884",
-      "posted_at": "2026-12-23",
-      "first_seen_at": "2026-12-06",
-      "is_new_today": false,
-      "days_open": 22
+      "days_open": 1
     },
     {
       "title": "AI Platform Engineer",
@@ -1627,21 +1656,35 @@
       "posted_at": "2026-12-24",
       "first_seen_at": "2026-11-11",
       "is_new_today": false,
-      "days_open": 47
+      "days_open": 48
     },
     {
-      "title": "LLM Infrastructure Engineer",
-      "company": "SafeBreach",
-      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+      "title": "DevOps & Deployment",
+      "company": "Sentra",
+      "location": "Tel Aviv District, Israel",
       "location_bucket": "Tel Aviv",
       "seniority": "Mid",
       "skills": "",
       "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/llm-infrastructure-engineer-at-safebreach-4505455582",
-      "posted_at": "2026-12-22",
-      "first_seen_at": "2026-12-23",
+      "url": "https://il.linkedin.com/jobs/view/devops-deployment-at-sentra-4504746114",
+      "posted_at": "2026-12-27",
+      "first_seen_at": "2026-12-27",
       "is_new_today": false,
-      "days_open": 5
+      "days_open": 2
+    },
+    {
+      "title": "Senior Software Engineer – Cloud Platform",
+      "company": "Prisma Photonics",
+      "location": "Ramat Gan, Tel Aviv District, Israel",
+      "location_bucket": "Tel Aviv",
+      "seniority": "Senior",
+      "skills": "",
+      "source": "linkedin",
+      "url": "https://il.linkedin.com/jobs/view/senior-software-engineer-%E2%80%93-cloud-platform-at-prisma-photonics-4505802879",
+      "posted_at": "2026-12-28",
+      "first_seen_at": "2026-12-29",
+      "is_new_today": true,
+      "days_open": 0
     },
     {
       "title": "Senior Backend Infrastructure Engineer – AI & Java",
@@ -1655,7 +1698,21 @@
       "posted_at": "2026-12-27",
       "first_seen_at": "2026-11-30",
       "is_new_today": false,
-      "days_open": 28
+      "days_open": 29
+    },
+    {
+      "title": "DevOps Infrastructure Engineer",
+      "company": "Elbit Systems Israel",
+      "location": "Haifa District, Israel",
+      "location_bucket": "Haifa",
+      "seniority": "Mid",
+      "skills": "",
+      "source": "linkedin",
+      "url": "https://il.linkedin.com/jobs/view/devops-infrastructure-engineer-at-elbit-systems-israel-4496476498",
+      "posted_at": "2026-12-29",
+      "first_seen_at": "2026-12-07",
+      "is_new_today": false,
+      "days_open": 22
     },
     {
       "title": "Cloud Infrastructure Engineer (37567)",
@@ -1668,22 +1725,8 @@
       "url": "https://il.linkedin.com/jobs/view/cloud-infrastructure-engineer-37567-at-%D7%9E%D7%A8%D7%98%D7%A0%D7%A1-mertens-%E2%80%93-%D7%9E%D7%A7%D7%91%D7%95%D7%A6%D7%AA-%D7%9E%D7%9C%D7%9D-%D7%AA%D7%99%D7%9D-4506822018",
       "posted_at": "2026-12-28",
       "first_seen_at": "2026-12-28",
-      "is_new_today": true,
-      "days_open": 0
-    },
-    {
-      "title": "Azure Infrastructure Engineer – AI & Automation (5524)",
-      "company": "INGIMA",
-      "location": "Center District, Israel",
-      "location_bucket": "Israel (other)",
-      "seniority": "Mid",
-      "skills": "Azure",
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/azure-infrastructure-engineer-%E2%80%93-ai-automation-5524-at-ingima-4506692390",
-      "posted_at": "2026-12-28",
-      "first_seen_at": "2026-12-28",
-      "is_new_today": true,
-      "days_open": 0
+      "is_new_today": false,
+      "days_open": 1
     },
     {
       "title": "Senior Systems & Cloud Infrastructure Engineer",
@@ -1697,35 +1740,49 @@
       "posted_at": "2026-12-28",
       "first_seen_at": "2026-12-02",
       "is_new_today": false,
-      "days_open": 26
+      "days_open": 27
     },
     {
-      "title": "Senior HPC Site Reliability Engineer",
-      "company": "NVIDIA",
-      "location": "Tel Aviv District, Israel",
+      "title": "LLM Infrastructure Engineer",
+      "company": "SafeBreach",
+      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+      "location_bucket": "Tel Aviv",
+      "seniority": "Mid",
+      "skills": "",
+      "source": "linkedin",
+      "url": "https://il.linkedin.com/jobs/view/llm-infrastructure-engineer-at-safebreach-4505455582",
+      "posted_at": "2026-12-22",
+      "first_seen_at": "2026-12-23",
+      "is_new_today": false,
+      "days_open": 6
+    },
+    {
+      "title": "Infra Engineer Team Lead - IL",
+      "company": "ScaleOps",
+      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
       "location_bucket": "Tel Aviv",
       "seniority": "Senior",
       "skills": "",
       "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/senior-hpc-site-reliability-engineer-at-nvidia-4395468649",
-      "posted_at": "2026-12-21",
-      "first_seen_at": "2026-11-30",
+      "url": "https://il.linkedin.com/jobs/view/infra-engineer-team-lead-il-at-scaleops-4488661815",
+      "posted_at": "2026-12-24",
+      "first_seen_at": "2026-11-11",
       "is_new_today": false,
-      "days_open": 28
+      "days_open": 48
     },
     {
-      "title": "Staff DevOps Engineer (Secrets Manager)",
-      "company": "Palo Alto Networks",
-      "location": "Petah Tikva, Center District, Israel",
-      "location_bucket": "Petah Tikva",
+      "title": "Senior Data Infrastructure Engineer",
+      "company": "Zenity",
+      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+      "location_bucket": "Tel Aviv",
       "seniority": "Senior",
       "skills": "",
       "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/staff-devops-engineer-secrets-manager-at-palo-alto-networks-4495485181",
-      "posted_at": "2026-12-24",
-      "first_seen_at": "2026-12-08",
+      "url": "https://il.linkedin.com/jobs/view/senior-data-infrastructure-engineer-at-zenity-4497774884",
+      "posted_at": "2026-12-23",
+      "first_seen_at": "2026-12-06",
       "is_new_today": false,
-      "days_open": 20
+      "days_open": 23
     },
     {
       "title": "Linux System Engineer",
@@ -1739,7 +1796,7 @@
       "posted_at": "2026-12-23",
       "first_seen_at": "2026-12-23",
       "is_new_today": false,
-      "days_open": 5
+      "days_open": 6
     },
     {
       "title": "System Infrastructure Engineer",
@@ -1750,22 +1807,22 @@
       "skills": "",
       "source": "linkedin",
       "url": "https://il.linkedin.com/jobs/view/system-infrastructure-engineer-at-comblack-4503469761",
-      "posted_at": "2026-12-28",
+      "posted_at": "2026-12-29",
       "first_seen_at": "2026-12-17",
       "is_new_today": false,
-      "days_open": 11
+      "days_open": 12
     },
     {
-      "title": "Linux System Administrator",
-      "company": "Yael Korentec Technologies",
-      "location": "Beer Yaakov, Center District, Israel",
-      "location_bucket": "Israel (other)",
+      "title": "Microsoft System Engineer",
+      "company": "COMDA",
+      "location": "Tel Aviv District, Israel",
+      "location_bucket": "Tel Aviv",
       "seniority": "Mid",
-      "skills": "Linux",
+      "skills": "",
       "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/linux-system-administrator-at-yael-korentec-technologies-4506816307",
-      "posted_at": "2026-12-28",
-      "first_seen_at": "2026-12-28",
+      "url": "https://il.linkedin.com/jobs/view/microsoft-system-engineer-at-comda-4505075577",
+      "posted_at": "2026-12-29",
+      "first_seen_at": "2026-12-29",
       "is_new_today": true,
       "days_open": 0
     },
@@ -1780,6 +1837,20 @@
       "url": "https://il.linkedin.com/jobs/view/senior-linux-system-administrator-at-jobsseek-4506641811",
       "posted_at": "2026-12-27",
       "first_seen_at": "2026-12-28",
+      "is_new_today": false,
+      "days_open": 1
+    },
+    {
+      "title": "System Administrator AI Infrastructure",
+      "company": "Ogen MedTech HR",
+      "location": "Beit Shemesh, Jerusalem District, Israel",
+      "location_bucket": "Jerusalem",
+      "seniority": "Mid",
+      "skills": "",
+      "source": "linkedin",
+      "url": "https://il.linkedin.com/jobs/view/system-administrator-ai-infrastructure-at-ogen-medtech-hr-4504216468",
+      "posted_at": "2026-12-27",
+      "first_seen_at": "2026-12-29",
       "is_new_today": true,
       "days_open": 0
     },
@@ -1794,8 +1865,8 @@
       "url": "https://il.linkedin.com/jobs/view/it-system-engineer-at-elbit-systems-israel-4504757076",
       "posted_at": "2026-12-27",
       "first_seen_at": "2026-12-28",
-      "is_new_today": true,
-      "days_open": 0
+      "is_new_today": false,
+      "days_open": 1
     },
     {
       "title": "Linux System Administrator",
@@ -1809,21 +1880,7 @@
       "posted_at": "2026-12-23",
       "first_seen_at": "2026-12-27",
       "is_new_today": false,
-      "days_open": 1
-    },
-    {
-      "title": "System Administrator - IT Infrastructure & Linux",
-      "company": "Dialog",
-      "location": "Tel Aviv District, Israel",
-      "location_bucket": "Tel Aviv",
-      "seniority": "Mid",
-      "skills": "Linux",
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/system-administrator-it-infrastructure-linux-at-dialog-4504788418",
-      "posted_at": "2026-12-28",
-      "first_seen_at": "2026-12-28",
-      "is_new_today": true,
-      "days_open": 0
+      "days_open": 2
     },
     {
       "title": "Senior DevSecOps Engineer",
@@ -1837,199 +1894,139 @@
       "posted_at": "2026-12-23",
       "first_seen_at": "2026-12-23",
       "is_new_today": false,
-      "days_open": 5
+      "days_open": 6
     }
   ],
   "new_in_last_24h": [
     {
-      "title": "DevOps Engineer",
-      "company": "SysAid",
-      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+      "title": "Senior Automation Engineer",
+      "company": "Jfrog",
+      "location": "Tel Aviv/ Netanya, Israel",
       "seniority": "",
       "skills": "",
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/devops-engineer-at-sysaid-4505579736",
-      "first_seen_at": "2026-12-28"
+      "source": "greenhouse",
+      "url": "https://join.jfrog.com/job/?job=8345825&gh_jid=8345825",
+      "first_seen_at": "2026-12-29"
     },
     {
-      "title": "DevOps Engineer- AI First",
-      "company": "Tomorrow.io",
-      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+      "title": "DevOps Team Lead",
+      "company": "Torq",
+      "location": "Tel Aviv",
       "seniority": "",
       "skills": "",
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/devops-engineer-ai-first-at-tomorrow-io-4506654232",
-      "first_seen_at": "2026-12-28"
+      "source": "greenhouse",
+      "url": "https://job-boards.greenhouse.io/torq/jobs/6307811004",
+      "first_seen_at": "2026-12-29"
     },
     {
-      "title": "Senior DevOps Engineer",
-      "company": "Personetics",
-      "location": "Givatayim, Tel Aviv District, Israel",
+      "title": "IT System Engineer",
+      "company": "Torq",
+      "location": "Tel Aviv, Israel",
       "seniority": "",
       "skills": "",
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/senior-devops-engineer-at-personetics-4428829912",
-      "first_seen_at": "2026-12-28"
+      "source": "greenhouse",
+      "url": "https://job-boards.greenhouse.io/torq/jobs/6268312004",
+      "first_seen_at": "2026-12-29"
     },
     {
       "title": "Senior DevOps Engineer",
       "company": "Classiq",
-      "location": "Tel Aviv District, Israel",
-      "seniority": "",
-      "skills": "",
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/senior%C2%A0devops-engineer-at-classiq-4506818525",
-      "first_seen_at": "2026-12-28"
-    },
-    {
-      "title": "DevOps Engineer - Build and Test Infrastructure",
-      "company": "Ceva, Inc.",
-      "location": "Raanana, Center District, Israel",
-      "seniority": "",
-      "skills": "",
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/devops-engineer-build-and-test-infrastructure-at-ceva-inc-4506699665",
-      "first_seen_at": "2026-12-28"
-    },
-    {
-      "title": "DevOps Lead (Tel Aviv)",
-      "company": "Bagira",
       "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
       "seniority": "",
       "skills": "",
       "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/devops-lead-tel-aviv-at-bagira-4506680991",
-      "first_seen_at": "2026-12-28"
+      "url": "https://il.linkedin.com/jobs/view/senior-devops-engineer-at-classiq-4506842711",
+      "first_seen_at": "2026-12-29"
     },
     {
-      "title": "DevOps Lead (Modiin)",
-      "company": "Bagira",
-      "location": "Modiin-Maccabim-Reut, Center District, Israel",
+      "title": "Senior DevOps Engineer",
+      "company": "Sela",
+      "location": "Netanya, Center District, Israel",
       "seniority": "",
       "skills": "",
       "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/devops-lead-modiin-at-bagira-4506683859",
-      "first_seen_at": "2026-12-28"
+      "url": "https://il.linkedin.com/jobs/view/senior-devops-engineer-at-sela-4505090642",
+      "first_seen_at": "2026-12-29"
     },
     {
-      "title": "Senior DevOps Engineer | AdTech",
-      "company": "Yarden Abramovich HR Consulting",
-      "location": "Caesarea, Haifa District, Israel",
+      "title": "Principal DevOps Engineer Data-Orchestration Engine Team",
+      "company": "Dell Technologies",
+      "location": "Herzliya, Tel Aviv District, Israel",
       "seniority": "",
       "skills": "",
       "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/senior-devops-engineer-adtech-at-yarden-abramovich-hr-consulting-4506698197",
-      "first_seen_at": "2026-12-28"
+      "url": "https://il.linkedin.com/jobs/view/principal-devops-engineer-data-orchestration-engine-team-at-dell-technologies-4505867401",
+      "first_seen_at": "2026-12-29"
     },
     {
-      "title": "Head of DevOps",
-      "company": "Pecan AI",
+      "title": "Staff DevOps Engineer, Apono",
+      "company": "1Password",
+      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+      "seniority": "",
+      "skills": "",
+      "source": "linkedin",
+      "url": "https://il.linkedin.com/jobs/view/staff-devops-engineer-apono-at-1password-4506845001",
+      "first_seen_at": "2026-12-29"
+    },
+    {
+      "title": "DevOps Engineer",
+      "company": "Bits of Gold",
+      "location": "Tel Aviv District, Israel",
+      "seniority": "",
+      "skills": "",
+      "source": "linkedin",
+      "url": "https://il.linkedin.com/jobs/view/devops-engineer-at-bits-of-gold-4507032751",
+      "first_seen_at": "2026-12-29"
+    },
+    {
+      "title": "DevOps Engineer (10342)",
+      "company": "Bynet Data Communications",
+      "location": "North District, Israel",
+      "seniority": "",
+      "skills": "",
+      "source": "linkedin",
+      "url": "https://il.linkedin.com/jobs/view/devops-engineer-10342-at-bynet-data-communications-4505091655",
+      "first_seen_at": "2026-12-29"
+    },
+    {
+      "title": "DevOps Engineer",
+      "company": "MIND",
+      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+      "seniority": "",
+      "skills": "",
+      "source": "linkedin",
+      "url": "https://il.linkedin.com/jobs/view/devops-engineer-at-mind-4505855926",
+      "first_seen_at": "2026-12-29"
+    },
+    {
+      "title": "Senior Software Engineer – Cloud Platform",
+      "company": "Prisma Photonics",
       "location": "Ramat Gan, Tel Aviv District, Israel",
       "seniority": "",
       "skills": "",
       "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/head-of-devops-at-pecan-ai-4505562988",
-      "first_seen_at": "2026-12-28"
+      "url": "https://il.linkedin.com/jobs/view/senior-software-engineer-%E2%80%93-cloud-platform-at-prisma-photonics-4505802879",
+      "first_seen_at": "2026-12-29"
     },
     {
-      "title": "DevOps Engineer - Build and Test Infrastructure",
-      "company": "Hillcrest Labs, acquired by CEVA",
-      "location": "Raanana, Center District, Israel",
-      "seniority": "",
-      "skills": "",
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/devops-engineer-build-and-test-infrastructure-at-hillcrest-labs-acquired-by-ceva-4505000243",
-      "first_seen_at": "2026-12-28"
-    },
-    {
-      "title": "DevSecOps Engineer",
-      "company": "ScaleOps",
-      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-      "seniority": "",
-      "skills": "",
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/devsecops-engineer-at-scaleops-4505525060",
-      "first_seen_at": "2026-12-28"
-    },
-    {
-      "title": "Infra Engineer",
-      "company": "Dialog",
-      "location": "Center District, Israel",
-      "seniority": "",
-      "skills": "",
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/infra-engineer-at-dialog-4504777981",
-      "first_seen_at": "2026-12-28"
-    },
-    {
-      "title": "Forward Deployed Platform Engineer",
-      "company": "Stealth AI Startup",
+      "title": "Microsoft System Engineer",
+      "company": "COMDA",
       "location": "Tel Aviv District, Israel",
       "seniority": "",
       "skills": "",
       "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/forward-deployed-platform-engineer-at-stealth-ai-startup-4505564522",
-      "first_seen_at": "2026-12-28"
+      "url": "https://il.linkedin.com/jobs/view/microsoft-system-engineer-at-comda-4505075577",
+      "first_seen_at": "2026-12-29"
     },
     {
-      "title": "Cloud Infrastructure Engineer (37567)",
-      "company": "מרטנס | Mertens – מקבוצת מלם תים",
-      "location": "Center District, Israel",
+      "title": "System Administrator AI Infrastructure",
+      "company": "Ogen MedTech HR",
+      "location": "Beit Shemesh, Jerusalem District, Israel",
       "seniority": "",
       "skills": "",
       "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/cloud-infrastructure-engineer-37567-at-%D7%9E%D7%A8%D7%98%D7%A0%D7%A1-mertens-%E2%80%93-%D7%9E%D7%A7%D7%91%D7%95%D7%A6%D7%AA-%D7%9E%D7%9C%D7%9D-%D7%AA%D7%99%D7%9D-4506822018",
-      "first_seen_at": "2026-12-28"
-    },
-    {
-      "title": "Azure Infrastructure Engineer – AI & Automation (5524)",
-      "company": "INGIMA",
-      "location": "Center District, Israel",
-      "seniority": "",
-      "skills": "",
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/azure-infrastructure-engineer-%E2%80%93-ai-automation-5524-at-ingima-4506692390",
-      "first_seen_at": "2026-12-28"
-    },
-    {
-      "title": "Linux System Administrator",
-      "company": "Yael Korentec Technologies",
-      "location": "Beer Yaakov, Center District, Israel",
-      "seniority": "",
-      "skills": "",
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/linux-system-administrator-at-yael-korentec-technologies-4506816307",
-      "first_seen_at": "2026-12-28"
-    },
-    {
-      "title": "Senior Linux System Administrator",
-      "company": "JobsSeek",
-      "location": "Midreshet Ben-Gurion, South District, Israel",
-      "seniority": "",
-      "skills": "",
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/senior-linux-system-administrator-at-jobsseek-4506641811",
-      "first_seen_at": "2026-12-28"
-    },
-    {
-      "title": "IT System Engineer",
-      "company": "Elbit Systems Israel",
-      "location": "Haifa District, Israel",
-      "seniority": "",
-      "skills": "",
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/it-system-engineer-at-elbit-systems-israel-4504757076",
-      "first_seen_at": "2026-12-28"
-    },
-    {
-      "title": "System Administrator - IT Infrastructure & Linux",
-      "company": "Dialog",
-      "location": "Tel Aviv District, Israel",
-      "seniority": "",
-      "skills": "",
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/system-administrator-it-infrastructure-linux-at-dialog-4504788418",
-      "first_seen_at": "2026-12-28"
+      "url": "https://il.linkedin.com/jobs/view/system-administrator-ai-infrastructure-at-ogen-medtech-hr-4504216468",
+      "first_seen_at": "2026-12-29"
     }
   ],
   "new_in_last_7d": [
@@ -2044,6 +2041,36 @@
       "first_seen_at": "2026-12-25"
     },
     {
+      "title": "Senior Automation Engineer",
+      "company": "Jfrog",
+      "location": "Tel Aviv/ Netanya, Israel",
+      "seniority": "",
+      "skills": "",
+      "source": "greenhouse",
+      "url": "https://join.jfrog.com/job/?job=8345825&gh_jid=8345825",
+      "first_seen_at": "2026-12-29"
+    },
+    {
+      "title": "DevOps Team Lead",
+      "company": "Torq",
+      "location": "Tel Aviv",
+      "seniority": "",
+      "skills": "",
+      "source": "greenhouse",
+      "url": "https://job-boards.greenhouse.io/torq/jobs/6307811004",
+      "first_seen_at": "2026-12-29"
+    },
+    {
+      "title": "IT System Engineer",
+      "company": "Torq",
+      "location": "Tel Aviv, Israel",
+      "seniority": "",
+      "skills": "",
+      "source": "greenhouse",
+      "url": "https://job-boards.greenhouse.io/torq/jobs/6268312004",
+      "first_seen_at": "2026-12-29"
+    },
+    {
       "title": "MLOps Engineer",
       "company": "Riskified",
       "location": "Tel Aviv",
@@ -2052,16 +2079,6 @@
       "source": "greenhouse",
       "url": "https://www.riskified.com/careers/job-description/?gh_jid=9000348002",
       "first_seen_at": "2026-12-27"
-    },
-    {
-      "title": "Senior DevOps Engineer",
-      "company": "Wix",
-      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-      "seniority": "",
-      "skills": "",
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/senior-devops-engineer-at-wix-4505406001",
-      "first_seen_at": "2026-12-22"
     },
     {
       "title": "DevOps Engineer",
@@ -2084,16 +2101,6 @@
       "first_seen_at": "2026-12-28"
     },
     {
-      "title": "DevOps Engineer - xPlatforms",
-      "company": "Wix",
-      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-      "seniority": "",
-      "skills": "",
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/devops-engineer-xplatforms-at-wix-4505172185",
-      "first_seen_at": "2026-12-22"
-    },
-    {
       "title": "DevOps Engineer",
       "company": "Linnovate",
       "location": "Bnei Brak, Tel Aviv District, Israel",
@@ -2114,6 +2121,16 @@
       "first_seen_at": "2026-12-24"
     },
     {
+      "title": "Senior DevOps Engineer",
+      "company": "Classiq",
+      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+      "seniority": "",
+      "skills": "",
+      "source": "linkedin",
+      "url": "https://il.linkedin.com/jobs/view/senior-devops-engineer-at-classiq-4506842711",
+      "first_seen_at": "2026-12-29"
+    },
+    {
       "title": "DevOps Engineer- AI First",
       "company": "Tomorrow.io",
       "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
@@ -2124,14 +2141,14 @@
       "first_seen_at": "2026-12-28"
     },
     {
-      "title": "DevOps Engineer",
-      "company": "CodeValue",
-      "location": "Herzliya, Tel Aviv District, Israel",
+      "title": "Senior DevOps Engineer",
+      "company": "Sela",
+      "location": "Netanya, Center District, Israel",
       "seniority": "",
       "skills": "",
       "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/devops-engineer-at-codevalue-4505186688",
-      "first_seen_at": "2026-12-22"
+      "url": "https://il.linkedin.com/jobs/view/senior-devops-engineer-at-sela-4505090642",
+      "first_seen_at": "2026-12-29"
     },
     {
       "title": "DevOps Expert",
@@ -2154,6 +2171,16 @@
       "first_seen_at": "2026-12-28"
     },
     {
+      "title": "Principal DevOps Engineer Data-Orchestration Engine Team",
+      "company": "Dell Technologies",
+      "location": "Herzliya, Tel Aviv District, Israel",
+      "seniority": "",
+      "skills": "",
+      "source": "linkedin",
+      "url": "https://il.linkedin.com/jobs/view/principal-devops-engineer-data-orchestration-engine-team-at-dell-technologies-4505867401",
+      "first_seen_at": "2026-12-29"
+    },
+    {
       "title": "Senior DevOps Engineer",
       "company": "Akeyless Security",
       "location": "Ramat Gan, Tel Aviv District, Israel",
@@ -2164,14 +2191,24 @@
       "first_seen_at": "2026-12-24"
     },
     {
-      "title": "Senior DevOps Engineer",
-      "company": "Classiq",
+      "title": "Staff DevOps Engineer, Apono",
+      "company": "1Password",
+      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+      "seniority": "",
+      "skills": "",
+      "source": "linkedin",
+      "url": "https://il.linkedin.com/jobs/view/staff-devops-engineer-apono-at-1password-4506845001",
+      "first_seen_at": "2026-12-29"
+    },
+    {
+      "title": "DevOps Engineer",
+      "company": "Bits of Gold",
       "location": "Tel Aviv District, Israel",
       "seniority": "",
       "skills": "",
       "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/senior%C2%A0devops-engineer-at-classiq-4506818525",
-      "first_seen_at": "2026-12-28"
+      "url": "https://il.linkedin.com/jobs/view/devops-engineer-at-bits-of-gold-4507032751",
+      "first_seen_at": "2026-12-29"
     },
     {
       "title": "DevOps Engineer",
@@ -2274,26 +2311,6 @@
       "first_seen_at": "2026-12-23"
     },
     {
-      "title": "DevOps & Deployment",
-      "company": "Sentra",
-      "location": "Tel Aviv District, Israel",
-      "seniority": "",
-      "skills": "",
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/devops-deployment-at-sentra-4504746114",
-      "first_seen_at": "2026-12-27"
-    },
-    {
-      "title": "DevSecOps Engineer",
-      "company": "ScaleOps",
-      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-      "seniority": "",
-      "skills": "",
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/devsecops-engineer-at-scaleops-4505525060",
-      "first_seen_at": "2026-12-28"
-    },
-    {
       "title": "Infra Engineer",
       "company": "groundcover",
       "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
@@ -2314,6 +2331,16 @@
       "first_seen_at": "2026-12-24"
     },
     {
+      "title": "DevOps Engineer (10342)",
+      "company": "Bynet Data Communications",
+      "location": "North District, Israel",
+      "seniority": "",
+      "skills": "",
+      "source": "linkedin",
+      "url": "https://il.linkedin.com/jobs/view/devops-engineer-10342-at-bynet-data-communications-4505091655",
+      "first_seen_at": "2026-12-29"
+    },
+    {
       "title": "Infra Engineer",
       "company": "Dialog",
       "location": "Center District, Israel",
@@ -2322,6 +2349,16 @@
       "source": "linkedin",
       "url": "https://il.linkedin.com/jobs/view/infra-engineer-at-dialog-4504777981",
       "first_seen_at": "2026-12-28"
+    },
+    {
+      "title": "DevOps Engineer",
+      "company": "MIND",
+      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+      "seniority": "",
+      "skills": "",
+      "source": "linkedin",
+      "url": "https://il.linkedin.com/jobs/view/devops-engineer-at-mind-4505855926",
+      "first_seen_at": "2026-12-29"
     },
     {
       "title": "Senior Infrastructure Engineer",
@@ -2334,16 +2371,6 @@
       "first_seen_at": "2026-12-25"
     },
     {
-      "title": "NOC Infrastructure Team Lead",
-      "company": "Radware",
-      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-      "seniority": "",
-      "skills": "",
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/noc-infrastructure-team-lead-at-radware-4503169773",
-      "first_seen_at": "2026-12-24"
-    },
-    {
       "title": "Forward Deployed Platform Engineer",
       "company": "Stealth AI Startup",
       "location": "Tel Aviv District, Israel",
@@ -2351,6 +2378,36 @@
       "skills": "",
       "source": "linkedin",
       "url": "https://il.linkedin.com/jobs/view/forward-deployed-platform-engineer-at-stealth-ai-startup-4505564522",
+      "first_seen_at": "2026-12-28"
+    },
+    {
+      "title": "DevOps & Deployment",
+      "company": "Sentra",
+      "location": "Tel Aviv District, Israel",
+      "seniority": "",
+      "skills": "",
+      "source": "linkedin",
+      "url": "https://il.linkedin.com/jobs/view/devops-deployment-at-sentra-4504746114",
+      "first_seen_at": "2026-12-27"
+    },
+    {
+      "title": "Senior Software Engineer – Cloud Platform",
+      "company": "Prisma Photonics",
+      "location": "Ramat Gan, Tel Aviv District, Israel",
+      "seniority": "",
+      "skills": "",
+      "source": "linkedin",
+      "url": "https://il.linkedin.com/jobs/view/senior-software-engineer-%E2%80%93-cloud-platform-at-prisma-photonics-4505802879",
+      "first_seen_at": "2026-12-29"
+    },
+    {
+      "title": "Cloud Infrastructure Engineer (37567)",
+      "company": "מרטנס | Mertens – מקבוצת מלם תים",
+      "location": "Center District, Israel",
+      "seniority": "",
+      "skills": "",
+      "source": "linkedin",
+      "url": "https://il.linkedin.com/jobs/view/cloud-infrastructure-engineer-37567-at-%D7%9E%D7%A8%D7%98%D7%A0%D7%A1-mertens-%E2%80%93-%D7%9E%D7%A7%D7%91%D7%95%D7%A6%D7%AA-%D7%9E%D7%9C%D7%9D-%D7%AA%D7%99%D7%9D-4506822018",
       "first_seen_at": "2026-12-28"
     },
     {
@@ -2364,26 +2421,6 @@
       "first_seen_at": "2026-12-23"
     },
     {
-      "title": "Cloud Infrastructure Engineer (37567)",
-      "company": "מרטנס | Mertens – מקבוצת מלם תים",
-      "location": "Center District, Israel",
-      "seniority": "",
-      "skills": "",
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/cloud-infrastructure-engineer-37567-at-%D7%9E%D7%A8%D7%98%D7%A0%D7%A1-mertens-%E2%80%93-%D7%9E%D7%A7%D7%91%D7%95%D7%A6%D7%AA-%D7%9E%D7%9C%D7%9D-%D7%AA%D7%99%D7%9D-4506822018",
-      "first_seen_at": "2026-12-28"
-    },
-    {
-      "title": "Azure Infrastructure Engineer – AI & Automation (5524)",
-      "company": "INGIMA",
-      "location": "Center District, Israel",
-      "seniority": "",
-      "skills": "",
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/azure-infrastructure-engineer-%E2%80%93-ai-automation-5524-at-ingima-4506692390",
-      "first_seen_at": "2026-12-28"
-    },
-    {
       "title": "Linux System Engineer",
       "company": "Sela",
       "location": "Center District, Israel",
@@ -2394,14 +2431,14 @@
       "first_seen_at": "2026-12-23"
     },
     {
-      "title": "Linux System Administrator",
-      "company": "Yael Korentec Technologies",
-      "location": "Beer Yaakov, Center District, Israel",
+      "title": "Microsoft System Engineer",
+      "company": "COMDA",
+      "location": "Tel Aviv District, Israel",
       "seniority": "",
       "skills": "",
       "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/linux-system-administrator-at-yael-korentec-technologies-4506816307",
-      "first_seen_at": "2026-12-28"
+      "url": "https://il.linkedin.com/jobs/view/microsoft-system-engineer-at-comda-4505075577",
+      "first_seen_at": "2026-12-29"
     },
     {
       "title": "Senior Linux System Administrator",
@@ -2412,6 +2449,16 @@
       "source": "linkedin",
       "url": "https://il.linkedin.com/jobs/view/senior-linux-system-administrator-at-jobsseek-4506641811",
       "first_seen_at": "2026-12-28"
+    },
+    {
+      "title": "System Administrator AI Infrastructure",
+      "company": "Ogen MedTech HR",
+      "location": "Beit Shemesh, Jerusalem District, Israel",
+      "seniority": "",
+      "skills": "",
+      "source": "linkedin",
+      "url": "https://il.linkedin.com/jobs/view/system-administrator-ai-infrastructure-at-ogen-medtech-hr-4504216468",
+      "first_seen_at": "2026-12-29"
     },
     {
       "title": "IT System Engineer",
@@ -2432,16 +2479,6 @@
       "source": "linkedin",
       "url": "https://il.linkedin.com/jobs/view/linux-system-administrator-at-allpha-innovation-4504672139",
       "first_seen_at": "2026-12-27"
-    },
-    {
-      "title": "System Administrator - IT Infrastructure & Linux",
-      "company": "Dialog",
-      "location": "Tel Aviv District, Israel",
-      "seniority": "",
-      "skills": "",
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/system-administrator-it-infrastructure-linux-at-dialog-4504788418",
-      "first_seen_at": "2026-12-28"
     },
     {
       "title": "Senior DevSecOps Engineer",
