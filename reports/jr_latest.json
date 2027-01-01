@@ -1,79 +1,78 @@
 {
-  "generated_at": "2026-12-31T14:19:45",
+  "generated_at": "2027-01-01T14:52:50",
   "week": "2026-W53",
   "stats_for_sheets": {
-    "total_jobs": 98,
+    "total_jobs": 59,
     "by_source": {
       "greenhouse": 6,
-      "linkedin": 92
+      "linkedin": 53
     },
     "bucket_distribution": {
-      "Trainee / Bootcamp Grad": 35,
-      "SysAdmin / NOC": 33,
-      "Help Desk / IT Support": 28,
-      "Junior SRE / Cloud / Platform": 1,
-      "Junior DevOps": 1
+      "Help Desk / IT Support": 40,
+      "SysAdmin / NOC": 15,
+      "Trainee / Bootcamp Grad": 2,
+      "Junior SRE / Cloud / Platform": 2
     },
     "top_stack": [
       [
         "Troubleshooting",
-        30
+        24
       ],
       [
         "Networking",
-        23
+        19
       ],
       [
         "Cloud (any)",
-        21
-      ],
-      [
-        "Python",
-        21
-      ],
-      [
-        "Automation",
-        17
-      ],
-      [
-        "Active Directory",
         15
       ],
       [
-        "Linux",
+        "Active Directory",
         14
       ],
       [
         "Bash/Shell",
-        14
-      ],
-      [
-        "Monitoring",
-        11
-      ],
-      [
-        "AWS",
-        10
+        12
       ],
       [
         "Azure",
         10
       ],
       [
-        "Virtualization",
+        "Automation",
         10
       ],
       [
-        "Terraform/IaC",
+        "AWS",
+        9
+      ],
+      [
+        "Linux",
+        8
+      ],
+      [
+        "Python",
+        8
+      ],
+      [
+        "Monitoring",
         6
       ],
       [
-        "Windows Server",
+        "GCP",
+        6
+      ],
+      [
+        "Virtualization",
+        6
+      ],
+      [
+        "Terraform/IaC",
         5
       ],
       [
-        "Git",
-        4
+        "Windows Server",
+        3
       ]
     ],
     "top_companies": [
@@ -82,51 +81,15 @@
         2
       ],
       [
-        "Priority Software",
+        "Extreme",
         2
       ],
       [
-        "Texas Instruments Europe",
+        "abra",
         2
       ],
       [
-        "Amazon",
-        2
-      ],
-      [
-        "Hewlett Packard Enterprise",
-        2
-      ],
-      [
-        "Arm",
-        2
-      ],
-      [
-        "Sungrow Europe",
-        2
-      ],
-      [
-        "Intuit",
-        2
-      ],
-      [
-        "Marvell Technology",
-        2
-      ],
-      [
-        "Intel",
-        2
-      ],
-      [
-        "Amazon Science",
-        2
-      ],
-      [
-        "Microsoft",
-        2
-      ],
-      [
-        "Elbit Systems Israel",
+        "Commit",
         2
       ],
       [
@@ -136,31 +99,66 @@
       [
         "Gongio",
         1
+      ],
+      [
+        "Torq",
+        1
+      ],
+      [
+        "Optimove",
+        1
+      ],
+      [
+        "Final",
+        1
+      ],
+      [
+        "ScaleOps",
+        1
+      ],
+      [
+        "SAP",
+        1
+      ],
+      [
+        "Upwind Security",
+        1
+      ],
+      [
+        "iGATES - INFORMATION GATES Ltd",
+        1
+      ],
+      [
+        "Gini-Apps",
+        1
+      ],
+      [
+        "Partner",
+        1
       ]
     ],
     "location_distribution": {
-      "Tel Aviv": 44,
-      "Israel (other)": 27,
-      "Petah Tikva": 10,
-      "Raanana": 6,
-      "Jerusalem": 5,
-      "Haifa": 4,
-      "Netanya": 2
+      "Tel Aviv": 28,
+      "Israel (other)": 22,
+      "Jerusalem": 3,
+      "Raanana": 2,
+      "Petah Tikva": 2,
+      "Haifa": 2
     },
-    "needs_review_count": 44,
-    "new_count_24h": 53,
-    "new_count_7d": 61,
-    "total_tracked_jobs": 347
+    "needs_review_count": 25,
+    "new_count_24h": 4,
+    "new_count_7d": 17,
+    "total_tracked_jobs": 351
   },
   "diagnostics": {
     "greenhouse": {
       "jobs": 6,
-      "elapsed_s": 10.9,
+      "elapsed_s": 12.8,
       "ok": true
     },
     "linkedin": {
-      "jobs": 97,
-      "elapsed_s": 539.0,
+      "jobs": 54,
+      "elapsed_s": 371.4,
       "ok": true
     },
     "remoteok": {
@@ -171,7 +169,7 @@
   },
   "report_md_path": "/home/runner/work/devops-market-data/devops-market-data/reports/jr_report_2026-W53.md",
   "linkedin_md_path": "/home/runner/work/devops-market-data/devops-market-data/reports/jr_linkedin_2026-W53.md",
-  "snapshot_path": "/home/runner/work/devops-market-data/devops-market-data/data/snapshots/jr_jobs_20261231_141945.json",
+  "snapshot_path": "/home/runner/work/devops-market-data/devops-market-data/data/snapshots/jr_jobs_20270101_145250.json",
   "jobs_for_sheet": [
     {
       "title": "Developer Support Engineer - Netanya",
@@ -185,35 +183,7 @@
       "url": "https://join.jfrog.com/job/?job=8264438&gh_jid=8264438",
       "first_seen_at": "2026-10-13",
       "is_new_today": false,
-      "days_open": 79
-    },
-    {
-      "title": "Advanced Systems Engineer",
-      "company": "Light & Wonder",
-      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-      "bucket": "SysAdmin / NOC",
-      "stack": "Linux, Python, Bash/Shell, AWS, Azure, Cloud (any), Terraform/IaC, Networking, Databases, Virtualization, Active Directory, Windows Server, Automation, Troubleshooting",
-      "score": 100,
-      "needs_review": false,
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/advanced-systems-engineer-at-light-wonder-4495807122",
-      "first_seen_at": "2026-12-31",
-      "is_new_today": true,
-      "days_open": 0
-    },
-    {
-      "title": "Advanced Systems Engineer",
-      "company": "SciPlay",
-      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-      "bucket": "SysAdmin / NOC",
-      "stack": "Linux, Python, Bash/Shell, AWS, Azure, Cloud (any), Terraform/IaC, Networking, Databases, Virtualization, Active Directory, Windows Server, Automation, Troubleshooting",
-      "score": 100,
-      "needs_review": false,
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/advanced-systems-engineer-at-sciplay-4495812414",
-      "first_seen_at": "2026-12-31",
-      "is_new_today": true,
-      "days_open": 0
+      "days_open": 80
     },
     {
       "title": "Linux System Engineer",
@@ -227,7 +197,7 @@
       "url": "https://il.linkedin.com/jobs/view/linux-system-engineer-at-sela-4503592781",
       "first_seen_at": "2026-12-23",
       "is_new_today": false,
-      "days_open": 8
+      "days_open": 9
     },
     {
       "title": "IT System Engineer",
@@ -241,21 +211,7 @@
       "url": "https://job-boards.greenhouse.io/torq/jobs/6268312004",
       "first_seen_at": "2026-12-29",
       "is_new_today": false,
-      "days_open": 2
-    },
-    {
-      "title": "System Administrator AI Infrastructure",
-      "company": "Ogen MedTech HR",
-      "location": "Beit Shemesh, Jerusalem District, Israel",
-      "bucket": "SysAdmin / NOC",
-      "stack": "Linux, Python, Bash/Shell, Azure, Docker, Monitoring, Virtualization, Active Directory, Automation",
-      "score": 76,
-      "needs_review": false,
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/system-administrator-ai-infrastructure-at-ogen-medtech-hr-4504216468",
-      "first_seen_at": "2026-12-25",
-      "is_new_today": false,
-      "days_open": 6
+      "days_open": 3
     },
     {
       "title": "System Administrator – AI Infrastructure",
@@ -269,21 +225,21 @@
       "url": "https://il.linkedin.com/jobs/view/system-administrator-%E2%80%93-ai-infrastructure-at-bet-shemesh-engines-ltd-4494003204",
       "first_seen_at": "2026-12-03",
       "is_new_today": false,
-      "days_open": 28
+      "days_open": 29
     },
     {
-      "title": "2027 Software Dev Engineer Intern - Tel-Aviv, Israel",
-      "company": "Amazon",
-      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "Python, AWS, Cloud (any), CI/CD, Git, Networking, Monitoring, Troubleshooting",
-      "score": 70,
+      "title": "Linux System Administrator",
+      "company": "Mobileye",
+      "location": "Jerusalem District, Israel",
+      "bucket": "SysAdmin / NOC",
+      "stack": "Linux, Python, Bash/Shell, Terraform/IaC, Networking, Monitoring, Virtualization, Automation, Troubleshooting",
+      "score": 68,
       "needs_review": false,
       "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/2027-software-dev-engineer-intern-tel-aviv-israel-at-amazon-4485223435",
-      "first_seen_at": "2026-12-31",
-      "is_new_today": true,
-      "days_open": 0
+      "url": "https://il.linkedin.com/jobs/view/linux-system-administrator-at-mobileye-4496939220",
+      "first_seen_at": "2026-12-03",
+      "is_new_today": false,
+      "days_open": 29
     },
     {
       "title": "Sr. Network Operations Engineer",
@@ -296,64 +252,50 @@
       "source": "linkedin",
       "url": "https://il.linkedin.com/jobs/view/sr-network-operations-engineer-at-harmonic-4494795960",
       "first_seen_at": "2026-12-31",
-      "is_new_today": true,
-      "days_open": 0
+      "is_new_today": false,
+      "days_open": 1
     },
     {
-      "title": "Backend Intern",
-      "company": "Hewlett Packard Enterprise",
-      "location": "Herzliya, Tel Aviv District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "Linux, AWS, Azure, GCP, Cloud (any), Networking, Virtualization",
-      "score": 66,
+      "title": "IT Support Specialist",
+      "company": "CloudZone",
+      "location": "Tel Aviv District, Israel",
+      "bucket": "Help Desk / IT Support",
+      "stack": "Python, Bash/Shell, AWS, Azure, GCP, Cloud (any), Automation, Troubleshooting",
+      "score": 61,
       "needs_review": false,
       "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/backend-intern-at-hewlett-packard-enterprise-4490617151",
-      "first_seen_at": "2026-12-31",
-      "is_new_today": true,
-      "days_open": 0
+      "url": "https://il.linkedin.com/jobs/view/it-support-specialist-at-cloudzone-4505170706",
+      "first_seen_at": "2026-12-30",
+      "is_new_today": false,
+      "days_open": 2
     },
     {
-      "title": "FY27 Intern - AI Research Intern, Hod Hasharon, Israel",
-      "company": "Qualcomm",
-      "location": "Hod HaSharon, Center District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "Linux, Python, Cloud (any), Git, Troubleshooting",
-      "score": 48,
+      "title": "IT Support Engineer",
+      "company": "Base44",
+      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+      "bucket": "Help Desk / IT Support",
+      "stack": "Linux, AWS, Azure, GCP, Cloud (any), Git, Active Directory, Troubleshooting",
+      "score": 61,
       "needs_review": false,
       "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/fy27-intern-ai-research-intern-hod-hasharon-israel-at-qualcomm-4506534769",
-      "first_seen_at": "2026-12-31",
-      "is_new_today": true,
-      "days_open": 0
+      "url": "https://il.linkedin.com/jobs/view/it-support-engineer-at-base44-4506632656",
+      "first_seen_at": "2026-12-30",
+      "is_new_today": false,
+      "days_open": 2
     },
     {
-      "title": "ASIC Front End Validation Intern",
-      "company": "Sandisk",
-      "location": "Omer, South District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "Linux, Python, Git, Automation, Troubleshooting",
-      "score": 48,
+      "title": "System Administrator",
+      "company": "Innoviz Technologies",
+      "location": "Rosh HaAyin, Center District, Israel",
+      "bucket": "SysAdmin / NOC",
+      "stack": "Linux, AWS, Azure, Cloud (any), Networking, Monitoring, Virtualization, Active Directory",
+      "score": 56,
       "needs_review": false,
       "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/asic-front-end-validation-intern-at-sandisk-4489499880",
-      "first_seen_at": "2026-12-31",
-      "is_new_today": true,
-      "days_open": 0
-    },
-    {
-      "title": "Application Engineering Internship",
-      "company": "Synopsys Inc",
-      "location": "Raanana, Center District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "Linux, Python, Bash/Shell, Automation, Troubleshooting",
-      "score": 48,
-      "needs_review": false,
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/application-engineering-internship-at-synopsys-inc-4506342652",
-      "first_seen_at": "2026-12-31",
-      "is_new_today": true,
-      "days_open": 0
+      "url": "https://il.linkedin.com/jobs/view/system-administrator-at-innoviz-technologies-4503066985",
+      "first_seen_at": "2026-12-16",
+      "is_new_today": false,
+      "days_open": 16
     },
     {
       "title": "IT Specialist",
@@ -367,119 +309,49 @@
       "url": "https://job-boards.eu.greenhouse.io/optimove/jobs/5073283101",
       "first_seen_at": "2026-12-16",
       "is_new_today": false,
-      "days_open": 15
+      "days_open": 16
     },
     {
-      "title": "System Administrator",
-      "company": "Ceragon Networks",
-      "location": "Rosh HaAyin, Center District, Israel",
-      "bucket": "SysAdmin / NOC",
-      "stack": "Azure, Cloud (any), Networking, Monitoring, Virtualization, Active Directory, Windows Server, Automation, Troubleshooting",
-      "score": 44,
+      "title": "Help Desk Specialist",
+      "company": "Energix - Renewable Energies",
+      "location": "Ramat Gan, Tel Aviv District, Israel",
+      "bucket": "Help Desk / IT Support",
+      "stack": "AWS, Azure, GCP, Cloud (any), Networking, Troubleshooting",
+      "score": 40,
       "needs_review": false,
       "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/system-administrator-at-ceragon-networks-4489745227",
-      "first_seen_at": "2026-12-17",
+      "url": "https://il.linkedin.com/jobs/view/help-desk-specialist-at-energix-renewable-energies-4503617276",
+      "first_seen_at": "2026-12-21",
       "is_new_today": false,
-      "days_open": 14
+      "days_open": 11
     },
     {
-      "title": "סטודנט.ית לצוות SecOps Core",
-      "company": "Elbit Systems Israel",
-      "location": "Haifa District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "Linux, Python, Bash/Shell, Networking",
-      "score": 44,
-      "needs_review": false,
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/%D7%A1%D7%98%D7%95%D7%93%D7%A0%D7%98-%D7%99%D7%AA-%D7%9C%D7%A6%D7%95%D7%95%D7%AA-secops-core-at-elbit-systems-israel-4498732428",
-      "first_seen_at": "2026-12-31",
-      "is_new_today": true,
-      "days_open": 0
-    },
-    {
-      "title": "Technical Support Engineer",
-      "company": "Fullpath",
+      "title": "IT Specialist",
+      "company": "Rounds",
       "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
       "bucket": "Help Desk / IT Support",
-      "stack": "Linux, Python, Bash/Shell, Monitoring, Troubleshooting",
-      "score": 37,
+      "stack": "Bash/Shell, AWS, GCP, Networking, Automation, Troubleshooting",
+      "score": 40,
       "needs_review": false,
       "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/technical-support-engineer-at-fullpath-4493192527",
+      "url": "https://il.linkedin.com/jobs/view/it-specialist-at-rounds-4483368347",
       "first_seen_at": "2026-12-07",
       "is_new_today": false,
-      "days_open": 24
+      "days_open": 25
     },
     {
-      "title": "IT Service Desk Specialist",
-      "company": "Papaya Global",
-      "location": "Herzliya, Tel Aviv District, Israel",
+      "title": "IT Enterprise Systems Support Engineer",
+      "company": "Cross River",
+      "location": "West Jerusalem, Jerusalem District, Israel",
       "bucket": "Help Desk / IT Support",
-      "stack": "Bash/Shell, Azure, Cloud (any), Networking, Automation, Troubleshooting",
+      "stack": "Linux, Azure, Cloud (any), Networking, Active Directory, Troubleshooting",
       "score": 34,
       "needs_review": false,
       "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/it-service-desk-specialist-at-papaya-global-4491394953",
-      "first_seen_at": "2026-11-27",
+      "url": "https://il.linkedin.com/jobs/view/it-enterprise-systems-support-engineer-at-cross-river-4464614783",
+      "first_seen_at": "2026-12-11",
       "is_new_today": false,
-      "days_open": 34
-    },
-    {
-      "title": "Network Operations Center Engineer",
-      "company": "Extreme",
-      "location": "Center District, Israel",
-      "bucket": "SysAdmin / NOC",
-      "stack": "Linux, Cloud (any), Monitoring, Virtualization, Active Directory, Troubleshooting",
-      "score": 32,
-      "needs_review": false,
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/network-operations-center-engineer-at-extreme-4489761267",
-      "first_seen_at": "2026-11-16",
-      "is_new_today": false,
-      "days_open": 45
-    },
-    {
-      "title": "WiFi System Test Intern",
-      "company": "Texas Instruments Europe",
-      "location": "Raanana, Center District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "Python, CI/CD, Automation",
-      "score": 30,
-      "needs_review": false,
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/wifi-system-test-intern-at-texas-instruments-europe-4501496735",
-      "first_seen_at": "2026-12-31",
-      "is_new_today": true,
-      "days_open": 0
-    },
-    {
-      "title": "Data Center Engineering Operations Technician - 2027 Internship, DCEO",
-      "company": "Amazon Web Services (AWS)",
-      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "AWS, Cloud (any), Networking, Automation, Troubleshooting",
-      "score": 30,
-      "needs_review": false,
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/data-center-engineering-operations-technician-2027-internship-dceo-at-amazon-web-services-aws-4502726999",
-      "first_seen_at": "2026-12-31",
-      "is_new_today": true,
-      "days_open": 0
-    },
-    {
-      "title": "Student Researcher, 2027",
-      "company": "Google",
-      "location": "Haifa District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "Python, GCP, Cloud (any)",
-      "score": 30,
-      "needs_review": false,
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/student-researcher-2027-at-google-4474287882",
-      "first_seen_at": "2026-12-31",
-      "is_new_today": true,
-      "days_open": 0
+      "days_open": 21
     },
     {
       "title": "NOC Operator",
@@ -493,21 +365,21 @@
       "url": "https://il.linkedin.com/jobs/view/noc-operator-at-gini-apps-4440026223",
       "first_seen_at": "2026-11-19",
       "is_new_today": false,
-      "days_open": 42
+      "days_open": 43
     },
     {
-      "title": "System Administrator - IT Infrastructure & Linux",
-      "company": "Dialog",
-      "location": "Tel Aviv District, Israel",
+      "title": "Systems Engineer 2",
+      "company": "Oracle",
+      "location": "Petah Tikva, Center District, Israel",
       "bucket": "SysAdmin / NOC",
-      "stack": "Linux, Virtualization, Active Directory, Troubleshooting",
+      "stack": "Linux, Cloud (any), Networking, Virtualization",
       "score": 24,
       "needs_review": false,
       "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/system-administrator-it-infrastructure-linux-at-dialog-4504788418",
-      "first_seen_at": "2026-12-28",
+      "url": "https://il.linkedin.com/jobs/view/systems-engineer-2-at-oracle-4486688987",
+      "first_seen_at": "2026-11-09",
       "is_new_today": false,
-      "days_open": 3
+      "days_open": 53
     },
     {
       "title": "IT Specialist",
@@ -521,91 +393,91 @@
       "url": "https://il.linkedin.com/jobs/view/it-specialist-at-hibob-4506656108",
       "first_seen_at": "2026-12-28",
       "is_new_today": false,
-      "days_open": 3
+      "days_open": 4
     },
     {
-      "title": "Technical Support Engineer",
-      "company": "ScaleOps",
-      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+      "title": "IT Support IL EMEA",
+      "company": "Cyera",
+      "location": "Tel Aviv District, Israel",
       "bucket": "Help Desk / IT Support",
-      "stack": "Cloud (any), Kubernetes, Networking, Troubleshooting",
+      "stack": "Bash/Shell, Networking, Automation, Troubleshooting",
       "score": 20,
       "needs_review": false,
       "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/technical-support-engineer-at-scaleops-4500909556",
-      "first_seen_at": "2026-12-15",
+      "url": "https://il.linkedin.com/jobs/view/it-support-il-emea-at-cyera-4493983931",
+      "first_seen_at": "2026-12-17",
       "is_new_today": false,
-      "days_open": 16
+      "days_open": 15
     },
     {
-      "title": "2027 Applied Scientist Internship – PhD, Amazon University Talent Acquisition",
-      "company": "Amazon Science",
-      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "AWS, Automation",
+      "title": "Help Desk Specialist",
+      "company": "Reline IT Solutions",
+      "location": "Or Yehuda, Tel Aviv District, Israel",
+      "bucket": "Help Desk / IT Support",
+      "stack": "Azure, Active Directory, Windows Server",
       "score": 17,
       "needs_review": false,
       "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/2027-applied-scientist-internship-%E2%80%93-phd-amazon-university-talent-acquisition-at-amazon-science-4497497378",
-      "first_seen_at": "2026-12-31",
-      "is_new_today": true,
-      "days_open": 0
+      "url": "https://il.linkedin.com/jobs/view/help-desk-specialist-at-reline-it-solutions-4504203758",
+      "first_seen_at": "2026-12-24",
+      "is_new_today": false,
+      "days_open": 8
     },
     {
-      "title": "2027 Applied Scientist Internship – Masters, Amazon University Talent Acquisition",
-      "company": "Amazon Science",
-      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "AWS, Automation",
+      "title": "Junior IT Specialist",
+      "company": "Chargeflow",
+      "location": "Modiin-Maccabim-Reut, Center District, Israel",
+      "bucket": "Help Desk / IT Support",
+      "stack": "Bash/Shell, Networking, Automation",
       "score": 17,
       "needs_review": false,
       "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/2027-applied-scientist-internship-%E2%80%93-masters-amazon-university-talent-acquisition-at-amazon-science-4497485686",
-      "first_seen_at": "2026-12-31",
+      "url": "https://il.linkedin.com/jobs/view/junior-it-specialist-at-chargeflow-4506538186",
+      "first_seen_at": "2027-01-01",
       "is_new_today": true,
       "days_open": 0
     },
     {
-      "title": "MS.c/Ph.D Process Engineering Intern, Camera Modules",
-      "company": "Apple",
-      "location": "Herzliya, Tel Aviv District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "Python, Troubleshooting",
+      "title": "G&A - IT Specialist",
+      "company": "Integress, Inc.",
+      "location": "Raanana, Center District, Israel",
+      "bucket": "Help Desk / IT Support",
+      "stack": "AWS, Cloud (any), Troubleshooting",
       "score": 17,
       "needs_review": false,
       "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/ms-c-ph-d-process-engineering-intern-camera-modules-at-apple-4490570221",
-      "first_seen_at": "2026-12-31",
-      "is_new_today": true,
-      "days_open": 0
+      "url": "https://il.linkedin.com/jobs/view/g-a-it-specialist-at-integress-inc-4488604214",
+      "first_seen_at": "2026-12-07",
+      "is_new_today": false,
+      "days_open": 25
     },
     {
-      "title": "System Engineer",
-      "company": "Mentee Robotics",
-      "location": "Herzliya, Tel Aviv District, Israel",
-      "bucket": "SysAdmin / NOC",
-      "stack": "Python, Troubleshooting",
-      "score": 16,
+      "title": "Help Desk",
+      "company": "Commit",
+      "location": "Beer Yaakov, Center District, Israel",
+      "bucket": "Help Desk / IT Support",
+      "stack": "Cloud (any), Networking, Active Directory, Troubleshooting",
+      "score": 13,
       "needs_review": false,
       "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/system-engineer-at-mentee-robotics-4503197525",
-      "first_seen_at": "2026-12-31",
-      "is_new_today": true,
-      "days_open": 0
+      "url": "https://il.linkedin.com/jobs/view/help-desk-at-commit-4479513415",
+      "first_seen_at": "2026-11-01",
+      "is_new_today": false,
+      "days_open": 61
     },
     {
-      "title": "Radar System Engineer",
-      "company": "Arbe",
-      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-      "bucket": "SysAdmin / NOC",
-      "stack": "Python, Troubleshooting",
-      "score": 16,
+      "title": "Help Desk Technician",
+      "company": "Extreme",
+      "location": "Petah Tikva, Center District, Israel",
+      "bucket": "Help Desk / IT Support",
+      "stack": "Cloud (any), Networking, Virtualization, Active Directory",
+      "score": 13,
       "needs_review": false,
       "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/radar-system-engineer-at-arbe-4426069692",
-      "first_seen_at": "2026-12-31",
-      "is_new_today": true,
-      "days_open": 0
+      "url": "https://il.linkedin.com/jobs/view/help-desk-technician-at-extreme-4487279676",
+      "first_seen_at": "2026-12-07",
+      "is_new_today": false,
+      "days_open": 25
     },
     {
       "title": "Core Network Support Engineer",
@@ -618,106 +490,22 @@
       "source": "linkedin",
       "url": "https://il.linkedin.com/jobs/view/core-network-support-engineer-at-telit-cinterion-4496898417",
       "first_seen_at": "2026-12-31",
-      "is_new_today": true,
-      "days_open": 0
+      "is_new_today": false,
+      "days_open": 1
     },
     {
-      "title": "Networking Presales Support – Part time Internship",
-      "company": "Hewlett Packard Enterprise",
-      "location": "Raanana, Center District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "Cloud (any), Networking, Monitoring",
-      "score": 13,
-      "needs_review": false,
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/networking-presales-support-%E2%80%93-part-time-internship-at-hewlett-packard-enterprise-4490608351",
-      "first_seen_at": "2026-12-31",
-      "is_new_today": true,
-      "days_open": 0
-    },
-    {
-      "title": "סטודנט.ית חקר ביצועים",
-      "company": "Rafael Advanced Defense Systems",
-      "location": "Be'er Sheva, South District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "Python",
-      "score": 13,
-      "needs_review": false,
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/%D7%A1%D7%98%D7%95%D7%93%D7%A0%D7%98-%D7%99%D7%AA-%D7%97%D7%A7%D7%A8-%D7%91%D7%99%D7%A6%D7%95%D7%A2%D7%99%D7%9D-at-rafael-advanced-defense-systems-4501763790",
-      "first_seen_at": "2026-12-31",
-      "is_new_today": true,
-      "days_open": 0
-    },
-    {
-      "title": "Help Desk / IT Support Tier 1",
-      "company": "Webox LTD",
-      "location": "Petah Tikva, Center District, Israel",
+      "title": "Help Desk Specialist",
+      "company": "Experis Israel",
+      "location": "Ashdod, South District, Israel",
       "bucket": "Help Desk / IT Support",
-      "stack": "Cloud (any), Networking, Active Directory",
+      "stack": "Networking, Active Directory, Troubleshooting",
       "score": 10,
       "needs_review": false,
       "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/help-desk-it-support-tier-1-at-webox-ltd-4504211974",
-      "first_seen_at": "2026-12-25",
+      "url": "https://il.linkedin.com/jobs/view/help-desk-specialist-at-experis-israel-4505002019",
+      "first_seen_at": "2026-12-30",
       "is_new_today": false,
-      "days_open": 6
-    },
-    {
-      "title": "System Administrator",
-      "company": "Ben Benjamin Technologies LTD (BBT)",
-      "location": "Bnei Brak, Tel Aviv District, Israel",
-      "bucket": "SysAdmin / NOC",
-      "stack": "Networking, Active Directory",
-      "score": 8,
-      "needs_review": false,
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/system-administrator-at-ben-benjamin-technologies-ltd-bbt-4505733672",
-      "first_seen_at": "2026-12-31",
-      "is_new_today": true,
-      "days_open": 0
-    },
-    {
-      "title": "Service Operations Administrator - Israel (Intern position)",
-      "company": "Sungrow Europe",
-      "location": "Petah Tikva, Center District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "Networking, Monitoring",
-      "score": 8,
-      "needs_review": false,
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/service-operations-administrator-israel-intern-position-at-sungrow-europe-4490438435",
-      "first_seen_at": "2026-12-31",
-      "is_new_today": true,
-      "days_open": 0
-    },
-    {
-      "title": "Student / Intern – Chip Design & Verification",
-      "company": "RAAAM Memory Technologies",
-      "location": "Center District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "Networking, Troubleshooting",
-      "score": 8,
-      "needs_review": false,
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/student-intern-%E2%80%93-chip-design-verification-at-raaam-memory-technologies-4505572766",
-      "first_seen_at": "2026-12-31",
-      "is_new_today": true,
-      "days_open": 0
-    },
-    {
-      "title": "Security Research Internship Opportunities",
-      "company": "Microsoft",
-      "location": "Herzliya, Tel Aviv District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "Cloud (any), Automation",
-      "score": 8,
-      "needs_review": false,
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/security-research-internship-opportunities-at-microsoft-4480909022",
-      "first_seen_at": "2026-12-31",
-      "is_new_today": true,
-      "days_open": 0
+      "days_open": 2
     },
     {
       "title": "Technical Support Engineer Tier 3",
@@ -731,7 +519,7 @@
       "url": "https://job-boards.greenhouse.io/gongio/jobs/4728428006",
       "first_seen_at": "2026-11-12",
       "is_new_today": false,
-      "days_open": 49
+      "days_open": 50
     },
     {
       "title": "טכנאי/ת Help Desk & IT",
@@ -745,7 +533,21 @@
       "url": "https://il.linkedin.com/jobs/view/%D7%98%D7%9B%D7%A0%D7%90%D7%99-%D7%AA-help-desk-it-at-risco-group-4505164654",
       "first_seen_at": "2026-12-23",
       "is_new_today": false,
-      "days_open": 8
+      "days_open": 9
+    },
+    {
+      "title": "Help Desk-remote position",
+      "company": "abra",
+      "location": "Israel",
+      "bucket": "Help Desk / IT Support",
+      "stack": "Active Directory, Troubleshooting",
+      "score": 6,
+      "needs_review": false,
+      "source": "linkedin",
+      "url": "https://il.linkedin.com/jobs/view/help-desk-remote-position-at-abra-4500302455",
+      "first_seen_at": "2026-12-15",
+      "is_new_today": false,
+      "days_open": 17
     },
     {
       "title": "IT Help Desk Support Specialist",
@@ -759,7 +561,7 @@
       "url": "https://il.linkedin.com/jobs/view/it-help-desk-support-specialist-at-kamada-4499995146",
       "first_seen_at": "2026-12-15",
       "is_new_today": false,
-      "days_open": 16
+      "days_open": 17
     },
     {
       "title": "IT Specialist",
@@ -773,7 +575,7 @@
       "url": "https://il.linkedin.com/jobs/view/it-specialist-at-credo-4501264999",
       "first_seen_at": "2026-12-15",
       "is_new_today": false,
-      "days_open": 16
+      "days_open": 17
     },
     {
       "title": "Student Position - Legal Operations Internship",
@@ -787,63 +589,7 @@
       "url": "https://job-boards.greenhouse.io/via/jobs/8980546002",
       "first_seen_at": "2026-12-10",
       "is_new_today": false,
-      "days_open": 21
-    },
-    {
-      "title": "Microsoft System Engineer",
-      "company": "COMDA",
-      "location": "Tel Aviv District, Israel",
-      "bucket": "SysAdmin / NOC",
-      "stack": "Active Directory",
-      "score": 4,
-      "needs_review": false,
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/microsoft-system-engineer-at-comda-4505075577",
-      "first_seen_at": "2026-12-30",
-      "is_new_today": false,
-      "days_open": 1
-    },
-    {
-      "title": "System Administrator – Triple C",
-      "company": "Triple C",
-      "location": "Petah Tikva, Center District, Israel",
-      "bucket": "SysAdmin / NOC",
-      "stack": "Virtualization",
-      "score": 4,
-      "needs_review": false,
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/system-administrator-%E2%80%93-triple-c-at-triple-c-4466253464",
-      "first_seen_at": "2026-12-31",
-      "is_new_today": true,
-      "days_open": 0
-    },
-    {
-      "title": "Student Signal and Power Integrity Engineer",
-      "company": "Altera",
-      "location": "Jerusalem District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "Cloud (any)",
-      "score": 4,
-      "needs_review": false,
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/student-signal-and-power-integrity-engineer-at-altera-4441964722",
-      "first_seen_at": "2026-12-31",
-      "is_new_today": true,
-      "days_open": 0
-    },
-    {
-      "title": "סטודנט.ית מיישם.ת הגנת הסייבר",
-      "company": "Elbit Systems Israel",
-      "location": "Ramat HaSharon, Tel Aviv District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "Networking",
-      "score": 4,
-      "needs_review": false,
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/%D7%A1%D7%98%D7%95%D7%93%D7%A0%D7%98-%D7%99%D7%AA-%D7%9E%D7%99%D7%99%D7%A9%D7%9D-%D7%AA-%D7%94%D7%92%D7%A0%D7%AA-%D7%94%D7%A1%D7%99%D7%99%D7%91%D7%A8-at-elbit-systems-israel-4501152795",
-      "first_seen_at": "2026-12-31",
-      "is_new_today": true,
-      "days_open": 0
+      "days_open": 22
     },
     {
       "title": "Technical Support Specialist",
@@ -857,21 +603,7 @@
       "url": "https://job-boards.greenhouse.io/via/jobs/8966807002",
       "first_seen_at": "2026-12-03",
       "is_new_today": false,
-      "days_open": 28
-    },
-    {
-      "title": "Information Technology Help Desk",
-      "company": "NeoTech Israel | ניאוטק ישראל",
-      "location": "Tel Aviv District, Israel",
-      "bucket": "Help Desk / IT Support",
-      "stack": "Active Directory",
-      "score": 3,
-      "needs_review": false,
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/information-technology-help-desk-at-neotech-israel-%D7%A0%D7%99%D7%90%D7%95%D7%98%D7%A7-%D7%99%D7%A9%D7%A8%D7%90%D7%9C-4503948913",
-      "first_seen_at": "2026-12-18",
-      "is_new_today": false,
-      "days_open": 13
+      "days_open": 29
     },
     {
       "title": "IT Support Specialist",
@@ -885,21 +617,35 @@
       "url": "https://il.linkedin.com/jobs/view/it-support-specialist-at-tama-group-4471389345",
       "first_seen_at": "2026-11-01",
       "is_new_today": false,
-      "days_open": 60
+      "days_open": 61
     },
     {
-      "title": "Technical Support -Tier 1 (Fireberry)",
-      "company": "Priority Software",
-      "location": "Rosh HaAyin, Center District, Israel",
+      "title": "Information Technology Help Desk",
+      "company": "Btech",
+      "location": "Center District, Israel",
       "bucket": "Help Desk / IT Support",
       "stack": "Troubleshooting",
       "score": 3,
       "needs_review": false,
       "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/technical-support-tier-1-fireberry-at-priority-software-4505299809",
+      "url": "https://il.linkedin.com/jobs/view/information-technology-help-desk-at-btech-4505760283",
+      "first_seen_at": "2027-01-01",
+      "is_new_today": true,
+      "days_open": 0
+    },
+    {
+      "title": "IT Specialist",
+      "company": "Peak Innovation",
+      "location": "Center District, Israel",
+      "bucket": "Help Desk / IT Support",
+      "stack": "Active Directory",
+      "score": 3,
+      "needs_review": false,
+      "source": "linkedin",
+      "url": "https://il.linkedin.com/jobs/view/it-specialist-at-peak-innovation-4502892947",
       "first_seen_at": "2026-12-30",
       "is_new_today": false,
-      "days_open": 1
+      "days_open": 2
     },
     {
       "title": "Junior System & Infrastructure Engineer",
@@ -913,427 +659,35 @@
       "url": "https://il.linkedin.com/jobs/view/junior-system-infrastructure-engineer-at-final-4499239197",
       "first_seen_at": "2026-12-07",
       "is_new_today": false,
-      "days_open": 24
-    },
-    {
-      "title": "Junior Technical Operations Engineer",
-      "company": "iGATES - INFORMATION GATES Ltd",
-      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-      "bucket": "SysAdmin / NOC",
-      "stack": "",
-      "score": 0,
-      "needs_review": true,
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/junior-technical-operations-engineer-at-igates-information-gates-ltd-4452212223",
-      "first_seen_at": "2026-11-17",
-      "is_new_today": false,
-      "days_open": 44
-    },
-    {
-      "title": "NOC Engineer",
-      "company": "Thales",
-      "location": "Rehovot, Center District, Israel",
-      "bucket": "SysAdmin / NOC",
-      "stack": "",
-      "score": 0,
-      "needs_review": true,
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/noc-engineer-at-thales-4505478952",
-      "first_seen_at": "2026-12-23",
-      "is_new_today": false,
-      "days_open": 8
-    },
-    {
-      "title": "NOC Operator",
-      "company": "Raft Technologies",
-      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-      "bucket": "SysAdmin / NOC",
-      "stack": "",
-      "score": 0,
-      "needs_review": true,
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/noc-operator-at-raft-technologies-4433796227",
-      "first_seen_at": "2026-10-12",
-      "is_new_today": false,
-      "days_open": 80
-    },
-    {
-      "title": "NOC Israel",
-      "company": "WaveBL",
-      "location": "Israel",
-      "bucket": "SysAdmin / NOC",
-      "stack": "",
-      "score": 0,
-      "needs_review": true,
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/noc%0A%09%09%09%09%09%09%09%09%09%0A%09%09%09%09%09%09%09%09%0A%09%09%09%09%09%09%09%09%09%09israel-at-wavebl-4443917908",
-      "first_seen_at": "2026-11-13",
-      "is_new_today": false,
-      "days_open": 48
-    },
-    {
-      "title": "IT Enterprise Systems Support Engineer",
-      "company": "Cross River",
-      "location": "West Jerusalem, Jerusalem District, Israel",
-      "bucket": "Help Desk / IT Support",
-      "stack": "",
-      "score": 0,
-      "needs_review": true,
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/it-enterprise-systems-support-engineer-at-cross-river-4464614783",
-      "first_seen_at": "2026-12-11",
-      "is_new_today": false,
-      "days_open": 20
-    },
-    {
-      "title": "IT Support IL EMEA",
-      "company": "Cyera",
-      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-      "bucket": "Help Desk / IT Support",
-      "stack": "",
-      "score": 0,
-      "needs_review": true,
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/it-support-il-emea-at-cyera-4490340240",
-      "first_seen_at": "2026-12-07",
-      "is_new_today": false,
-      "days_open": 24
-    },
-    {
-      "title": "Help Desk Specialist",
-      "company": "Reline IT Solutions",
-      "location": "Or Yehuda, Tel Aviv District, Israel",
-      "bucket": "Help Desk / IT Support",
-      "stack": "",
-      "score": 0,
-      "needs_review": true,
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/help-desk-specialist-at-reline-it-solutions-4504203758",
-      "first_seen_at": "2026-12-24",
-      "is_new_today": false,
-      "days_open": 7
-    },
-    {
-      "title": "IT Support Specialist – IT & AI Support",
-      "company": "Helfy",
-      "location": "Herzliya, Tel Aviv District, Israel",
-      "bucket": "Help Desk / IT Support",
-      "stack": "",
-      "score": 0,
-      "needs_review": true,
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/it-support-specialist-%E2%80%93-it-ai-support-at-helfy-4493385462",
-      "first_seen_at": "2026-11-27",
-      "is_new_today": false,
-      "days_open": 34
-    },
-    {
-      "title": "Help Desk Support Specialist",
-      "company": "Enlight Renewable Energy Ltd (ENLT)",
-      "location": "Rosh HaAyin, Center District, Israel",
-      "bucket": "Help Desk / IT Support",
-      "stack": "",
-      "score": 0,
-      "needs_review": true,
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/help-desk-support-specialist-at-enlight-renewable-energy-ltd-enlt-4484455598",
-      "first_seen_at": "2026-11-01",
-      "is_new_today": false,
-      "days_open": 60
-    },
-    {
-      "title": "IT Support Technician | Security Clearance Required",
-      "company": "Confidentiel",
-      "location": "Center District, Israel",
-      "bucket": "Help Desk / IT Support",
-      "stack": "",
-      "score": 0,
-      "needs_review": true,
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/it-support-technician-security-clearance-required-at-confidentiel-4505096580",
-      "first_seen_at": "2026-12-30",
-      "is_new_today": false,
-      "days_open": 1
-    },
-    {
-      "title": "Help Desk Specialist",
-      "company": "Energix - Renewable Energies",
-      "location": "Ramat Gan, Tel Aviv District, Israel",
-      "bucket": "Help Desk / IT Support",
-      "stack": "",
-      "score": 0,
-      "needs_review": true,
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/help-desk-specialist-at-energix-renewable-energies-4503617276",
-      "first_seen_at": "2026-12-21",
-      "is_new_today": false,
-      "days_open": 10
-    },
-    {
-      "title": "Technical Support",
-      "company": "CommBox",
-      "location": "Glil Yam, Center District, Israel",
-      "bucket": "Help Desk / IT Support",
-      "stack": "",
-      "score": 0,
-      "needs_review": true,
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/technical-support-at-commbox-4496334871",
-      "first_seen_at": "2026-12-07",
-      "is_new_today": false,
-      "days_open": 24
+      "days_open": 25
     },
     {
       "title": "Technical Support Engineer",
-      "company": "Finonex",
-      "location": "Herzliya, Tel Aviv District, Israel",
-      "bucket": "Help Desk / IT Support",
-      "stack": "",
-      "score": 0,
-      "needs_review": true,
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/technical-support-engineer-at-finonex-4478438317",
-      "first_seen_at": "2026-12-07",
-      "is_new_today": false,
-      "days_open": 24
-    },
-    {
-      "title": "Technical Support Engineer",
-      "company": "Aidoc",
+      "company": "ScaleOps",
       "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
       "bucket": "Help Desk / IT Support",
       "stack": "",
       "score": 0,
       "needs_review": true,
       "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/technical-support-engineer-at-aidoc-4487726504",
-      "first_seen_at": "2026-12-17",
+      "url": "https://il.linkedin.com/jobs/view/technical-support-engineer-at-scaleops-4500909556",
+      "first_seen_at": "2026-12-15",
       "is_new_today": false,
-      "days_open": 14
+      "days_open": 17
     },
     {
-      "title": "Technical Support Tier 2 (Fireberry)",
-      "company": "Priority Software",
-      "location": "Rosh HaAyin, Center District, Israel",
-      "bucket": "Help Desk / IT Support",
-      "stack": "",
-      "score": 0,
-      "needs_review": true,
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/technical-support-tier-2-fireberry-at-priority-software-4503108909",
-      "first_seen_at": "2026-12-31",
-      "is_new_today": true,
-      "days_open": 0
-    },
-    {
-      "title": "Technical Support Specialist",
-      "company": "PayPlus - The Future of Payments & Commerce",
-      "location": "Holon, Tel Aviv District, Israel",
-      "bucket": "Help Desk / IT Support",
-      "stack": "",
-      "score": 0,
-      "needs_review": true,
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/technical-support-specialist-at-payplus-the-future-of-payments-commerce-4504447071",
-      "first_seen_at": "2026-12-31",
-      "is_new_today": true,
-      "days_open": 0
-    },
-    {
-      "title": "System Engineer (Defense)",
-      "company": "mPrest",
-      "location": "Petah Tikva, Center District, Israel",
-      "bucket": "SysAdmin / NOC",
-      "stack": "",
-      "score": 0,
-      "needs_review": true,
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/system-engineer-defense-at-mprest-4502837169",
-      "first_seen_at": "2026-12-31",
-      "is_new_today": true,
-      "days_open": 0
-    },
-    {
-      "title": "Solutions System Engineer",
-      "company": "BIRD Aerosystems",
-      "location": "Herzliya, Tel Aviv District, Israel",
-      "bucket": "SysAdmin / NOC",
-      "stack": "",
-      "score": 0,
-      "needs_review": true,
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/solutions-system-engineer-at-bird-aerosystems-4442525344",
-      "first_seen_at": "2026-12-31",
-      "is_new_today": true,
-      "days_open": 0
-    },
-    {
-      "title": "Electronic System Engineer",
-      "company": "Yael Korentec Technologies",
-      "location": "Netanya, Center District, Israel",
-      "bucket": "SysAdmin / NOC",
-      "stack": "",
-      "score": 0,
-      "needs_review": true,
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/electronic-system-engineer-at-yael-korentec-technologies-4506155610",
-      "first_seen_at": "2026-12-31",
-      "is_new_today": true,
-      "days_open": 0
-    },
-    {
-      "title": "System Engineer",
-      "company": "TriEye",
-      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-      "bucket": "SysAdmin / NOC",
-      "stack": "",
-      "score": 0,
-      "needs_review": true,
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/system-engineer-at-trieye-4458737673",
-      "first_seen_at": "2026-12-31",
-      "is_new_today": true,
-      "days_open": 0
-    },
-    {
-      "title": "System Engineer",
-      "company": "Orbit Communication Systems",
-      "location": "Netanya, Center District, Israel",
-      "bucket": "SysAdmin / NOC",
-      "stack": "",
-      "score": 0,
-      "needs_review": true,
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/system-engineer-at-orbit-communication-systems-4490220511",
-      "first_seen_at": "2026-12-31",
-      "is_new_today": true,
-      "days_open": 0
-    },
-    {
-      "title": "Linux System Administrator",
-      "company": "Mobileye",
-      "location": "Jerusalem District, Israel",
-      "bucket": "SysAdmin / NOC",
-      "stack": "",
-      "score": 0,
-      "needs_review": true,
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/linux-system-administrator-at-mobileye-4496939220",
-      "first_seen_at": "2026-12-03",
-      "is_new_today": false,
-      "days_open": 28
-    },
-    {
-      "title": "System Administrator",
-      "company": "Innoviz Technologies",
-      "location": "Rosh HaAyin, Center District, Israel",
-      "bucket": "SysAdmin / NOC",
-      "stack": "",
-      "score": 0,
-      "needs_review": true,
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/system-administrator-at-innoviz-technologies-4503066985",
-      "first_seen_at": "2026-12-16",
-      "is_new_today": false,
-      "days_open": 15
-    },
-    {
-      "title": "דרוש/ה System Administrator לתפקיד בכיר! 🚀",
-      "company": "AGAS",
-      "location": "Center District, Israel",
-      "bucket": "SysAdmin / NOC",
-      "stack": "",
-      "score": 0,
-      "needs_review": true,
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/%D7%93%D7%A8%D7%95%D7%A9-%D7%94-system-administrator-%D7%9C%D7%AA%D7%A4%D7%A7%D7%99%D7%93-%D7%91%D7%9B%D7%99%D7%A8%21-%F0%9F%9A%80-at-agas-4505739300",
-      "first_seen_at": "2026-12-31",
-      "is_new_today": true,
-      "days_open": 0
-    },
-    {
-      "title": "Systems Engineer 2",
-      "company": "Oracle",
-      "location": "Petah Tikva, Center District, Israel",
-      "bucket": "SysAdmin / NOC",
-      "stack": "",
-      "score": 0,
-      "needs_review": true,
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/systems-engineer-2-at-oracle-4486688987",
-      "first_seen_at": "2026-11-09",
-      "is_new_today": false,
-      "days_open": 52
-    },
-    {
-      "title": "System Administrator",
-      "company": "IAI - Israel Aerospace Industries",
-      "location": "Ashdod, South District, Israel",
-      "bucket": "SysAdmin / NOC",
-      "stack": "",
-      "score": 0,
-      "needs_review": true,
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/system-administrator-at-iai-israel-aerospace-industries-4399105085",
-      "first_seen_at": "2026-12-31",
-      "is_new_today": true,
-      "days_open": 0
-    },
-    {
-      "title": "System Administrator",
-      "company": "Kaltura",
-      "location": "Ramat Gan, Tel Aviv District, Israel",
-      "bucket": "SysAdmin / NOC",
-      "stack": "",
-      "score": 0,
-      "needs_review": true,
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/system-administrator-at-kaltura-4504500806",
-      "first_seen_at": "2026-12-20",
-      "is_new_today": false,
-      "days_open": 11
-    },
-    {
-      "title": "DevOps SW Engineer for WiFi & MCU System-on-Chip Hardware Development Group Intern",
-      "company": "Texas Instruments Europe",
+      "title": "Junior Developer and Data Analyst – SAP HANA Cloud Control Plane – Cost Optimization & TCO",
+      "company": "SAP",
       "location": "Raanana, Center District, Israel",
-      "bucket": "Junior DevOps",
+      "bucket": "Junior SRE / Cloud / Platform",
       "stack": "",
       "score": 0,
       "needs_review": true,
       "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/devops-sw-engineer-for-wifi-mcu-system-on-chip-hardware-development-group-intern-at-texas-instruments-europe-4495046153",
-      "first_seen_at": "2026-12-31",
-      "is_new_today": true,
-      "days_open": 0
-    },
-    {
-      "title": "2027 Software Dev Engineer Intern - Haifa, Israel",
-      "company": "Amazon",
-      "location": "Haifa, Haifa District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "",
-      "score": 0,
-      "needs_review": true,
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/2027-software-dev-engineer-intern-haifa-israel-at-amazon-4485222436",
-      "first_seen_at": "2026-12-31",
-      "is_new_today": true,
-      "days_open": 0
-    },
-    {
-      "title": "NOC - Student Position",
-      "company": "Rapyd",
-      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-      "bucket": "SysAdmin / NOC",
-      "stack": "",
-      "score": 0,
-      "needs_review": true,
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/noc-student-position-at-rapyd-4502413602",
-      "first_seen_at": "2026-12-31",
-      "is_new_today": true,
-      "days_open": 0
+      "url": "https://il.linkedin.com/jobs/view/junior-developer-and-data-analyst-%E2%80%93-sap-hana-cloud-control-plane-%E2%80%93-cost-optimization-tco-at-sap-4493449127",
+      "first_seen_at": "2026-11-25",
+      "is_new_today": false,
+      "days_open": 37
     },
     {
       "title": "Cloud Monitoring Engineer (Student Position)",
@@ -1347,758 +701,346 @@
       "url": "https://il.linkedin.com/jobs/view/cloud-monitoring-engineer-student-position-at-upwind-security-4476759903",
       "first_seen_at": "2026-10-08",
       "is_new_today": false,
-      "days_open": 84
+      "days_open": 85
     },
     {
-      "title": "GPU Software Engineering Intern – Product Integration",
-      "company": "Arm",
-      "location": "Raanana, Center District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "",
-      "score": 0,
-      "needs_review": true,
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/gpu-software-engineering-intern-%E2%80%93-product-integration-at-arm-4499687220",
-      "first_seen_at": "2026-12-31",
-      "is_new_today": true,
-      "days_open": 0
-    },
-    {
-      "title": "Student Software Engineer- Storage Virtualization",
-      "company": "Zadara",
-      "location": "Yokneam Ilit, North District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "",
-      "score": 0,
-      "needs_review": true,
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/student-software-engineer-storage-virtualization-at-zadara-4504821406",
-      "first_seen_at": "2026-12-31",
-      "is_new_today": true,
-      "days_open": 0
-    },
-    {
-      "title": "BackEnd Engineer intern - Trust & Safety",
-      "company": "Intuit",
-      "location": "Petah Tikva, Center District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "",
-      "score": 0,
-      "needs_review": true,
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/backend-engineer-intern-trust-safety-at-intuit-4504658245",
-      "first_seen_at": "2026-12-31",
-      "is_new_today": true,
-      "days_open": 0
-    },
-    {
-      "title": "AI engineer intern",
-      "company": "Marvell Technology",
-      "location": "Petah Tikva, Center District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "",
-      "score": 0,
-      "needs_review": true,
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/ai-engineer-intern-at-marvell-technology-4503112421",
-      "first_seen_at": "2026-12-31",
-      "is_new_today": true,
-      "days_open": 0
-    },
-    {
-      "title": "DirectX Intern Developer",
-      "company": "Arm",
-      "location": "Raanana, Center District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "",
-      "score": 0,
-      "needs_review": true,
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/directx-intern-developer-at-arm-4498678031",
-      "first_seen_at": "2026-12-31",
-      "is_new_today": true,
-      "days_open": 0
-    },
-    {
-      "title": "Design Verification- Intern",
-      "company": "Marvell Technology",
-      "location": "Petah Tikva, Center District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "",
-      "score": 0,
-      "needs_review": true,
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/design-verification-intern-at-marvell-technology-4476461344",
-      "first_seen_at": "2026-12-31",
-      "is_new_today": true,
-      "days_open": 0
-    },
-    {
-      "title": "Practical Engineering Student - Kiryat Gat",
-      "company": "Intel",
-      "location": "Kiryat Gat, South District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "",
-      "score": 0,
-      "needs_review": true,
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/practical-engineering-student-kiryat-gat-at-intel-4471538512",
-      "first_seen_at": "2026-12-31",
-      "is_new_today": true,
-      "days_open": 0
-    },
-    {
-      "title": "6-Month Internship – Trading, Tel Aviv",
-      "company": "Brevan Howard",
+      "title": "Junior Technical Operations Engineer",
+      "company": "iGATES - INFORMATION GATES Ltd",
       "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
+      "bucket": "SysAdmin / NOC",
       "stack": "",
       "score": 0,
       "needs_review": true,
       "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/6-month-internship-%E2%80%93-trading-tel-aviv-at-brevan-howard-4485388423",
-      "first_seen_at": "2026-12-31",
-      "is_new_today": true,
-      "days_open": 0
+      "url": "https://il.linkedin.com/jobs/view/junior-technical-operations-engineer-at-igates-information-gates-ltd-4452212223",
+      "first_seen_at": "2026-11-17",
+      "is_new_today": false,
+      "days_open": 45
     },
     {
-      "title": "Practical Engineering Student Working in Shifts - Kiryat Gat",
-      "company": "Intel",
-      "location": "Kiryat Gat, South District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "",
-      "score": 0,
-      "needs_review": true,
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/practical-engineering-student-working-in-shifts-kiryat-gat-at-intel-4494335116",
-      "first_seen_at": "2026-12-31",
-      "is_new_today": true,
-      "days_open": 0
-    },
-    {
-      "title": "Data Science INTERN",
-      "company": "Microsoft",
-      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "",
-      "score": 0,
-      "needs_review": true,
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/data-science-intern-at-microsoft-4486883716",
-      "first_seen_at": "2026-12-31",
-      "is_new_today": true,
-      "days_open": 0
-    },
-    {
-      "title": "NOC Operator | Student Position",
-      "company": "Log-On Software",
+      "title": "Network Operations Center Engineer",
+      "company": "Extreme",
       "location": "Center District, Israel",
       "bucket": "SysAdmin / NOC",
       "stack": "",
       "score": 0,
       "needs_review": true,
       "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/noc-operator-student-position-at-log-on-software-4504744060",
-      "first_seen_at": "2026-12-31",
-      "is_new_today": true,
-      "days_open": 0
+      "url": "https://il.linkedin.com/jobs/view/network-operations-center-engineer-at-extreme-4489761267",
+      "first_seen_at": "2026-11-16",
+      "is_new_today": false,
+      "days_open": 46
     },
     {
-      "title": "Co-op Student",
-      "company": "Nalco Water, An Ecolab Company",
-      "location": "Tel Aviv District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "",
-      "score": 0,
-      "needs_review": false,
-      "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/co-op-student-at-nalco-water-an-ecolab-company-4495187514",
-      "first_seen_at": "2026-12-31",
-      "is_new_today": true,
-      "days_open": 0
-    },
-    {
-      "title": "AI Science Intern",
-      "company": "Intuit",
-      "location": "Petah Tikva, Center District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
+      "title": "Network Operations Center-2827",
+      "company": "Partner",
+      "location": "Rosh HaAyin, Center District, Israel",
+      "bucket": "SysAdmin / NOC",
       "stack": "",
       "score": 0,
       "needs_review": true,
       "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/ai-science-intern-at-intuit-4504648711",
-      "first_seen_at": "2026-12-31",
+      "url": "https://il.linkedin.com/jobs/view/network-operations-center-2827-at-partner-4504415982",
+      "first_seen_at": "2027-01-01",
       "is_new_today": true,
       "days_open": 0
     },
     {
-      "title": "Service Coordinator- Israel- Graduate Program",
-      "company": "Sungrow Europe",
-      "location": "Petah Tikva, Center District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
+      "title": "NOC Engineer",
+      "company": "Thales",
+      "location": "Rehovot, Center District, Israel",
+      "bucket": "SysAdmin / NOC",
       "stack": "",
       "score": 0,
-      "needs_review": false,
+      "needs_review": true,
       "source": "linkedin",
-      "url": "https://il.linkedin.com/jobs/view/service-coordinator-israel-graduate-program-at-sungrow-europe-4502661958",
-      "first_seen_at": "2026-12-31",
+      "url": "https://il.linkedin.com/jobs/view/noc-engineer-at-thales-4505478952",
+      "first_seen_at": "2026-12-23",
+      "is_new_today": false,
+      "days_open": 9
+    },
+    {
+      "title": "Junior Integration Support Engineer",
+      "company": "abra",
+      "location": "Herzliya, Tel Aviv District, Israel",
+      "bucket": "Help Desk / IT Support",
+      "stack": "",
+      "score": 0,
+      "needs_review": true,
+      "source": "linkedin",
+      "url": "https://il.linkedin.com/jobs/view/junior-integration-support-engineer-at-abra-4499877358",
+      "first_seen_at": "2026-12-08",
+      "is_new_today": false,
+      "days_open": 24
+    },
+    {
+      "title": "NOC Operator",
+      "company": "Raft Technologies",
+      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+      "bucket": "SysAdmin / NOC",
+      "stack": "",
+      "score": 0,
+      "needs_review": true,
+      "source": "linkedin",
+      "url": "https://il.linkedin.com/jobs/view/noc-operator-at-raft-technologies-4433796227",
+      "first_seen_at": "2026-10-12",
+      "is_new_today": false,
+      "days_open": 81
+    },
+    {
+      "title": "System Administrator - IT Infrastructure & Linux",
+      "company": "Dialog",
+      "location": "Tel Aviv District, Israel",
+      "bucket": "SysAdmin / NOC",
+      "stack": "",
+      "score": 0,
+      "needs_review": true,
+      "source": "linkedin",
+      "url": "https://il.linkedin.com/jobs/view/system-administrator-it-infrastructure-linux-at-dialog-4504788418",
+      "first_seen_at": "2026-12-28",
+      "is_new_today": false,
+      "days_open": 4
+    },
+    {
+      "title": "System Administrator for Computing Qual (testing)",
+      "company": "Applied Materials - Israel",
+      "location": "Rehovot, Center District, Israel",
+      "bucket": "SysAdmin / NOC",
+      "stack": "",
+      "score": 0,
+      "needs_review": true,
+      "source": "linkedin",
+      "url": "https://il.linkedin.com/jobs/view/system-administrator-for-computing-qual-testing-at-applied-materials-israel-4484383440",
+      "first_seen_at": "2026-11-03",
+      "is_new_today": false,
+      "days_open": 59
+    },
+    {
+      "title": "IT Support Specialist – IT & AI Support",
+      "company": "Helfy",
+      "location": "Herzliya, Tel Aviv District, Israel",
+      "bucket": "Help Desk / IT Support",
+      "stack": "",
+      "score": 0,
+      "needs_review": true,
+      "source": "linkedin",
+      "url": "https://il.linkedin.com/jobs/view/it-support-specialist-%E2%80%93-it-ai-support-at-helfy-4493385462",
+      "first_seen_at": "2026-11-27",
+      "is_new_today": false,
+      "days_open": 35
+    },
+    {
+      "title": "IT Service Desk Specialist",
+      "company": "Papaya Global",
+      "location": "Herzliya, Tel Aviv District, Israel",
+      "bucket": "Help Desk / IT Support",
+      "stack": "",
+      "score": 0,
+      "needs_review": true,
+      "source": "linkedin",
+      "url": "https://il.linkedin.com/jobs/view/it-service-desk-specialist-at-papaya-global-4491394953",
+      "first_seen_at": "2026-11-27",
+      "is_new_today": false,
+      "days_open": 35
+    },
+    {
+      "title": "Information Technology Help Desk",
+      "company": "NeoTech Israel | ניאוטק ישראל",
+      "location": "Tel Aviv District, Israel",
+      "bucket": "Help Desk / IT Support",
+      "stack": "",
+      "score": 0,
+      "needs_review": true,
+      "source": "linkedin",
+      "url": "https://il.linkedin.com/jobs/view/information-technology-help-desk-at-neotech-israel-%D7%A0%D7%99%D7%90%D7%95%D7%98%D7%A7-%D7%99%D7%A9%D7%A8%D7%90%D7%9C-4503948913",
+      "first_seen_at": "2026-12-18",
+      "is_new_today": false,
+      "days_open": 14
+    },
+    {
+      "title": "Service Desk",
+      "company": "Crusoe",
+      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+      "bucket": "Help Desk / IT Support",
+      "stack": "",
+      "score": 0,
+      "needs_review": true,
+      "source": "linkedin",
+      "url": "https://il.linkedin.com/jobs/view/service-desk-at-crusoe-4483105693",
+      "first_seen_at": "2026-12-16",
+      "is_new_today": false,
+      "days_open": 16
+    },
+    {
+      "title": "Information Technology Support Engineer",
+      "company": "qb Systems ltd.",
+      "location": "Tel Aviv District, Israel",
+      "bucket": "Help Desk / IT Support",
+      "stack": "",
+      "score": 0,
+      "needs_review": true,
+      "source": "linkedin",
+      "url": "https://il.linkedin.com/jobs/view/information-technology-support-engineer-at-qb-systems-ltd-4501754809",
+      "first_seen_at": "2026-12-13",
+      "is_new_today": false,
+      "days_open": 19
+    },
+    {
+      "title": "Help Desk Specialist",
+      "company": "One Systems",
+      "location": "Tel Aviv District, Israel",
+      "bucket": "Help Desk / IT Support",
+      "stack": "",
+      "score": 0,
+      "needs_review": true,
+      "source": "linkedin",
+      "url": "https://il.linkedin.com/jobs/view/help-desk-specialist-at-one-systems-4505875603",
+      "first_seen_at": "2026-12-30",
+      "is_new_today": false,
+      "days_open": 2
+    },
+    {
+      "title": "לארגון ממשלתי דרוש/ה איש/אשת סיוע ותמיכה מנוסה",
+      "company": "John Bryce Solutions ג'ון ברייס פתרונות למידה",
+      "location": "א-זידאנה אל נסאסרה, South District, Israel",
+      "bucket": "Help Desk / IT Support",
+      "stack": "",
+      "score": 0,
+      "needs_review": true,
+      "source": "linkedin",
+      "url": "https://il.linkedin.com/jobs/view/%D7%9C%D7%90%D7%A8%D7%92%D7%95%D7%9F-%D7%9E%D7%9E%D7%A9%D7%9C%D7%AA%D7%99-%D7%93%D7%A8%D7%95%D7%A9-%D7%94-%D7%90%D7%99%D7%A9-%D7%90%D7%A9%D7%AA-%D7%A1%D7%99%D7%95%D7%A2-%D7%95%D7%AA%D7%9E%D7%99%D7%9B%D7%94-%D7%9E%D7%A0%D7%95%D7%A1%D7%94-at-john-bryce-solutions-%D7%92-%D7%95%D7%9F-%D7%91%D7%A8%D7%99%D7%99%D7%A1-%D7%A4%D7%AA%D7%A8%D7%95%D7%A0%D7%95%D7%AA-%D7%9C%D7%9E%D7%99%D7%93%D7%94-4492421560",
+      "first_seen_at": "2026-12-07",
+      "is_new_today": false,
+      "days_open": 25
+    },
+    {
+      "title": "Technical Support -Tier 1 (Fireberry)",
+      "company": "Priority Software",
+      "location": "Rosh HaAyin, Center District, Israel",
+      "bucket": "Help Desk / IT Support",
+      "stack": "",
+      "score": 0,
+      "needs_review": true,
+      "source": "linkedin",
+      "url": "https://il.linkedin.com/jobs/view/technical-support-tier-1-fireberry-at-priority-software-4505299809",
+      "first_seen_at": "2026-12-30",
+      "is_new_today": false,
+      "days_open": 2
+    },
+    {
+      "title": "Technical Support & IT Infrastructure Specialist (26246)",
+      "company": "Yael Group",
+      "location": "Tirat HaCarmel, Haifa District, Israel",
+      "bucket": "Help Desk / IT Support",
+      "stack": "",
+      "score": 0,
+      "needs_review": true,
+      "source": "linkedin",
+      "url": "https://il.linkedin.com/jobs/view/technical-support-it-infrastructure-specialist-26246-at-yael-group-4502897325",
+      "first_seen_at": "2026-12-30",
+      "is_new_today": false,
+      "days_open": 2
+    },
+    {
+      "title": "IT Support Technician | Security Clearance Required",
+      "company": "Confidentiel",
+      "location": "Center District, Israel",
+      "bucket": "Help Desk / IT Support",
+      "stack": "",
+      "score": 0,
+      "needs_review": true,
+      "source": "linkedin",
+      "url": "https://il.linkedin.com/jobs/view/it-support-technician-security-clearance-required-at-confidentiel-4505096580",
+      "first_seen_at": "2026-12-30",
+      "is_new_today": false,
+      "days_open": 2
+    },
+    {
+      "title": "IT Support Specialist",
+      "company": "Aidoc",
+      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+      "bucket": "Help Desk / IT Support",
+      "stack": "",
+      "score": 0,
+      "needs_review": true,
+      "source": "linkedin",
+      "url": "https://il.linkedin.com/jobs/view/it-support-specialist-at-aidoc-4503477793",
+      "first_seen_at": "2026-12-17",
+      "is_new_today": false,
+      "days_open": 15
+    },
+    {
+      "title": "IT Specialist",
+      "company": "Riverside",
+      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+      "bucket": "Help Desk / IT Support",
+      "stack": "",
+      "score": 0,
+      "needs_review": true,
+      "source": "linkedin",
+      "url": "https://il.linkedin.com/jobs/view/it-specialist-at-riverside-4494884910",
+      "first_seen_at": "2026-12-07",
+      "is_new_today": false,
+      "days_open": 25
+    },
+    {
+      "title": "אחראי/ת תמיכה טכנית ובקרה",
+      "company": "Commit",
+      "location": "Ramla, Center District, Israel",
+      "bucket": "Help Desk / IT Support",
+      "stack": "",
+      "score": 0,
+      "needs_review": true,
+      "source": "linkedin",
+      "url": "https://il.linkedin.com/jobs/view/%D7%90%D7%97%D7%A8%D7%90%D7%99-%D7%AA-%D7%AA%D7%9E%D7%99%D7%9B%D7%94-%D7%98%D7%9B%D7%A0%D7%99%D7%AA-%D7%95%D7%91%D7%A7%D7%A8%D7%94-at-commit-4505603244",
+      "first_seen_at": "2027-01-01",
       "is_new_today": true,
       "days_open": 0
     }
   ],
   "new_in_last_24h": [
     {
-      "title": "Advanced Systems Engineer",
-      "company": "Light & Wonder",
-      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-      "bucket": "SysAdmin / NOC",
-      "stack": "Linux, Python, Bash/Shell, AWS, Azure, Cloud (any), Terraform/IaC, Networking, Databases, Virtualization, Active Directory, Windows Server, Automation, Troubleshooting",
-      "score": 100,
-      "url": "https://il.linkedin.com/jobs/view/advanced-systems-engineer-at-light-wonder-4495807122",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "Advanced Systems Engineer",
-      "company": "SciPlay",
-      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-      "bucket": "SysAdmin / NOC",
-      "stack": "Linux, Python, Bash/Shell, AWS, Azure, Cloud (any), Terraform/IaC, Networking, Databases, Virtualization, Active Directory, Windows Server, Automation, Troubleshooting",
-      "score": 100,
-      "url": "https://il.linkedin.com/jobs/view/advanced-systems-engineer-at-sciplay-4495812414",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "2027 Software Dev Engineer Intern - Tel-Aviv, Israel",
-      "company": "Amazon",
-      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "Python, AWS, Cloud (any), CI/CD, Git, Networking, Monitoring, Troubleshooting",
-      "score": 70,
-      "url": "https://il.linkedin.com/jobs/view/2027-software-dev-engineer-intern-tel-aviv-israel-at-amazon-4485223435",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "Sr. Network Operations Engineer",
-      "company": "Harmonic",
-      "location": "Caesarea, Haifa District, Israel",
-      "bucket": "SysAdmin / NOC",
-      "stack": "Python, Bash/Shell, Azure, Cloud (any), Terraform/IaC, Networking, Monitoring, Automation, Troubleshooting",
-      "score": 68,
-      "url": "https://il.linkedin.com/jobs/view/sr-network-operations-engineer-at-harmonic-4494795960",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "Backend Intern",
-      "company": "Hewlett Packard Enterprise",
-      "location": "Herzliya, Tel Aviv District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "Linux, AWS, Azure, GCP, Cloud (any), Networking, Virtualization",
-      "score": 66,
-      "url": "https://il.linkedin.com/jobs/view/backend-intern-at-hewlett-packard-enterprise-4490617151",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "FY27 Intern - AI Research Intern, Hod Hasharon, Israel",
-      "company": "Qualcomm",
-      "location": "Hod HaSharon, Center District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "Linux, Python, Cloud (any), Git, Troubleshooting",
-      "score": 48,
-      "url": "https://il.linkedin.com/jobs/view/fy27-intern-ai-research-intern-hod-hasharon-israel-at-qualcomm-4506534769",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "ASIC Front End Validation Intern",
-      "company": "Sandisk",
-      "location": "Omer, South District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "Linux, Python, Git, Automation, Troubleshooting",
-      "score": 48,
-      "url": "https://il.linkedin.com/jobs/view/asic-front-end-validation-intern-at-sandisk-4489499880",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "Application Engineering Internship",
-      "company": "Synopsys Inc",
-      "location": "Raanana, Center District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "Linux, Python, Bash/Shell, Automation, Troubleshooting",
-      "score": 48,
-      "url": "https://il.linkedin.com/jobs/view/application-engineering-internship-at-synopsys-inc-4506342652",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "סטודנט.ית לצוות SecOps Core",
-      "company": "Elbit Systems Israel",
-      "location": "Haifa District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "Linux, Python, Bash/Shell, Networking",
-      "score": 44,
-      "url": "https://il.linkedin.com/jobs/view/%D7%A1%D7%98%D7%95%D7%93%D7%A0%D7%98-%D7%99%D7%AA-%D7%9C%D7%A6%D7%95%D7%95%D7%AA-secops-core-at-elbit-systems-israel-4498732428",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "WiFi System Test Intern",
-      "company": "Texas Instruments Europe",
-      "location": "Raanana, Center District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "Python, CI/CD, Automation",
-      "score": 30,
-      "url": "https://il.linkedin.com/jobs/view/wifi-system-test-intern-at-texas-instruments-europe-4501496735",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "Data Center Engineering Operations Technician - 2027 Internship, DCEO",
-      "company": "Amazon Web Services (AWS)",
-      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "AWS, Cloud (any), Networking, Automation, Troubleshooting",
-      "score": 30,
-      "url": "https://il.linkedin.com/jobs/view/data-center-engineering-operations-technician-2027-internship-dceo-at-amazon-web-services-aws-4502726999",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "Student Researcher, 2027",
-      "company": "Google",
-      "location": "Haifa District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "Python, GCP, Cloud (any)",
-      "score": 30,
-      "url": "https://il.linkedin.com/jobs/view/student-researcher-2027-at-google-4474287882",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "2027 Applied Scientist Internship – PhD, Amazon University Talent Acquisition",
-      "company": "Amazon Science",
-      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "AWS, Automation",
-      "score": 17,
-      "url": "https://il.linkedin.com/jobs/view/2027-applied-scientist-internship-%E2%80%93-phd-amazon-university-talent-acquisition-at-amazon-science-4497497378",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "2027 Applied Scientist Internship – Masters, Amazon University Talent Acquisition",
-      "company": "Amazon Science",
-      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "AWS, Automation",
-      "score": 17,
-      "url": "https://il.linkedin.com/jobs/view/2027-applied-scientist-internship-%E2%80%93-masters-amazon-university-talent-acquisition-at-amazon-science-4497485686",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "MS.c/Ph.D Process Engineering Intern, Camera Modules",
-      "company": "Apple",
-      "location": "Herzliya, Tel Aviv District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "Python, Troubleshooting",
-      "score": 17,
-      "url": "https://il.linkedin.com/jobs/view/ms-c-ph-d-process-engineering-intern-camera-modules-at-apple-4490570221",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "System Engineer",
-      "company": "Mentee Robotics",
-      "location": "Herzliya, Tel Aviv District, Israel",
-      "bucket": "SysAdmin / NOC",
-      "stack": "Python, Troubleshooting",
-      "score": 16,
-      "url": "https://il.linkedin.com/jobs/view/system-engineer-at-mentee-robotics-4503197525",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "Radar System Engineer",
-      "company": "Arbe",
-      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-      "bucket": "SysAdmin / NOC",
-      "stack": "Python, Troubleshooting",
-      "score": 16,
-      "url": "https://il.linkedin.com/jobs/view/radar-system-engineer-at-arbe-4426069692",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "Core Network Support Engineer",
-      "company": "Telit Cinterion",
-      "location": "Kfar Saba, Center District, Israel",
+      "title": "Junior IT Specialist",
+      "company": "Chargeflow",
+      "location": "Modiin-Maccabim-Reut, Center District, Israel",
       "bucket": "Help Desk / IT Support",
-      "stack": "Cloud (any), Networking, Monitoring, Troubleshooting",
-      "score": 13,
-      "url": "https://il.linkedin.com/jobs/view/core-network-support-engineer-at-telit-cinterion-4496898417",
-      "first_seen_at": "2026-12-31"
+      "stack": "Bash/Shell, Networking, Automation",
+      "score": 17,
+      "url": "https://il.linkedin.com/jobs/view/junior-it-specialist-at-chargeflow-4506538186",
+      "first_seen_at": "2027-01-01"
     },
     {
-      "title": "Networking Presales Support – Part time Internship",
-      "company": "Hewlett Packard Enterprise",
-      "location": "Raanana, Center District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "Cloud (any), Networking, Monitoring",
-      "score": 13,
-      "url": "https://il.linkedin.com/jobs/view/networking-presales-support-%E2%80%93-part-time-internship-at-hewlett-packard-enterprise-4490608351",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "סטודנט.ית חקר ביצועים",
-      "company": "Rafael Advanced Defense Systems",
-      "location": "Be'er Sheva, South District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "Python",
-      "score": 13,
-      "url": "https://il.linkedin.com/jobs/view/%D7%A1%D7%98%D7%95%D7%93%D7%A0%D7%98-%D7%99%D7%AA-%D7%97%D7%A7%D7%A8-%D7%91%D7%99%D7%A6%D7%95%D7%A2%D7%99%D7%9D-at-rafael-advanced-defense-systems-4501763790",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "System Administrator",
-      "company": "Ben Benjamin Technologies LTD (BBT)",
-      "location": "Bnei Brak, Tel Aviv District, Israel",
-      "bucket": "SysAdmin / NOC",
-      "stack": "Networking, Active Directory",
-      "score": 8,
-      "url": "https://il.linkedin.com/jobs/view/system-administrator-at-ben-benjamin-technologies-ltd-bbt-4505733672",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "Service Operations Administrator - Israel (Intern position)",
-      "company": "Sungrow Europe",
-      "location": "Petah Tikva, Center District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "Networking, Monitoring",
-      "score": 8,
-      "url": "https://il.linkedin.com/jobs/view/service-operations-administrator-israel-intern-position-at-sungrow-europe-4490438435",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "Student / Intern – Chip Design & Verification",
-      "company": "RAAAM Memory Technologies",
+      "title": "Information Technology Help Desk",
+      "company": "Btech",
       "location": "Center District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "Networking, Troubleshooting",
-      "score": 8,
-      "url": "https://il.linkedin.com/jobs/view/student-intern-%E2%80%93-chip-design-verification-at-raaam-memory-technologies-4505572766",
-      "first_seen_at": "2026-12-31"
+      "bucket": "Help Desk / IT Support",
+      "stack": "Troubleshooting",
+      "score": 3,
+      "url": "https://il.linkedin.com/jobs/view/information-technology-help-desk-at-btech-4505760283",
+      "first_seen_at": "2027-01-01"
     },
     {
-      "title": "Security Research Internship Opportunities",
-      "company": "Microsoft",
-      "location": "Herzliya, Tel Aviv District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "Cloud (any), Automation",
-      "score": 8,
-      "url": "https://il.linkedin.com/jobs/view/security-research-internship-opportunities-at-microsoft-4480909022",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "System Administrator – Triple C",
-      "company": "Triple C",
-      "location": "Petah Tikva, Center District, Israel",
-      "bucket": "SysAdmin / NOC",
-      "stack": "Virtualization",
-      "score": 4,
-      "url": "https://il.linkedin.com/jobs/view/system-administrator-%E2%80%93-triple-c-at-triple-c-4466253464",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "Student Signal and Power Integrity Engineer",
-      "company": "Altera",
-      "location": "Jerusalem District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "Cloud (any)",
-      "score": 4,
-      "url": "https://il.linkedin.com/jobs/view/student-signal-and-power-integrity-engineer-at-altera-4441964722",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "סטודנט.ית מיישם.ת הגנת הסייבר",
-      "company": "Elbit Systems Israel",
-      "location": "Ramat HaSharon, Tel Aviv District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "Networking",
-      "score": 4,
-      "url": "https://il.linkedin.com/jobs/view/%D7%A1%D7%98%D7%95%D7%93%D7%A0%D7%98-%D7%99%D7%AA-%D7%9E%D7%99%D7%99%D7%A9%D7%9D-%D7%AA-%D7%94%D7%92%D7%A0%D7%AA-%D7%94%D7%A1%D7%99%D7%99%D7%91%D7%A8-at-elbit-systems-israel-4501152795",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "Technical Support Tier 2 (Fireberry)",
-      "company": "Priority Software",
+      "title": "Network Operations Center-2827",
+      "company": "Partner",
       "location": "Rosh HaAyin, Center District, Israel",
+      "bucket": "SysAdmin / NOC",
+      "stack": "",
+      "score": 0,
+      "url": "https://il.linkedin.com/jobs/view/network-operations-center-2827-at-partner-4504415982",
+      "first_seen_at": "2027-01-01"
+    },
+    {
+      "title": "אחראי/ת תמיכה טכנית ובקרה",
+      "company": "Commit",
+      "location": "Ramla, Center District, Israel",
       "bucket": "Help Desk / IT Support",
       "stack": "",
       "score": 0,
-      "url": "https://il.linkedin.com/jobs/view/technical-support-tier-2-fireberry-at-priority-software-4503108909",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "Technical Support Specialist",
-      "company": "PayPlus - The Future of Payments & Commerce",
-      "location": "Holon, Tel Aviv District, Israel",
-      "bucket": "Help Desk / IT Support",
-      "stack": "",
-      "score": 0,
-      "url": "https://il.linkedin.com/jobs/view/technical-support-specialist-at-payplus-the-future-of-payments-commerce-4504447071",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "System Engineer (Defense)",
-      "company": "mPrest",
-      "location": "Petah Tikva, Center District, Israel",
-      "bucket": "SysAdmin / NOC",
-      "stack": "",
-      "score": 0,
-      "url": "https://il.linkedin.com/jobs/view/system-engineer-defense-at-mprest-4502837169",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "Solutions System Engineer",
-      "company": "BIRD Aerosystems",
-      "location": "Herzliya, Tel Aviv District, Israel",
-      "bucket": "SysAdmin / NOC",
-      "stack": "",
-      "score": 0,
-      "url": "https://il.linkedin.com/jobs/view/solutions-system-engineer-at-bird-aerosystems-4442525344",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "Electronic System Engineer",
-      "company": "Yael Korentec Technologies",
-      "location": "Netanya, Center District, Israel",
-      "bucket": "SysAdmin / NOC",
-      "stack": "",
-      "score": 0,
-      "url": "https://il.linkedin.com/jobs/view/electronic-system-engineer-at-yael-korentec-technologies-4506155610",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "System Engineer",
-      "company": "TriEye",
-      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-      "bucket": "SysAdmin / NOC",
-      "stack": "",
-      "score": 0,
-      "url": "https://il.linkedin.com/jobs/view/system-engineer-at-trieye-4458737673",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "System Engineer",
-      "company": "Orbit Communication Systems",
-      "location": "Netanya, Center District, Israel",
-      "bucket": "SysAdmin / NOC",
-      "stack": "",
-      "score": 0,
-      "url": "https://il.linkedin.com/jobs/view/system-engineer-at-orbit-communication-systems-4490220511",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "דרוש/ה System Administrator לתפקיד בכיר! 🚀",
-      "company": "AGAS",
-      "location": "Center District, Israel",
-      "bucket": "SysAdmin / NOC",
-      "stack": "",
-      "score": 0,
-      "url": "https://il.linkedin.com/jobs/view/%D7%93%D7%A8%D7%95%D7%A9-%D7%94-system-administrator-%D7%9C%D7%AA%D7%A4%D7%A7%D7%99%D7%93-%D7%91%D7%9B%D7%99%D7%A8%21-%F0%9F%9A%80-at-agas-4505739300",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "System Administrator",
-      "company": "IAI - Israel Aerospace Industries",
-      "location": "Ashdod, South District, Israel",
-      "bucket": "SysAdmin / NOC",
-      "stack": "",
-      "score": 0,
-      "url": "https://il.linkedin.com/jobs/view/system-administrator-at-iai-israel-aerospace-industries-4399105085",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "DevOps SW Engineer for WiFi & MCU System-on-Chip Hardware Development Group Intern",
-      "company": "Texas Instruments Europe",
-      "location": "Raanana, Center District, Israel",
-      "bucket": "Junior DevOps",
-      "stack": "",
-      "score": 0,
-      "url": "https://il.linkedin.com/jobs/view/devops-sw-engineer-for-wifi-mcu-system-on-chip-hardware-development-group-intern-at-texas-instruments-europe-4495046153",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "2027 Software Dev Engineer Intern - Haifa, Israel",
-      "company": "Amazon",
-      "location": "Haifa, Haifa District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "",
-      "score": 0,
-      "url": "https://il.linkedin.com/jobs/view/2027-software-dev-engineer-intern-haifa-israel-at-amazon-4485222436",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "NOC - Student Position",
-      "company": "Rapyd",
-      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-      "bucket": "SysAdmin / NOC",
-      "stack": "",
-      "score": 0,
-      "url": "https://il.linkedin.com/jobs/view/noc-student-position-at-rapyd-4502413602",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "GPU Software Engineering Intern – Product Integration",
-      "company": "Arm",
-      "location": "Raanana, Center District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "",
-      "score": 0,
-      "url": "https://il.linkedin.com/jobs/view/gpu-software-engineering-intern-%E2%80%93-product-integration-at-arm-4499687220",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "Student Software Engineer- Storage Virtualization",
-      "company": "Zadara",
-      "location": "Yokneam Ilit, North District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "",
-      "score": 0,
-      "url": "https://il.linkedin.com/jobs/view/student-software-engineer-storage-virtualization-at-zadara-4504821406",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "BackEnd Engineer intern - Trust & Safety",
-      "company": "Intuit",
-      "location": "Petah Tikva, Center District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "",
-      "score": 0,
-      "url": "https://il.linkedin.com/jobs/view/backend-engineer-intern-trust-safety-at-intuit-4504658245",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "AI engineer intern",
-      "company": "Marvell Technology",
-      "location": "Petah Tikva, Center District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "",
-      "score": 0,
-      "url": "https://il.linkedin.com/jobs/view/ai-engineer-intern-at-marvell-technology-4503112421",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "DirectX Intern Developer",
-      "company": "Arm",
-      "location": "Raanana, Center District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "",
-      "score": 0,
-      "url": "https://il.linkedin.com/jobs/view/directx-intern-developer-at-arm-4498678031",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "Design Verification- Intern",
-      "company": "Marvell Technology",
-      "location": "Petah Tikva, Center District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "",
-      "score": 0,
-      "url": "https://il.linkedin.com/jobs/view/design-verification-intern-at-marvell-technology-4476461344",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "Practical Engineering Student - Kiryat Gat",
-      "company": "Intel",
-      "location": "Kiryat Gat, South District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "",
-      "score": 0,
-      "url": "https://il.linkedin.com/jobs/view/practical-engineering-student-kiryat-gat-at-intel-4471538512",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "6-Month Internship – Trading, Tel Aviv",
-      "company": "Brevan Howard",
-      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "",
-      "score": 0,
-      "url": "https://il.linkedin.com/jobs/view/6-month-internship-%E2%80%93-trading-tel-aviv-at-brevan-howard-4485388423",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "Practical Engineering Student Working in Shifts - Kiryat Gat",
-      "company": "Intel",
-      "location": "Kiryat Gat, South District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "",
-      "score": 0,
-      "url": "https://il.linkedin.com/jobs/view/practical-engineering-student-working-in-shifts-kiryat-gat-at-intel-4494335116",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "Data Science INTERN",
-      "company": "Microsoft",
-      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "",
-      "score": 0,
-      "url": "https://il.linkedin.com/jobs/view/data-science-intern-at-microsoft-4486883716",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "NOC Operator | Student Position",
-      "company": "Log-On Software",
-      "location": "Center District, Israel",
-      "bucket": "SysAdmin / NOC",
-      "stack": "",
-      "score": 0,
-      "url": "https://il.linkedin.com/jobs/view/noc-operator-student-position-at-log-on-software-4504744060",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "Co-op Student",
-      "company": "Nalco Water, An Ecolab Company",
-      "location": "Tel Aviv District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "",
-      "score": 0,
-      "url": "https://il.linkedin.com/jobs/view/co-op-student-at-nalco-water-an-ecolab-company-4495187514",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "AI Science Intern",
-      "company": "Intuit",
-      "location": "Petah Tikva, Center District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "",
-      "score": 0,
-      "url": "https://il.linkedin.com/jobs/view/ai-science-intern-at-intuit-4504648711",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "Service Coordinator- Israel- Graduate Program",
-      "company": "Sungrow Europe",
-      "location": "Petah Tikva, Center District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "",
-      "score": 0,
-      "url": "https://il.linkedin.com/jobs/view/service-coordinator-israel-graduate-program-at-sungrow-europe-4502661958",
-      "first_seen_at": "2026-12-31"
+      "url": "https://il.linkedin.com/jobs/view/%D7%90%D7%97%D7%A8%D7%90%D7%99-%D7%AA-%D7%AA%D7%9E%D7%99%D7%9B%D7%94-%D7%98%D7%9B%D7%A0%D7%99%D7%AA-%D7%95%D7%91%D7%A7%D7%A8%D7%94-at-commit-4505603244",
+      "first_seen_at": "2027-01-01"
     }
   ],
   "new_in_last_7d": [
-    {
-      "title": "Advanced Systems Engineer",
-      "company": "Light & Wonder",
-      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-      "bucket": "SysAdmin / NOC",
-      "stack": "Linux, Python, Bash/Shell, AWS, Azure, Cloud (any), Terraform/IaC, Networking, Databases, Virtualization, Active Directory, Windows Server, Automation, Troubleshooting",
-      "score": 100,
-      "url": "https://il.linkedin.com/jobs/view/advanced-systems-engineer-at-light-wonder-4495807122",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "Advanced Systems Engineer",
-      "company": "SciPlay",
-      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-      "bucket": "SysAdmin / NOC",
-      "stack": "Linux, Python, Bash/Shell, AWS, Azure, Cloud (any), Terraform/IaC, Networking, Databases, Virtualization, Active Directory, Windows Server, Automation, Troubleshooting",
-      "score": 100,
-      "url": "https://il.linkedin.com/jobs/view/advanced-systems-engineer-at-sciplay-4495812414",
-      "first_seen_at": "2026-12-31"
-    },
     {
       "title": "IT System Engineer",
       "company": "Torq",
@@ -2110,26 +1052,6 @@
       "first_seen_at": "2026-12-29"
     },
     {
-      "title": "System Administrator AI Infrastructure",
-      "company": "Ogen MedTech HR",
-      "location": "Beit Shemesh, Jerusalem District, Israel",
-      "bucket": "SysAdmin / NOC",
-      "stack": "Linux, Python, Bash/Shell, Azure, Docker, Monitoring, Virtualization, Active Directory, Automation",
-      "score": 76,
-      "url": "https://il.linkedin.com/jobs/view/system-administrator-ai-infrastructure-at-ogen-medtech-hr-4504216468",
-      "first_seen_at": "2026-12-25"
-    },
-    {
-      "title": "2027 Software Dev Engineer Intern - Tel-Aviv, Israel",
-      "company": "Amazon",
-      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "Python, AWS, Cloud (any), CI/CD, Git, Networking, Monitoring, Troubleshooting",
-      "score": 70,
-      "url": "https://il.linkedin.com/jobs/view/2027-software-dev-engineer-intern-tel-aviv-israel-at-amazon-4485223435",
-      "first_seen_at": "2026-12-31"
-    },
-    {
       "title": "Sr. Network Operations Engineer",
       "company": "Harmonic",
       "location": "Caesarea, Haifa District, Israel",
@@ -2140,94 +1062,24 @@
       "first_seen_at": "2026-12-31"
     },
     {
-      "title": "Backend Intern",
-      "company": "Hewlett Packard Enterprise",
-      "location": "Herzliya, Tel Aviv District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "Linux, AWS, Azure, GCP, Cloud (any), Networking, Virtualization",
-      "score": 66,
-      "url": "https://il.linkedin.com/jobs/view/backend-intern-at-hewlett-packard-enterprise-4490617151",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "FY27 Intern - AI Research Intern, Hod Hasharon, Israel",
-      "company": "Qualcomm",
-      "location": "Hod HaSharon, Center District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "Linux, Python, Cloud (any), Git, Troubleshooting",
-      "score": 48,
-      "url": "https://il.linkedin.com/jobs/view/fy27-intern-ai-research-intern-hod-hasharon-israel-at-qualcomm-4506534769",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "ASIC Front End Validation Intern",
-      "company": "Sandisk",
-      "location": "Omer, South District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "Linux, Python, Git, Automation, Troubleshooting",
-      "score": 48,
-      "url": "https://il.linkedin.com/jobs/view/asic-front-end-validation-intern-at-sandisk-4489499880",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "Application Engineering Internship",
-      "company": "Synopsys Inc",
-      "location": "Raanana, Center District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "Linux, Python, Bash/Shell, Automation, Troubleshooting",
-      "score": 48,
-      "url": "https://il.linkedin.com/jobs/view/application-engineering-internship-at-synopsys-inc-4506342652",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "סטודנט.ית לצוות SecOps Core",
-      "company": "Elbit Systems Israel",
-      "location": "Haifa District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "Linux, Python, Bash/Shell, Networking",
-      "score": 44,
-      "url": "https://il.linkedin.com/jobs/view/%D7%A1%D7%98%D7%95%D7%93%D7%A0%D7%98-%D7%99%D7%AA-%D7%9C%D7%A6%D7%95%D7%95%D7%AA-secops-core-at-elbit-systems-israel-4498732428",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "WiFi System Test Intern",
-      "company": "Texas Instruments Europe",
-      "location": "Raanana, Center District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "Python, CI/CD, Automation",
-      "score": 30,
-      "url": "https://il.linkedin.com/jobs/view/wifi-system-test-intern-at-texas-instruments-europe-4501496735",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "Data Center Engineering Operations Technician - 2027 Internship, DCEO",
-      "company": "Amazon Web Services (AWS)",
-      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "AWS, Cloud (any), Networking, Automation, Troubleshooting",
-      "score": 30,
-      "url": "https://il.linkedin.com/jobs/view/data-center-engineering-operations-technician-2027-internship-dceo-at-amazon-web-services-aws-4502726999",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "Student Researcher, 2027",
-      "company": "Google",
-      "location": "Haifa District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "Python, GCP, Cloud (any)",
-      "score": 30,
-      "url": "https://il.linkedin.com/jobs/view/student-researcher-2027-at-google-4474287882",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "System Administrator - IT Infrastructure & Linux",
-      "company": "Dialog",
+      "title": "IT Support Specialist",
+      "company": "CloudZone",
       "location": "Tel Aviv District, Israel",
-      "bucket": "SysAdmin / NOC",
-      "stack": "Linux, Virtualization, Active Directory, Troubleshooting",
-      "score": 24,
-      "url": "https://il.linkedin.com/jobs/view/system-administrator-it-infrastructure-linux-at-dialog-4504788418",
-      "first_seen_at": "2026-12-28"
+      "bucket": "Help Desk / IT Support",
+      "stack": "Python, Bash/Shell, AWS, Azure, GCP, Cloud (any), Automation, Troubleshooting",
+      "score": 61,
+      "url": "https://il.linkedin.com/jobs/view/it-support-specialist-at-cloudzone-4505170706",
+      "first_seen_at": "2026-12-30"
+    },
+    {
+      "title": "IT Support Engineer",
+      "company": "Base44",
+      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+      "bucket": "Help Desk / IT Support",
+      "stack": "Linux, AWS, Azure, GCP, Cloud (any), Git, Active Directory, Troubleshooting",
+      "score": 61,
+      "url": "https://il.linkedin.com/jobs/view/it-support-engineer-at-base44-4506632656",
+      "first_seen_at": "2026-12-30"
     },
     {
       "title": "IT Specialist",
@@ -2240,54 +1092,14 @@
       "first_seen_at": "2026-12-28"
     },
     {
-      "title": "2027 Applied Scientist Internship – PhD, Amazon University Talent Acquisition",
-      "company": "Amazon Science",
-      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "AWS, Automation",
+      "title": "Junior IT Specialist",
+      "company": "Chargeflow",
+      "location": "Modiin-Maccabim-Reut, Center District, Israel",
+      "bucket": "Help Desk / IT Support",
+      "stack": "Bash/Shell, Networking, Automation",
       "score": 17,
-      "url": "https://il.linkedin.com/jobs/view/2027-applied-scientist-internship-%E2%80%93-phd-amazon-university-talent-acquisition-at-amazon-science-4497497378",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "2027 Applied Scientist Internship – Masters, Amazon University Talent Acquisition",
-      "company": "Amazon Science",
-      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "AWS, Automation",
-      "score": 17,
-      "url": "https://il.linkedin.com/jobs/view/2027-applied-scientist-internship-%E2%80%93-masters-amazon-university-talent-acquisition-at-amazon-science-4497485686",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "MS.c/Ph.D Process Engineering Intern, Camera Modules",
-      "company": "Apple",
-      "location": "Herzliya, Tel Aviv District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "Python, Troubleshooting",
-      "score": 17,
-      "url": "https://il.linkedin.com/jobs/view/ms-c-ph-d-process-engineering-intern-camera-modules-at-apple-4490570221",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "System Engineer",
-      "company": "Mentee Robotics",
-      "location": "Herzliya, Tel Aviv District, Israel",
-      "bucket": "SysAdmin / NOC",
-      "stack": "Python, Troubleshooting",
-      "score": 16,
-      "url": "https://il.linkedin.com/jobs/view/system-engineer-at-mentee-robotics-4503197525",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "Radar System Engineer",
-      "company": "Arbe",
-      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-      "bucket": "SysAdmin / NOC",
-      "stack": "Python, Troubleshooting",
-      "score": 16,
-      "url": "https://il.linkedin.com/jobs/view/radar-system-engineer-at-arbe-4426069692",
-      "first_seen_at": "2026-12-31"
+      "url": "https://il.linkedin.com/jobs/view/junior-it-specialist-at-chargeflow-4506538186",
+      "first_seen_at": "2027-01-01"
     },
     {
       "title": "Core Network Support Engineer",
@@ -2300,123 +1112,83 @@
       "first_seen_at": "2026-12-31"
     },
     {
-      "title": "Networking Presales Support – Part time Internship",
-      "company": "Hewlett Packard Enterprise",
-      "location": "Raanana, Center District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "Cloud (any), Networking, Monitoring",
-      "score": 13,
-      "url": "https://il.linkedin.com/jobs/view/networking-presales-support-%E2%80%93-part-time-internship-at-hewlett-packard-enterprise-4490608351",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "סטודנט.ית חקר ביצועים",
-      "company": "Rafael Advanced Defense Systems",
-      "location": "Be'er Sheva, South District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "Python",
-      "score": 13,
-      "url": "https://il.linkedin.com/jobs/view/%D7%A1%D7%98%D7%95%D7%93%D7%A0%D7%98-%D7%99%D7%AA-%D7%97%D7%A7%D7%A8-%D7%91%D7%99%D7%A6%D7%95%D7%A2%D7%99%D7%9D-at-rafael-advanced-defense-systems-4501763790",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "Help Desk / IT Support Tier 1",
-      "company": "Webox LTD",
-      "location": "Petah Tikva, Center District, Israel",
+      "title": "Help Desk Specialist",
+      "company": "Experis Israel",
+      "location": "Ashdod, South District, Israel",
       "bucket": "Help Desk / IT Support",
-      "stack": "Cloud (any), Networking, Active Directory",
+      "stack": "Networking, Active Directory, Troubleshooting",
       "score": 10,
-      "url": "https://il.linkedin.com/jobs/view/help-desk-it-support-tier-1-at-webox-ltd-4504211974",
-      "first_seen_at": "2026-12-25"
-    },
-    {
-      "title": "System Administrator",
-      "company": "Ben Benjamin Technologies LTD (BBT)",
-      "location": "Bnei Brak, Tel Aviv District, Israel",
-      "bucket": "SysAdmin / NOC",
-      "stack": "Networking, Active Directory",
-      "score": 8,
-      "url": "https://il.linkedin.com/jobs/view/system-administrator-at-ben-benjamin-technologies-ltd-bbt-4505733672",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "Service Operations Administrator - Israel (Intern position)",
-      "company": "Sungrow Europe",
-      "location": "Petah Tikva, Center District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "Networking, Monitoring",
-      "score": 8,
-      "url": "https://il.linkedin.com/jobs/view/service-operations-administrator-israel-intern-position-at-sungrow-europe-4490438435",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "Student / Intern – Chip Design & Verification",
-      "company": "RAAAM Memory Technologies",
-      "location": "Center District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "Networking, Troubleshooting",
-      "score": 8,
-      "url": "https://il.linkedin.com/jobs/view/student-intern-%E2%80%93-chip-design-verification-at-raaam-memory-technologies-4505572766",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "Security Research Internship Opportunities",
-      "company": "Microsoft",
-      "location": "Herzliya, Tel Aviv District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "Cloud (any), Automation",
-      "score": 8,
-      "url": "https://il.linkedin.com/jobs/view/security-research-internship-opportunities-at-microsoft-4480909022",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "Microsoft System Engineer",
-      "company": "COMDA",
-      "location": "Tel Aviv District, Israel",
-      "bucket": "SysAdmin / NOC",
-      "stack": "Active Directory",
-      "score": 4,
-      "url": "https://il.linkedin.com/jobs/view/microsoft-system-engineer-at-comda-4505075577",
+      "url": "https://il.linkedin.com/jobs/view/help-desk-specialist-at-experis-israel-4505002019",
       "first_seen_at": "2026-12-30"
     },
     {
-      "title": "System Administrator – Triple C",
-      "company": "Triple C",
-      "location": "Petah Tikva, Center District, Israel",
+      "title": "Information Technology Help Desk",
+      "company": "Btech",
+      "location": "Center District, Israel",
+      "bucket": "Help Desk / IT Support",
+      "stack": "Troubleshooting",
+      "score": 3,
+      "url": "https://il.linkedin.com/jobs/view/information-technology-help-desk-at-btech-4505760283",
+      "first_seen_at": "2027-01-01"
+    },
+    {
+      "title": "IT Specialist",
+      "company": "Peak Innovation",
+      "location": "Center District, Israel",
+      "bucket": "Help Desk / IT Support",
+      "stack": "Active Directory",
+      "score": 3,
+      "url": "https://il.linkedin.com/jobs/view/it-specialist-at-peak-innovation-4502892947",
+      "first_seen_at": "2026-12-30"
+    },
+    {
+      "title": "Network Operations Center-2827",
+      "company": "Partner",
+      "location": "Rosh HaAyin, Center District, Israel",
       "bucket": "SysAdmin / NOC",
-      "stack": "Virtualization",
-      "score": 4,
-      "url": "https://il.linkedin.com/jobs/view/system-administrator-%E2%80%93-triple-c-at-triple-c-4466253464",
-      "first_seen_at": "2026-12-31"
+      "stack": "",
+      "score": 0,
+      "url": "https://il.linkedin.com/jobs/view/network-operations-center-2827-at-partner-4504415982",
+      "first_seen_at": "2027-01-01"
     },
     {
-      "title": "Student Signal and Power Integrity Engineer",
-      "company": "Altera",
-      "location": "Jerusalem District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "Cloud (any)",
-      "score": 4,
-      "url": "https://il.linkedin.com/jobs/view/student-signal-and-power-integrity-engineer-at-altera-4441964722",
-      "first_seen_at": "2026-12-31"
+      "title": "System Administrator - IT Infrastructure & Linux",
+      "company": "Dialog",
+      "location": "Tel Aviv District, Israel",
+      "bucket": "SysAdmin / NOC",
+      "stack": "",
+      "score": 0,
+      "url": "https://il.linkedin.com/jobs/view/system-administrator-it-infrastructure-linux-at-dialog-4504788418",
+      "first_seen_at": "2026-12-28"
     },
     {
-      "title": "סטודנט.ית מיישם.ת הגנת הסייבר",
-      "company": "Elbit Systems Israel",
-      "location": "Ramat HaSharon, Tel Aviv District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "Networking",
-      "score": 4,
-      "url": "https://il.linkedin.com/jobs/view/%D7%A1%D7%98%D7%95%D7%93%D7%A0%D7%98-%D7%99%D7%AA-%D7%9E%D7%99%D7%99%D7%A9%D7%9D-%D7%AA-%D7%94%D7%92%D7%A0%D7%AA-%D7%94%D7%A1%D7%99%D7%99%D7%91%D7%A8-at-elbit-systems-israel-4501152795",
-      "first_seen_at": "2026-12-31"
+      "title": "Help Desk Specialist",
+      "company": "One Systems",
+      "location": "Tel Aviv District, Israel",
+      "bucket": "Help Desk / IT Support",
+      "stack": "",
+      "score": 0,
+      "url": "https://il.linkedin.com/jobs/view/help-desk-specialist-at-one-systems-4505875603",
+      "first_seen_at": "2026-12-30"
     },
     {
       "title": "Technical Support -Tier 1 (Fireberry)",
       "company": "Priority Software",
       "location": "Rosh HaAyin, Center District, Israel",
       "bucket": "Help Desk / IT Support",
-      "stack": "Troubleshooting",
-      "score": 3,
+      "stack": "",
+      "score": 0,
       "url": "https://il.linkedin.com/jobs/view/technical-support-tier-1-fireberry-at-priority-software-4505299809",
+      "first_seen_at": "2026-12-30"
+    },
+    {
+      "title": "Technical Support & IT Infrastructure Specialist (26246)",
+      "company": "Yael Group",
+      "location": "Tirat HaCarmel, Haifa District, Israel",
+      "bucket": "Help Desk / IT Support",
+      "stack": "",
+      "score": 0,
+      "url": "https://il.linkedin.com/jobs/view/technical-support-it-infrastructure-specialist-26246-at-yael-group-4502897325",
       "first_seen_at": "2026-12-30"
     },
     {
@@ -2430,264 +1202,14 @@
       "first_seen_at": "2026-12-30"
     },
     {
-      "title": "Technical Support Tier 2 (Fireberry)",
-      "company": "Priority Software",
-      "location": "Rosh HaAyin, Center District, Israel",
+      "title": "אחראי/ת תמיכה טכנית ובקרה",
+      "company": "Commit",
+      "location": "Ramla, Center District, Israel",
       "bucket": "Help Desk / IT Support",
       "stack": "",
       "score": 0,
-      "url": "https://il.linkedin.com/jobs/view/technical-support-tier-2-fireberry-at-priority-software-4503108909",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "Technical Support Specialist",
-      "company": "PayPlus - The Future of Payments & Commerce",
-      "location": "Holon, Tel Aviv District, Israel",
-      "bucket": "Help Desk / IT Support",
-      "stack": "",
-      "score": 0,
-      "url": "https://il.linkedin.com/jobs/view/technical-support-specialist-at-payplus-the-future-of-payments-commerce-4504447071",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "System Engineer (Defense)",
-      "company": "mPrest",
-      "location": "Petah Tikva, Center District, Israel",
-      "bucket": "SysAdmin / NOC",
-      "stack": "",
-      "score": 0,
-      "url": "https://il.linkedin.com/jobs/view/system-engineer-defense-at-mprest-4502837169",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "Solutions System Engineer",
-      "company": "BIRD Aerosystems",
-      "location": "Herzliya, Tel Aviv District, Israel",
-      "bucket": "SysAdmin / NOC",
-      "stack": "",
-      "score": 0,
-      "url": "https://il.linkedin.com/jobs/view/solutions-system-engineer-at-bird-aerosystems-4442525344",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "Electronic System Engineer",
-      "company": "Yael Korentec Technologies",
-      "location": "Netanya, Center District, Israel",
-      "bucket": "SysAdmin / NOC",
-      "stack": "",
-      "score": 0,
-      "url": "https://il.linkedin.com/jobs/view/electronic-system-engineer-at-yael-korentec-technologies-4506155610",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "System Engineer",
-      "company": "TriEye",
-      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-      "bucket": "SysAdmin / NOC",
-      "stack": "",
-      "score": 0,
-      "url": "https://il.linkedin.com/jobs/view/system-engineer-at-trieye-4458737673",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "System Engineer",
-      "company": "Orbit Communication Systems",
-      "location": "Netanya, Center District, Israel",
-      "bucket": "SysAdmin / NOC",
-      "stack": "",
-      "score": 0,
-      "url": "https://il.linkedin.com/jobs/view/system-engineer-at-orbit-communication-systems-4490220511",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "דרוש/ה System Administrator לתפקיד בכיר! 🚀",
-      "company": "AGAS",
-      "location": "Center District, Israel",
-      "bucket": "SysAdmin / NOC",
-      "stack": "",
-      "score": 0,
-      "url": "https://il.linkedin.com/jobs/view/%D7%93%D7%A8%D7%95%D7%A9-%D7%94-system-administrator-%D7%9C%D7%AA%D7%A4%D7%A7%D7%99%D7%93-%D7%91%D7%9B%D7%99%D7%A8%21-%F0%9F%9A%80-at-agas-4505739300",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "System Administrator",
-      "company": "IAI - Israel Aerospace Industries",
-      "location": "Ashdod, South District, Israel",
-      "bucket": "SysAdmin / NOC",
-      "stack": "",
-      "score": 0,
-      "url": "https://il.linkedin.com/jobs/view/system-administrator-at-iai-israel-aerospace-industries-4399105085",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "DevOps SW Engineer for WiFi & MCU System-on-Chip Hardware Development Group Intern",
-      "company": "Texas Instruments Europe",
-      "location": "Raanana, Center District, Israel",
-      "bucket": "Junior DevOps",
-      "stack": "",
-      "score": 0,
-      "url": "https://il.linkedin.com/jobs/view/devops-sw-engineer-for-wifi-mcu-system-on-chip-hardware-development-group-intern-at-texas-instruments-europe-4495046153",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "2027 Software Dev Engineer Intern - Haifa, Israel",
-      "company": "Amazon",
-      "location": "Haifa, Haifa District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "",
-      "score": 0,
-      "url": "https://il.linkedin.com/jobs/view/2027-software-dev-engineer-intern-haifa-israel-at-amazon-4485222436",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "NOC - Student Position",
-      "company": "Rapyd",
-      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-      "bucket": "SysAdmin / NOC",
-      "stack": "",
-      "score": 0,
-      "url": "https://il.linkedin.com/jobs/view/noc-student-position-at-rapyd-4502413602",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "GPU Software Engineering Intern – Product Integration",
-      "company": "Arm",
-      "location": "Raanana, Center District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "",
-      "score": 0,
-      "url": "https://il.linkedin.com/jobs/view/gpu-software-engineering-intern-%E2%80%93-product-integration-at-arm-4499687220",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "Student Software Engineer- Storage Virtualization",
-      "company": "Zadara",
-      "location": "Yokneam Ilit, North District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "",
-      "score": 0,
-      "url": "https://il.linkedin.com/jobs/view/student-software-engineer-storage-virtualization-at-zadara-4504821406",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "BackEnd Engineer intern - Trust & Safety",
-      "company": "Intuit",
-      "location": "Petah Tikva, Center District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "",
-      "score": 0,
-      "url": "https://il.linkedin.com/jobs/view/backend-engineer-intern-trust-safety-at-intuit-4504658245",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "AI engineer intern",
-      "company": "Marvell Technology",
-      "location": "Petah Tikva, Center District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "",
-      "score": 0,
-      "url": "https://il.linkedin.com/jobs/view/ai-engineer-intern-at-marvell-technology-4503112421",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "DirectX Intern Developer",
-      "company": "Arm",
-      "location": "Raanana, Center District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "",
-      "score": 0,
-      "url": "https://il.linkedin.com/jobs/view/directx-intern-developer-at-arm-4498678031",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "Design Verification- Intern",
-      "company": "Marvell Technology",
-      "location": "Petah Tikva, Center District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "",
-      "score": 0,
-      "url": "https://il.linkedin.com/jobs/view/design-verification-intern-at-marvell-technology-4476461344",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "Practical Engineering Student - Kiryat Gat",
-      "company": "Intel",
-      "location": "Kiryat Gat, South District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "",
-      "score": 0,
-      "url": "https://il.linkedin.com/jobs/view/practical-engineering-student-kiryat-gat-at-intel-4471538512",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "6-Month Internship – Trading, Tel Aviv",
-      "company": "Brevan Howard",
-      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "",
-      "score": 0,
-      "url": "https://il.linkedin.com/jobs/view/6-month-internship-%E2%80%93-trading-tel-aviv-at-brevan-howard-4485388423",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "Practical Engineering Student Working in Shifts - Kiryat Gat",
-      "company": "Intel",
-      "location": "Kiryat Gat, South District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "",
-      "score": 0,
-      "url": "https://il.linkedin.com/jobs/view/practical-engineering-student-working-in-shifts-kiryat-gat-at-intel-4494335116",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "Data Science INTERN",
-      "company": "Microsoft",
-      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "",
-      "score": 0,
-      "url": "https://il.linkedin.com/jobs/view/data-science-intern-at-microsoft-4486883716",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "NOC Operator | Student Position",
-      "company": "Log-On Software",
-      "location": "Center District, Israel",
-      "bucket": "SysAdmin / NOC",
-      "stack": "",
-      "score": 0,
-      "url": "https://il.linkedin.com/jobs/view/noc-operator-student-position-at-log-on-software-4504744060",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "Co-op Student",
-      "company": "Nalco Water, An Ecolab Company",
-      "location": "Tel Aviv District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "",
-      "score": 0,
-      "url": "https://il.linkedin.com/jobs/view/co-op-student-at-nalco-water-an-ecolab-company-4495187514",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "AI Science Intern",
-      "company": "Intuit",
-      "location": "Petah Tikva, Center District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "",
-      "score": 0,
-      "url": "https://il.linkedin.com/jobs/view/ai-science-intern-at-intuit-4504648711",
-      "first_seen_at": "2026-12-31"
-    },
-    {
-      "title": "Service Coordinator- Israel- Graduate Program",
-      "company": "Sungrow Europe",
-      "location": "Petah Tikva, Center District, Israel",
-      "bucket": "Trainee / Bootcamp Grad",
-      "stack": "",
-      "score": 0,
-      "url": "https://il.linkedin.com/jobs/view/service-coordinator-israel-graduate-program-at-sungrow-europe-4502661958",
-      "first_seen_at": "2026-12-31"
+      "url": "https://il.linkedin.com/jobs/view/%D7%90%D7%97%D7%A8%D7%90%D7%99-%D7%AA-%D7%AA%D7%9E%D7%99%D7%9B%D7%94-%D7%98%D7%9B%D7%A0%D7%99%D7%AA-%D7%95%D7%91%D7%A7%D7%A8%D7%94-at-commit-4505603244",
+      "first_seen_at": "2027-01-01"
     }
   ]
 }

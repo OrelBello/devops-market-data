@@ -1,10 +1,10 @@
-🇮🇱 Israeli DevOps Job Market — Week 53, 2026
+🇮🇱 Israeli DevOps Job Market — Week 53, 2027
 
 I track every open DevOps / SRE / Platform Engineering / Cloud role in Israel and publish the data publicly. Here's what this week looks like:
 
-📊 56 open roles across major Israeli tech companies + global boards
+📊 50 open roles across major Israeli tech companies + global boards
 👥 0 of those (0.0%) are junior-friendly
-📉 -25 jobs vs last week (-30.9%)
+📉 -31 jobs vs last week (-38.3%)
 
 🔥 Most-demanded skills:
 AWS • Security • CI/CD • Terraform • Observability

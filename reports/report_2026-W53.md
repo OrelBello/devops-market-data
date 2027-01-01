@@ -1,31 +1,31 @@
 # Israeli DevOps Job Market Report — 2026-W53
 
-_Generated December 31, 2026 • Maintained by [Orel Bello](https://www.linkedin.com/in/orel-bello/) (FlipTheScript • AWS Community Builder)_
+_Generated January 01, 2027 • Maintained by [Orel Bello](https://www.linkedin.com/in/orel-bello/) (FlipTheScript • AWS Community Builder)_
 
 
 ## Executive Summary
 
-We tracked **56 open DevOps / SRE / Platform / Cloud roles** in Israel this week
+We tracked **50 open DevOps / SRE / Platform / Cloud roles** in Israel this week
 across 2 sources. **0 of those (0.0%)
 are junior-friendly** — a key metric for FlipTheScript's 600+ mentees.
 
 ## Week-over-Week Trends
 
-📉 **Total jobs**: -25 (-30.9%) vs 2026-W52
+📉 **Total jobs**: -31 (-38.3%) vs 2026-W52
 📊 **Junior % change**: +0.0 pp
 
 **Rising skills:**
 - Grafana: 0 → 4 (+4)
+- Python: 9 → 11 (+2)
 - Terraform: 9 → 11 (+2)
-- Kubernetes: 7 → 9 (+2)
-- Argo CD: 5 → 7 (+2)
 - GCP: 7 → 9 (+2)
+- Kubernetes: 7 → 9 (+2)
 
 **Falling skills:**
 - Airflow: 5 → 0 (-5)
 - Linux: 8 → 6 (-2)
 
-**New companies in top 15:** Torq, comblack, Elbit Systems Israel, Ashley Digital
+**New companies in top 15:** Torq, Ashley Digital, Dream, SysAid, Harmonic
 
 ## Top 10 In-Demand Skills
 
@@ -48,16 +48,16 @@ are junior-friendly** — a key metric for FlipTheScript's 600+ mentees.
 4. **Riskified** — 3 open roles
 5. **Payoneer** — 2 open roles
 6. **Wix** — 2 open roles
-7. **Palo Alto Networks** — 2 open roles
-8. **comblack** — 2 open roles
-9. **Elbit Systems Israel** — 2 open roles
-10. **Nice** — 1 open role
+7. **Nice** — 1 open role
+8. **Jfrog** — 1 open role
+9. **Gongio** — 1 open role
+10. **Similarweb** — 1 open role
 
 ## Seniority Distribution
 
 - **Junior**: 0.0% ``
-- **Mid**: 53.6% `█████████████████████`
-- **Senior**: 46.4% `██████████████████`
+- **Mid**: 58.0% `███████████████████████`
+- **Senior**: 42.0% `████████████████`
 
 ## Salary Insights (USD, where parseable)
 
@@ -69,17 +69,16 @@ are junior-friendly** — a key metric for FlipTheScript's 600+ mentees.
 
 ## Location Breakdown
 
-- **Tel Aviv** — 38
+- **Tel Aviv** — 33
 - **Israel (other)** — 9
 - **Herzliya** — 3
-- **Haifa** — 2
-- **Jerusalem** — 2
-- **Netanya** — 1
+- **Haifa** — 3
 - **Petah Tikva** — 1
+- **Raanana** — 1
 
 ## Sources
 
-- linkedin: 37
+- linkedin: 31
 - greenhouse: 19
 
 ## Methodology
